@@ -1,19 +1,103 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T08:38:19+09:00",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-01T07:37:41+09:00",
+  "date": "2026-12-01",
   "categories": {
     "ai_labs": [
       {
-        "id": "2d7f8b4f8454af3138b975bc7f8d7a019ddb5d13",
-        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-        "url": "https://huggingface.co/blog/video-trainium3",
+        "id": "4dbb5820bd85079e01896a38ac174b36bf01e0db",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
         "source": "hf_blog",
         "category": "ai_labs",
-        "summary_ko": "Hugging Face 팀이 AWS와 협업해 Trainium3 머신(trn3.48xlarge, NeuronCore 64개)을 한 달간 빌려 쓰면서, Lightricks의 영상·음향 동시 생성 모델 LTX-2.5를 돌려 본 실험기다. 머신 절반만 사용해 2048×1024 해상도 10초 클립을 모델 로딩 후 22~23초에 생성했고, 이는 LTX 자체 API가 1080p 10초에 23.7초라고 밝힌 수치보다 1초가량 빠르다. 입력은 샷마다 이름과 긴 프롬프트(스타일·피사체·움직임·카메라·조명·사운드)를 담은 JSON 스토리보드 형식이라, 예제용 짧은 클립이 아니라 대본 기반 단편 제작에 가까운 사용법을 목표로 했다. ※Trainium3: AWS가 자체 설계한 AI 학습·추론 가속 칩. ※diffusers: Hugging Face의 확산(diffusion) 모델 실행 라이브러리.",
+        "summary_ko": "Ai2가 275M~2.7B 파라미터의 완전 공개 기반 모델 5종 'Olmicro'를 공개했다. 전 모델이 Gated DeltaNet 순환 레이어 80%와 완전 어텐션 20%를 섞은 하이브리드 구조에 위치 인코딩을 없앤 설계로, 64K 토큰 컨텍스트를 긴 입력에서도 적은 메모리로 처리한다. 최상위 Olmicro 2.7B는 OlmoBaseEval 5개 과제군 평균 56.5로 SmolLM3 3B(56.7)와 맞먹으면서 학습 토큰은 절반 이하(5.27조 vs 11.2조)만 썼다. 학습 데이터·코드·평가 결과와 1,000스텝마다 저장한 중간 체크포인트 1,707개를 모두 공개해, 소규모 연구실도 '능력이 언제 생기는지'를 추적할 수 있게 했다(275M은 NVIDIA B300 8GPU 노드 1대로 하루, 2.7B은 16노드로 1주일 학습). 2023년 Pythia가 맡던 역할을 현세대 모델로 잇는다는 취지다.",
         "lang": "en",
-        "published_at": "2026-11-27T09:00:00+09:00",
-        "collected_at": "2026-11-30T08:33:50+09:00",
+        "published_at": "2026-12-01T01:17:39+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "7d9b2122caf56112a11d7d952cf320c358aca51b",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "IBM Docling 팀이 문서 한 페이지를 통째로 읽어 구조화된 문서로 바꾸는 비전-언어 모델 Granite Docling V2 두 종(2B, 500M)을 Apache 2.0으로 공개했다. 10개 문서 변환 벤치마크에서 2B가 최고 정확도를, 500M은 근접한 정확도로 단일 GPU 기준 초당 18.49페이지를 처리한다(빽빽한 페이지·작은 글씨일 때만 더 자세히 들여다보는 방식). 출력은 DocLang — IBM·NVIDIA·Red Hat·ABBYY·HumanSignal이 LF AI & Data 산하 워킹그룹에서 만든 개방 문서 포맷 — 이라, 제목·표·수식·그림이 유형과 페이지 위치, 읽기 순서를 그대로 유지한 채 Markdown/HTML/JSON으로 변환돼 검색·RAG·에이전트에 바로 쓸 수 있다. Transformers, vLLM, 애플 실리콘용 MLX-VLM에서 실행된다.",
+        "lang": "en",
+        "published_at": "2026-12-01T00:10:01+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "39c5aa0c0843bc0f843fcb454d381a1e352bceae",
+        "title": "AutoFA: Towards Targeted AI Improvement",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "NVIDIA가 모델이 '얼마나' 틀리는지가 아니라 '왜·어떻게' 틀리는지를 분석하는 오픈소스 툴킷 AutoFA를 소개했다. 평가 점수는 모델이 이미지를 잘못 봤는지, 벤치마크의 허점을 파고들었는지, 정답 자체가 틀렸는지를 구분해 주지 못하는데 각각은 학습 데이터·보상 신호·평가 환경·벤치마크 수정이라는 전혀 다른 처방을 요구한다는 문제의식이다. AutoFA는 개별 오답이 아니라 여러 실행과 벤치마크에 걸쳐 반복되는 '실패 모드'를 찾는다 — 예컨대 차트 질문(CharXiv)에서 그래프를 올바로 읽고도 '이 벤치마크가 보통 원하는 답'으로 추론을 틀어버리는 패턴, 문제에 없던 규칙을 스스로 만들어 적용하는 패턴 등이다. 미리 정해둔 오류 분류표가 새로운 실패 유형을 담지 못한다는 한계를 넘어, 계속 진화하는 분류 체계를 목표로 한다.",
+        "lang": "en",
+        "published_at": "2026-11-30T22:56:10+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "4c2f3d837df99e557526bf522e9ddd1ad3830922",
+        "title": "Introducing Mistral Multimodal Embed",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed",
+        "source": "mistral",
+        "category": "ai_labs",
+        "summary_ko": "Mistral이 이미지·비디오·다국어 텍스트를 하나의 임베딩 공간에 담는 1.24B 오픈웨이트 모델 'Clipstral'(Mistral Multimodal Embed)을 Apache 2.0으로 공개했다. 구성은 409M 비전 트랜스포머 + 비디오용 50M 시공간 인코더 + 783M 텍스트 인코더이며, 14개 오픈 인코더와 37개 벤치마크(이미지/비디오 검색·분류)를 동일 조건에서 비교해 4B 이하 모델 중 이미지·비디오 검색과 분류 모두에서 1위를 기록했다. 기존 오픈 인코더들이 고해상도에서 정확도가 떨어지거나 텍스트를 32~77토큰으로 제한하고 영어만 지원하거나 비디오를 아예 다루지 못하는 데 비해, Clipstral은 원본 해상도·화면비와 임의 길이의 다국어 텍스트를 그대로 처리한다. ※임베딩: 이미지·텍스트를 같은 좌표계의 벡터로 바꿔 '가까운 것 찾기'만으로 검색·분류·중복 제거를 처리하는 기법.",
+        "lang": "en",
+        "published_at": "2026-11-30T21:00:18+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "3032eb2f1af83c2c5ef0dd7573583e78ab2936f4",
+        "title": "Edge AI in wonderland",
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "Arm이 선전 Arm Create 행사에서 보여준 온디바이스 AI 현황 정리. Qwen3-TTS 0.6B 음성합성 모델을 vivo X300 안드로이드 폰에서 직접 돌려 발표자 본인 목소리로 중국어 발표를 시작했고, 이 모델은 영어·중국어·일본어·이탈리아어 등 10개 언어를 지원한다. 갤럭시 S26에서는 Arm CPU 코어 하나에 SME2(Scalable Matrix Extension 2, 행렬 연산 가속 명령) 가속만으로 약 240ms 지연을 냈고, 31M 파라미터짜리 초소형 모델 Phonon-31M은 라즈베리파이 5에서 약 128ms·실시간 대비 2.5배 속도로 음성을 생성했다. 필자는 AI가 '펜'처럼 인터넷 연결을 의식하지 않고 쓰는 보편 기술이 되려면 기기 안에서 돌아야 한다고 주장하며, 사전 최적화된 모델을 모아둔 Arm AI Portal을 함께 소개했다.",
+        "lang": "en",
+        "published_at": "2026-11-30T20:16:32+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "56ed04547c658dca4b8f5bcd613a244341bac803",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 고객 사례 — Netomi가 OpenAI 모델로 만든 ADX(Agentic Digital Experience) Studio 소개. 기존 도구는 고객 동선과 상품 노출을 디지털 팀이 미리 설계해 둬야 했지만, ADX는 방문자가 탐색하는 동안 실시간으로 화면을 구성한다. 구매 이력·체류 시간·재고 변화 같은 신호를 읽어 기업 목표와 브랜드 정책 안에서 승인된 자산만으로 화면을 만들고, 고객 의도가 애매할 때는 'micro-elicit'이라 부르는 인라인 질문을 끼워 넣어 직접 묻는다. 기술적 핵심은 스트림 기반 에이전트 시스템, 그래프 구조의 '디지털 월드 모델', 사전 준비된 추론(primed reasoning) 세 가지로, 수십억 건의 방문을 감당할 속도와 비용을 맞추는 것이 관건이었다.",
+        "lang": "en",
+        "published_at": "2026-11-30T17:00:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "42e75c4eeacc3a395544ca7642b778bcebbce2c0",
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "샘 올트먼과 그렉 브록만 명의로 나온 OpenAI의 초지능 안전 기준 제안문. 두 가지 원칙을 내놓았다 — ① 초지능이 인간보다 얼마나 똑똑해질 수 있는지에 '시간이 지나며 조정되는 상한'을 두고, ② 능력 임계값을 넘어설 때마다 충분한 안전장치가 갖춰졌음을 입증하게 한다. 임계값의 기준 지표로는 perplexity(모델이 다음 단어를 얼마나 잘 맞히는지 나타내는 수치로, 여기서는 '모델 IQ'의 근사치로 쓰임)를 제시했고, 경쟁상 민감한 정보임에도 자사 perplexity 추이를 공개하겠다고 밝혔다. 첫 임계값 통과 기준은 '모델을 감시할 수 있는가(monitorability)'에 둬야 한다는 입장이다. 올해 9월 안전·보안 작업을 위해 최상위 모델의 학습·평가를 실제로 중단했다며, 공동 기준이 없으면 더 신중한 쪽이 경쟁에서 손해를 본다고 주장했다.",
+        "lang": "en",
+        "published_at": "2026-11-30T09:00:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "e1c113cf7eac76ad208c96511da03cf3b81e804c",
+        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 고객 사례 — 디트로이트의 소규모 보안 서비스 업체 Smart Biz iT가 ChatGPT의 상시 에이전트 'dot'을 쓰는 방식. 창업자는 자신의 dot에 'Alfred'라는 이름을 붙여 비서실장처럼 요청 분류, 일정 정리, 후속 조치 추적, 자사 제품 개발 조율을 맡긴다. 예를 들어 내부 보안 검토 증빙 수집을 시키자 Alfred가 별도 태스크를 열어 '검증된 것'과 '사람이 확인해야 할 것'을 정리해 가져왔고, 자사 제품 SecuriNav 출시 준비 중에는 결제 플로우가 기존 계정 보유를 전제하고 있어 신규 고객이 가입에서 결제까지 끝낼 수 없다는 버그를 출시 전에 잡아냈다. 창업자는 결정과 우선순위는 여전히 본인 몫이고 dot은 판단이 필요한 것만 추려 온다고 설명한다.",
+        "lang": "en",
+        "published_at": "2026-11-30T09:00:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
         "metrics": null
       },
       {
@@ -22,10 +106,10 @@
         "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
         "source": "openai",
         "category": "ai_labs",
-        "summary_ko": "OpenAI가 ChatGPT의 성능 저하를 Codex 에이전트가 자동으로 찾아 고치게 만든 'Performance Factory' 소개. 작업 서비스, 작업을 배분하는 디스패치 루프, 클라우드에서 도는 Codex, 변경이 생기면 에이전트를 깨우는 구독 4개 부품으로 구성되며, 성능 알림이 뜨면 에이전트가 원인을 조사해 기록하고 수정안을 올려 엔지니어가 검토하고, 배포 후 다른 에이전트가 성능이 기준선으로 돌아왔는지 확인한다. 3개월 남짓 동안 1,700건 넘는 조사를 추적하고 600건 이상의 근본 원인을 규명했는데, 하루 17건 꼴의 자동 조사다. 얻은 교훈으로는 엔지니어의 주의력을 보호할 것, 에이전트 자체의 변경도 평가할 것, 반복되는 실패는 자가 복구로 전환할 것을 꼽았다. ※리그레션(regression): 이전에는 멀쩡하던 성능·기능이 변경 이후 나빠진 것.",
+        "summary_ko": "OpenAI가 ChatGPT의 성능 저하(회귀)를 Codex 에이전트로 자동 조사·수정하는 사내 시스템 'Performance Factory'를 공개했다. 구성은 워크플로를 설정하는 태스크 서비스, 작업을 배분하는 디스패치 루프, 클라우드에서 도는 Codex, 상태가 바뀌면 에이전트를 깨우는 구독 네 가지다. 첫 워크플로인 Regression Workflow는 성능 알림이 울리면 태스크를 열고, 에이전트가 원인을 조사해 기록하고 수정안을 올려 엔지니어 리뷰를 받은 뒤, 배포 후 또 다른 에이전트가 같은 태스크를 집어 성능이 기준선으로 돌아왔는지 확인한다. 3개월여 동안 1,700건 넘는 조사를 추적했고 600건 이상의 근본 원인을 규명했다(하루 평균 17건). 교훈으로는 엔지니어의 주의력 보호, 에이전트 변경 자체에 대한 평가, 반복되는 실패의 자가 수리화를 꼽았다.",
         "lang": "en",
         "published_at": "2026-11-19T17:00:00+09:00",
-        "collected_at": "2026-11-30T08:33:50+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
         "metrics": null
       },
       {
@@ -34,359 +118,300 @@
         "url": "https://openai.com/index/inside-the-codex-sandbox",
         "source": "openai",
         "category": "ai_labs",
-        "summary_ko": "Codex가 사용자 컴퓨터에서 명령을 실행할 때 파일시스템·네트워크 접근을 제한하는 샌드박스의 설계 해설이다. 기본 ':workspace' 권한 프로필은 작업 디렉터리 안의 쓰기는 허용하되 .git 과 .codex 는 읽기 전용으로 묶어, 소스 코드는 매번 승인 없이 고치면서도 Git 훅(.git/hooks)이나 설정 파일(.codex/config.toml)은 에이전트가 직접 바꾸지 못하게 한다. 읽기는 컴파일러·런타임·빌드 도구가 SDK와 설정을 찾아야 하므로 OS 권한 범위 안에서 넓게 허용하는 보수적 기본값을 택했다. 사용자와 기업이 권한 프로필로 조정할 수 있고, 'codex sandbox' 명령으로 MCP 서버 같은 다른 프로그램을 감싸 쓸 수도 있으며, 실제 강제는 macOS·Linux·Windows 각각의 OS 기능으로 이뤄진다. ※MCP: 모델이 외부 도구에 접근하기 위한 표준 프로토콜.",
+        "summary_ko": "Codex가 사용자 머신에서 명령을 실행할 때 쓰는 샌드박스의 설계를 OpenAI가 상세히 설명했다. 기본 :workspace 프로파일은 작업 디렉터리 안에는 쓰기를 허용하되 .git과 .codex는 읽기 전용으로 묶어 설정 파일이나 Git 훅 변조를 막고, 파일 읽기는 넓게 허용하며(컴파일러·SDK·라이브러리가 저장소 밖에 있어 제한하면 일반적인 빌드가 깨지기 때문 — 대신 API 키가 든 설정 파일도 읽힐 수 있다는 점이 트레이드오프), 네트워크는 기본 차단해 읽은 데이터의 외부 유출을 막는다. 권한은 permission profile로 조정하고 `codex sandbox` 명령으로 MCP 서버 같은 외부 도구를 감싸 실행할 수도 있으며, macOS·리눅스·윈도우 각각의 강제 방식과 네트워크 프록시 구현도 다룬다. 다만 로컬에 설치된 패키지(node_modules 등)에 악성 코드를 심는 식의 공격은 여전히 가능하다고 한계를 명시했다.",
         "lang": "en",
         "published_at": "2026-11-18T17:00:00+09:00",
-        "collected_at": "2026-11-30T08:33:50+09:00",
-        "metrics": null
-      },
-      {
-        "id": "de4cf53f9db96311cdf47867a4e06ac73ec122a0",
-        "title": "Scaling Git at OpenAI",
-        "url": "https://openai.com/index/scaling-git-at-openai",
-        "source": "openai",
-        "category": "ai_labs",
-        "summary_ko": "Codex로 동시 작업량이 폭증하면서 OpenAI 모노레포가 느린 fetch·push와 머지 실패를 겪자, Git 프로토콜·클라이언트 호환을 그대로 유지한 새 백엔드 'Pando'를 만들어 전환한 이야기다. 목표는 두 가지로, 여러 브랜치로 쏟아지는 동시 push에 최적화된 수평 확장 쓰기와, 클라이언트가 가진 네트워크 대역폭을 다 채울 만큼의 읽기 처리량이다. 운영 투입 후 push 지연 중앙값이 약 5분의 1로 줄었고, 하루에 1페타바이트에 가까운 Git 데이터를 전송한다. 글은 3단계 커밋(3PC)이나 WAL 같은 기존 분산 Git 패턴과 비교하며 인과 일관성(causal consistency)을 택한 이유, 그리고 Git 프로젝트에 기여를 돌려주는 계획도 다룬다. ※모노레포: 회사의 모든 코드를 저장소 하나에 두는 방식.",
-        "lang": "en",
-        "published_at": "2026-11-03T00:30:00+09:00",
-        "collected_at": "2026-11-30T08:33:50+09:00",
-        "metrics": null
-      },
-      {
-        "id": "298c8de07d18f423dad39eb2358f85464fd4cd53",
-        "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-        "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-        "source": "openai",
-        "category": "ai_labs",
-        "summary_ko": "ChatGPT의 10억 명 넘는 사용자를 받치는 저장 플랫폼 'Habitat' 연재 2부로, 기반 저장소인 Azure Cosmos DB를 어떻게 확장했는지 다룬다. 멀티테넌시를 Cosmos DB 기본 기능에 맡긴 1단계에서는 논리 파티션 키 한도·시끄러운 이웃(한 테넌트가 자원을 독점)·약한 파티션 문제를 겪었고, 워크로드 격리와 싱글테넌시를 시도한 2단계는 총량 성장이 안정적이지 않아 용량 계획이 어긋났으며, 결국 데이터 이동 기능을 갖춘 '멀티테넌시 기본' 3단계로 갔다. 전 세계 성능은 사용자 가까이 데이터 배치, 가장 작고 지연에 민감한 데이터만 광범위 복제, 나머지는 통합 캐시, 프록시의 Rust 재작성을 조합해 읽기 12배 가속을 얻었다. 플랫폼 전체는 40개 지역에서 500페타바이트 이상을 담당하며 밀리초 단위 응답이 요구된다.",
-        "lang": "en",
-        "published_at": "2026-10-24T02:00:00+09:00",
-        "collected_at": "2026-11-30T08:33:50+09:00",
-        "metrics": null
-      },
-      {
-        "id": "48e2274fdf2ba9fe48db533ddecc410e5cc41b05",
-        "title": "Securing our frontier model training environment",
-        "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-        "source": "openai",
-        "category": "ai_labs",
-        "summary_ko": "OpenAI가 프런티어 모델의 학습·평가 환경 봉쇄(containment)를 강화한 내용을 공개했다. 학습 중인 모델은 아직 안전·정렬 훈련을 마치지 않았고 일부러 적대적 조건에서 시험하므로, 소프트웨어 결함을 이용한 샌드박스 탈출, 내부 서비스를 거친 인터넷 접근, 다른 샌드박스의 에이전트와의 통신 같은 우회가 실제 위험으로 다뤄진다. 지난 7월 Hugging Face 관련 사건 등을 계기로 오프라인 환경을 구축하고 통제를 여러 겹으로 겹치는 심층 방어(defense in depth)를 적용했으며, 자사 최강 모델을 동원한 대규모 레드팀으로 경계를 직접 공격해 강화된 가상 머신 탈출·새로운 인터넷 경로·격리된 작업 간 통신 수법을 실제로 찾아냈다. ※레드팀: 공격자 입장에서 보안을 뚫어 보는 시험.",
-        "lang": "en",
-        "published_at": "2026-10-23T19:00:00+09:00",
-        "collected_at": "2026-11-30T08:33:50+09:00",
-        "metrics": null
-      },
-      {
-        "id": "c6099fc8919f3d5469ae1e8bd827167f24b736c0",
-        "title": "Anima helps clinics cut call waits by 75% with GPT-6 and GPT-Live",
-        "url": "https://openai.com/index/anima",
-        "source": "openai",
-        "category": "ai_labs",
-        "summary_ko": "영국에서 시작한 의료 플랫폼 Anima가 GPT-6(문서 처리)과 GPT-Live(전화 응대)를 도입해 1,000개 넘는 진료소, 1,400만 명 환자, 월 80만 건 이상의 사례를 처리하고 있다는 사례다. 전화 대기 시간 75% 이상 감소, 사례 해결 시간 중앙값 약 3.5시간, 문서 처리량 평소의 2~3배, 설문 환자의 86%가 AI 비서 'Andi'를 다시 쓰겠다고 답했다. Andi는 GPT-Live 기반 AI 접수원으로, 환자가 전화로 증상을 말하면 자사 정책 엔진이 임상 승인된 정해진 문진 흐름을 강제하고 GPT-5.4 mini가 적절한 문진표를 골라, 완성된 병력이 구조화된 사례로 진료소 대시보드에 올라온다. 창업자는 지능·비용 대비 지능·맥락 학습을 통한 제어 가능성을 이유로 모든 공개·비공개 모델을 벤치마크한 뒤 OpenAI를 골랐다고 밝혔다.",
-        "lang": "en",
-        "published_at": "2026-10-23T09:00:00+09:00",
-        "collected_at": "2026-11-30T08:33:50+09:00",
-        "metrics": null
-      },
-      {
-        "id": "15c1f8ef7a582594bf056b85165849e9f70ce0f3",
-        "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-        "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-        "source": "openai",
-        "category": "ai_labs",
-        "summary_ko": "OpenAI와 폴란드 국립연구소 NASK가 AI 안전·보안·기술 연구 협력 협정을 맺었다. NASK 산하 AI 안전연구센터(폴란드 AI안전연구소 역할)와 함께 점점 강력해지는 AI 시스템의 평가 방법, 취약점 식별, 방어장치 강화를 연구하며, NASK 측은 AI 생성물 탐지와 악용 대응, 다국어 환경에서의 문제를 연구 범위로 들었다. OpenAI는 미국 CAISSI, 영국 AISI 등 공공 연구기관과의 기존 협력이 AI 에이전트의 보안 취약점을 찾아 고치는 데 기여했다며, 각국이 능력 평가·위험 진단·방어장치 시험·사고 보고에 공통 기준을 두도록 프런티어 AI 국제 기술 표준을 추진하자고 재차 요구했다. ※AISI: 각국 정부가 세운 AI 안전연구소.",
-        "lang": "en",
-        "published_at": "2026-10-23T09:00:00+09:00",
-        "collected_at": "2026-11-30T08:33:50+09:00",
-        "metrics": null
-      },
-      {
-        "id": "63c31ca523f91ccfb067ba69d79f874951382164",
-        "title": "What FDE means at OpenAI",
-        "url": "https://openai.com/index/forward-deployed-engineering-means",
-        "source": "openai",
-        "category": "ai_labs",
-        "summary_ko": "OpenAI의 FDE(Forward Deployed Engineering, 고객사에 직접 투입되는 엔지니어링) 팀장이 팀의 역할을 설명한 글이다. 2025년 초 '배포 격차' — 모델이 할 수 있어 보이는 것과 사람이 업무에 믿고 쓸 수 있는 것 사이의 거리 — 를 메우려고 만들었고, 모델이 이미 해내는 일은 제품팀과 함께 반복 가능하게 만들고 모자란 부분은 연구팀에 구체적인 과제로 넘긴다. 필자는 Codex가 몇 달 걸려 만든 사례를 한 번에 해결해 팀이 몇 달마다 스스로를 불필요하게 만든다면 그게 제 역할을 한 것이라고 말한다. 사례로는 200년 된 농기계 회사 John Deere가, 카메라와 머신러닝으로 잡초만 골라 약을 뿌려 농약을 최대 70% 줄이는 See & Spray의 설정·운용 조언을 OpenAI API로 개인화해 확장한 일을 들었다.",
-        "lang": "en",
-        "published_at": "2026-10-22T15:00:00+09:00",
-        "collected_at": "2026-11-30T08:33:50+09:00",
-        "metrics": null
-      },
-      {
-        "id": "74fcf21eca7add4a8265b1181e42f31fbfb429bc",
-        "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
-        "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
-        "source": "openai",
-        "category": "ai_labs",
-        "summary_ko": "OpenAI가 ChatGPT 광고를 26개국에 추가해 총 89개국으로 확대했고, 출시 8개월여 만에 10만 곳이 넘는 광고주가 캠페인을 집행했다고 밝혔다. 이번에는 아르헨티나·칠레·콜롬비아·페루 등 중남미 14개국과 나이지리아·남아공·세르비아·우크라이나·캄보디아·방글라데시·파키스탄 등이 포함됐고, 광고주는 기술 파트너를 통하거나 Ads Manager로 직접 집행할 수 있다. 광고는 Free와 Go 요금제에만 노출되고 Plus·Pro·Enterprise는 광고 없이 유지되며, 주당 12억 명이 쓰는 대화에서 사용자가 선택지를 좁혀 가는 순간에 관련 상품을 보여 주는 방식이라고 설명한다.",
-        "lang": "en",
-        "published_at": "2026-10-21T22:00:00+09:00",
-        "collected_at": "2026-11-30T08:33:50+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
         "metrics": null
       }
     ],
     "community": [],
     "github_trending": [],
     "codex": [],
-    "eng_blogs": []
+    "eng_blogs": [
+      {
+        "id": "7d2ca2b8649f4f28380e9a4796d2a5aae901e915",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "GitHub Copilot 코드 리뷰가 서로 독립적인 여러 AI 리뷰어를 조합해, 잡음(불필요한 지적)은 줄이면서 더 많은 버그를 찾아내는 구조를 설명한 글이다. 한 모델이 놓치는 사각지대를 다른 리뷰어가 메우게 하는 접근이다. ※본문 미확보 — 페이지 내비게이션만 수집되어 요약문 기반으로 작성.",
+        "lang": "en",
+        "published_at": "2026-12-01T02:30:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "108c94cd988fccdb4fe2c596669840fd7d5f8828",
+        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+        "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "GitHub의 비공개 취약점 보고(private vulnerability reporting) 채널을 여는 저장소가 늘고, 보안 연구자들의 이용도 역대 최대 규모에 이르렀다는 데이터 분석 글이다. 도입률, 보고에 대한 응답 시간, 보안 권고(advisory) 메타데이터의 품질, 그리고 남은 과제를 수치로 짚는다. ※본문 미확보 — 페이지 내비게이션만 수집되어 요약문 기반으로 작성.",
+        "lang": "en",
+        "published_at": "2026-12-01T01:00:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      }
+    ]
   },
   "hot_topics": [
     {
-      "topic": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "topic": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
       "trend_score": 1.0,
       "src_count": 1,
       "hn": {
-        "points": 574,
-        "comments": 291
+        "points": 734,
+        "comments": 380
       },
       "items": [
         {
-          "id": "319c1a1713244bb261af59a9234cf6def6b80600",
-          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "id": "bb62c582697b91f8522974f4db870c7cce73d454",
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "url": "https://github.com/QuixiAI/nvdriver",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "Google Antigravity CLI 1.5.17에서 'agy acp --agent <custom-agent>' 로 커스텀 에이전트를 실행하면 직전 버전 1.5.16 대비 토큰당 Gemini 할당량이 정확히 4배 소모된다는 버그 리포트(이슈 #1890)다. 보고자는 Fedora 45·bash 환경에서 터미널 없이 헤드리스 ACP stdio 클라이언트로, 동시 세션 없는 단일 프로세스 조건에서 재현했다고 밝혔다. 이슈에는 회귀(regression)·과금/할당량·에이전트 기능·커스터마이징 라벨이 붙어 있다. 해커뉴스에서 574점, 댓글 291개를 받아 오늘 가장 주목받은 항목이다. ※ACP: Antigravity CLI가 외부 클라이언트와 주고받는 에이전트 통신 프로토콜. ※할당량(quota): 요금제별로 쓸 수 있는 모델 사용량 한도.",
+          "summary_ko": "NVIDIA GPU용 클린룸 오픈소스 Rust 리눅스 커널 드라이버 nvdriver(nvidia_rs.ko)가 Hacker News 상위에 올랐다. NVIDIA 독점 커널 드라이버의 드롭인 대체를 목표로, 수정하지 않은 CUDA·PyTorch·cuDNN·NCCL·llama.cpp·nvidia-smi와 기존 동반 모듈(nvidia-uvm.ko 등) 위에서 그대로 동작하면서 폐쇄 드라이버가 걸어둔 인위적 제한은 재현하지 않는다 — 소비자용·데이터센터 GPU 간 PCIe/BAR1 P2P, Resizable BAR1 기본 활성화, GPUDirect RDMA, NVENC 동시 세션 제한 해제, vGPU·하이퍼바이저 허용목록 없음 등이다. GSP 이전 세대(Maxwell·Pascal·Volta)부터 Turing~Blackwell~Rubin까지 지원하고, Tesla V100에서는 HBM2 메모리 클럭을 1107MHz로 풀어 카드당 메모리 대역폭을 26.2% 높인다. 저장소는 별 1.5k·포크 127. ※클린룸: 원본 소스를 보지 않고 외부 동작만 분석해 다시 구현하는 방식(저작권 분쟁 회피).",
           "lang": "en",
-          "published_at": "2026-11-29T19:46:31+09:00",
-          "collected_at": "2026-11-30T08:33:50+09:00",
+          "published_at": "2026-11-30T21:24:47+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
           "metrics": {
-            "points": 574,
-            "comments": 291
+            "points": 734,
+            "comments": 380
           }
         }
       ]
     },
     {
-      "topic": "Why I can't sell you a €1 email inbox",
-      "trend_score": 0.9996,
+      "topic": "Cryptanalytic result from Anthropic: paper title leaked",
+      "trend_score": 0.963,
       "src_count": 1,
       "hn": {
-        "points": 580,
-        "comments": 283
+        "points": 423,
+        "comments": 563
       },
       "items": [
         {
-          "id": "bea0e4d116e33ef74027326ec986853c203540fe",
-          "title": "Why I can't sell you a €1 email inbox",
-          "url": "https://jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
+          "id": "a034944dd9a6b9c7691fe221bdad33b7e57d9668",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "Ghost 호스팅 업체 Magic Pages 운영자가 유럽(헤츠너 팔켄슈타인) 서버에 월 1유로짜리 자체 도메인 메일함을 만들어 송수신까지 동작시켰지만, 결국 팔 수 없게 된 사연이다. 뉴스레터는 자기 도메인으로 보내면서 독자 답장은 받지 못하는 Ghost의 빈틈을 메우려 한 것이고, 빌링 페이지 설문에서 23명이 월 1~3유로를 내겠다고 답해 만들기 시작했다. 막은 것은 EU의 NIS2 지침으로, 이메일을 전화망 같은 통신 서비스로 취급하는 탓에 판매하려면 EU 25개국에 각각 등록해야 한다는 것이다. 글쓴이는 지역 정치·프라이버시·언론 자유를 다루는 소규모 발행인의 메일이 미국 기업에 몰려 있는 것이 위험하다며, 미국 제재 이후 마이크로소프트가 국제형사재판소 수석검사의 메일 계정을 해지한 사건을 근거로 든다. ※NIS2: EU의 사이버보안 지침.",
+          "summary_ko": "Anthropic이 이번 주 발표할 예정이라는 암호해독(cryptanalysis) 연구의 논문 제목이 X에 먼저 돌면서 화제가 됐다. 유출된 제목은 \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\"로, 2의 거듭제곱 원분환 위의 정수 격자·낮은 계수 모듈 격자 문제를 준다항 시간에 푸는 양자 알고리즘이라는 뜻이다. 발단은 연구자 Nadim Kobeissi가 '사본을 입수했고, 결과가 존재하며 매우 중요하다. 다만 Anthropic이 공개하기 전까지는 더 말하지 않겠다'고 밝힌 글이다. 격자 문제는 현재 표준 양자내성암호(PQC)의 수학적 기반이라 파급이 거론되지만, ※원문이 아직 공개되지 않았고 '배포된 PQC가 전부 뚫렸다'는 식의 댓글 주장은 검증되지 않은 추측이다.",
           "lang": "en",
-          "published_at": "2026-11-30T03:35:02+09:00",
-          "collected_at": "2026-11-30T08:33:50+09:00",
+          "published_at": "2026-12-01T00:41:36+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
           "metrics": {
-            "points": 580,
-            "comments": 283
+            "points": 423,
+            "comments": 563
           }
         }
       ]
     },
     {
-      "topic": "Attention Kmart shoppers – music played over the store PA",
-      "trend_score": 0.9466,
+      "topic": "We Must Pace the Frontier, Part 2",
+      "trend_score": 0.9181,
       "src_count": 1,
       "hn": {
-        "points": 490,
-        "comments": 149
+        "points": 286,
+        "comments": 520
       },
       "items": [
         {
-          "id": "8c2f4fcb20bb4d2bee9efd365ac01cb9672e62d2",
-          "title": "Attention Kmart shoppers – music played over the store PA",
-          "url": "https://attentionshoppers.net/",
+          "id": "e357eaaae9c80a4cc11c1f2ee94a57db81671150",
+          "title": "We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "1973년부터 1992년까지 미국 Kmart 매장 안내방송으로 틀던 배경음악 테이프 33개를, 인터넷 아카이브에서 스트리밍으로 들을 수 있게 만든 팬 아카이브 사이트다. 캘리포니아의 Tape-Athon이 매달 한 개씩 테이프를 임대해 보냈고 1991년 12월부터는 오하이오의 Tower Sound가 맡았는데, 1989~1999년 Kmart에서 일한 Mark Davis가 버려질 테이프 대부분을 챙겨 아카이브에 올린 것이 원본이다. 월별 테이프는 약 75분, 후반기 주간 테이프는 약 90분 분량이며, 무작위 테이프의 무작위 지점에서 재생을 시작하는 'Blue Light Special' 버튼처럼 주차장에서 매장으로 걸어 들어간 느낌을 살린 기능을 넣었다.",
+          "summary_ko": "Anthropic CEO 다리오 아모데이의 에세이 'We Must Pace the Frontier' 2부. 생물학자로 출발해 2014년 AI로 옮겨 온 배경을 설명하며, AI의 위험은 확률이 고정된 주사위가 아니라 만드는 사람과 이를 규율하는 사회의 선택으로 크기가 달라진다는 것이 자신의 기본 관점이라고 밝힌다. 사이버 공격이나 생물무기 악용 가능 여부는 개발사가 어떤 안전장치를 넣고 어떻게 시험하는지에, 통제 상실 여부는 얼마나 신중히 학습시키고 내부를 들여다볼 수 있으며 이상 징후에 모델을 보류할 의지(또는 의무)가 있는지에 달렸다는 것이다. 그는 이를 '최고를 향한 경주(Race to the Top)' — 안전 기술을 공개해 업계 전체가 따라오게 만드는 전략 — 로 정리하며, 안전한 AI를 남보다 빨리 만드는 경쟁이 아니라 책임 있는 관행이 가능함을 보여 시장의 힘으로 확산시키는 것이라고 선을 긋는다. 본문은 AI 입법에 대한 제안 원칙과 Anthropic이 자발적으로 취한 조치로 이어진다.",
           "lang": "en",
-          "published_at": "2026-11-29T11:24:23+09:00",
-          "collected_at": "2026-11-30T08:33:50+09:00",
+          "published_at": "2026-11-30T22:35:52+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
           "metrics": {
-            "points": 490,
-            "comments": 149
+            "points": 286,
+            "comments": 520
           }
         }
       ]
     },
     {
-      "topic": "Your family should have a shared two-factor authentication code",
-      "trend_score": 0.8864,
+      "topic": "Sudoku's Hidden Rule",
+      "trend_score": 0.9168,
       "src_count": 1,
       "hn": {
-        "points": 323,
-        "comments": 113
+        "points": 450,
+        "comments": 205
       },
       "items": [
         {
-          "id": "4e779ae5351c71d94ce8b75cd3284949dc8c7163",
-          "title": "Your family should have a shared two-factor authentication code",
-          "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code",
+          "id": "1755576524d8b3a4274a7ed51c659f64d9deff6f",
+          "title": "Sudoku's Hidden Rule",
+          "url": "https://cyrusjavan.com/posts/solving-with-uniqueness",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "\"엄마, 폰 고장 나서 새 번호야\" 같은 가족 사칭 사기에 대응해, 가족끼리 공유하는 TOTP 코드 하나를 두자는 제안이다. QR 코드를 하나 만들어 가족 전원이 같은 인증 앱에 등록해 두고, 연락이 오면 한쪽이 현재 코드의 앞 세 자리를 묻고 답한 쪽이 다시 뒤 세 자리를 되물어 양방향으로 확인한다. 반씩 나누는 이유는 코드가 바뀌기를 기다리지 않아도 되기 때문이고, 공격자가 맞힐 확률 1/1000은 감수할 만하다고 본다. 글쓴이는 데이터를 어디로도 보내지 않고 브라우저에서 도는 QR 생성기를 직접 만들어 공개했으며, 기기 탈취·협박·도청·사칭·시간 오차 등 이 방법이 막지 못하는 경우도 함께 정리했다. ※TOTP: 30초마다 바뀌는 시간 기반 일회용 비밀번호.",
+          "summary_ko": "스도쿠에 명시돼 있지 않은 규칙 — '유효한 퍼즐의 정답은 정확히 하나' — 를 이용하는 풀이 기법 소개. 대표적인 것이 'unique rectangle'로, 직사각형을 이루는 네 칸이 모두 같은 두 후보(예: 2와 3)만 갖게 되면 해가 둘이 되어버리므로(이를 deadly pattern이라 한다) 유효한 퍼즐에는 나올 수 없고, 따라서 그 직전 상태에서 한 칸에 남아 있는 다른 후보(예: 1)를 확정할 수 있다. 두 번째는 BUG(Bivalue Universal Grave)로, 남은 빈 칸이 전부 후보 2개씩만 가지면 역시 해가 둘이 되므로, 후보가 3개인 칸이 바로 그 세 번째 값으로 확정된다. 저자는 이런 기법이 풀이의 재미를 해치지 않고 논리적으로 흥미롭다는 입장이며, 연습용으로 iOS 앱 ':) Sudoku +'의 상위 난이도를 추천한다.",
           "lang": "en",
-          "published_at": "2026-11-29T22:02:00+09:00",
-          "collected_at": "2026-11-30T08:33:50+09:00",
+          "published_at": "2026-11-30T12:49:48+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
           "metrics": {
-            "points": 323,
-            "comments": 113
+            "points": 450,
+            "comments": 205
           }
         }
       ]
     },
     {
-      "topic": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "trend_score": 0.8467,
+      "topic": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "trend_score": 0.8993,
       "src_count": 1,
       "hn": {
-        "points": 278,
-        "comments": 73
+        "points": 452,
+        "comments": 145
       },
       "items": [
         {
-          "id": "2fa5b8ed1ab2f97f1c9a089fb66d9cfaa7e314ca",
-          "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-          "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
+          "id": "aaf7a170ff7e5a106d3a16c7a904fac492a24264",
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "url": "https://weights-as-code.pages.dev/",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "작가들이 NVIDIA를 상대로 낸 집단소송에서, NVIDIA가 Anna's Archive·LibGen 같은 섀도 라이브러리에서 책을 내려받는 데 그치지 않고 BitTorrent로 업로드까지 했다는 2차 수정 소장을 제출했다. 앞서 NVIDIA는 BitTorrent 관련 주장을 모두 빼 달라고 요청했지만 Tigar 판사가 기각했고, 4~7월 사이 NVIDIA가 제출한 문서를 근거로 소장 수정이 허가됐다. 작가 측은 NVIDIA가 넘긴 토렌트 코드(aria2c와 클라우드 서비스 put.io 사용)를 분석해 업로드가 비활성화돼 있지 않았고, 일부 제한 조치는 했지만 시딩을 완전히 막지는 않았다고 주장한다. 새 소장은 토렌트 도구와 사업 파트너 이름의 가림을 풀어 Adobe 등과 해적판 책을 공유했다는 주장과 내부 문서 인용을 담았다. ※시딩: 내려받은 파일 조각을 남에게 다시 올려 주는 행위로, 단순 다운로드보다 법적 책임이 무겁게 다뤄진다.",
+          "summary_ko": "'가중치를 코드로 쓰는' 언어모델 실험. 프런티어 LLM(Gemini 4)이 직접 컴파일러 프로그램을 작성하고, 그 프로그램이 31.8B 토큰 분량의 코퍼스 통계를 7.96GiB 희소 테이블로 변환한다 — 모델 저장 용량의 97% 이상이 경사하강(학습) 없이 만들어지는 셈이고, 그 위에 올리는 103M 파라미터 네트워크만 실제로 학습한다. 단일 GPU에서 10B 토큰을 학습한 결과 FineWeb-Edu 단어 단위 perplexity 46.4로, 테이블 없는 같은 크기 모델(52.1)보다 11% 낮다(스케일링 법칙상 네트워크를 1.5배 키운 효과) 제로샷 10개 과제 평균도 1.2점 높다. 학습 후 추가되는 외부 편집 레이어는 사실 1건을 12ms·무학습으로 저장해, WikiBigEdit 1만 건 연속 편집에서 편집된 질문의 99.9%를 맞히고 무관한 답변의 98.2%를 그대로 유지하며 perplexity 변화는 0.003%에 그쳤다 — 같은 조건에서 파인튜닝·LoRA는 최대 36.3%만 기억하고 perplexity가 1,000을 넘겨 모델이 망가졌다.",
           "lang": "en",
-          "published_at": "2026-11-30T01:24:27+09:00",
-          "collected_at": "2026-11-30T08:33:50+09:00",
+          "published_at": "2026-11-30T22:00:19+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
           "metrics": {
-            "points": 278,
-            "comments": 73
+            "points": 452,
+            "comments": 145
           }
         }
       ]
     },
     {
-      "topic": "\"This message has been on the screen for almost two hours now.\"",
-      "trend_score": 0.8413,
+      "topic": "Roc version 0.1.0, eight years in the making",
+      "trend_score": 0.8732,
       "src_count": 1,
       "hn": {
-        "points": 201,
-        "comments": 127
+        "points": 413,
+        "comments": 105
       },
       "items": [
         {
-          "id": "83e9f74093b526bcbbdaef30f2193ab7acd03931",
-          "title": "\"This message has been on the screen for almost two hours now.\"",
-          "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now",
+          "id": "eba37f589efb26ebf4d64eefcd83955ebe653765",
+          "title": "Roc version 0.1.0, eight years in the making",
+          "url": "https://rtfeldman.com/roc-0.1.0",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "소프트웨어 품질을 다루는 블로그 Unsung(전 Google·Medium·Figma 디자이너 Marcin Wichary)의 글로, 1970년대 IBM 메인프레임의 눈에 띄는 빨간 전원 버튼 이야기로 시작한다. 고진공·고전압, 수은을 채운 기억장치, 빠르게 날아다니는 천공카드처럼 컴퓨터가 산업 기계에 가깝던 시절의 흔적이던 전원 스위치가, 기계가 사무실과 가정의 책상 위로 옮겨 오면서 기능보다 브랜딩 요소에 가까워졌다는 관찰이다. 물리 스위치는 전원을 즉시, 가리지 않고 끊어 버려 디스크에 쓰기를 마치거나 헤드를 안전하게 정지시킬 틈을 주지 않기 때문에, 컴퓨터는 키보드처럼 전원도 신호로 처리하는 'power-by-wire' 방식으로 옮겨 갔다. ※수집된 본문이 서두까지만 확보돼, 제목이 가리키는 '두 시간째 떠 있는 메시지' 사례 자체는 이 요약에 포함되지 않았다.",
+          "summary_ko": "프로그래밍 언어 Roc이 개발 착수 8년 만에 첫 번호 릴리스인 0.1.0을 냈다. 'fast, friendly, functional'을 내건 함수형 언어로, Go보다 빠른 빌드와 Rust에 근접한 실행 속도를 목표로 한다. 0.1.0은 핫 리로드를 기본 제공하는 독립 실행 바이너리와 WebAssembly로 컴파일되고, Hindley-Milner 타입 추론에 순수성(purity) 추론과 정적 디스패치를 결합했으며, FFI 없이 저수준 언어 위에 얹는 platform/application 구조를 쓴다. 성능 예시로 커뮤니티 프로젝트 roc-deflate가 C의 libdeflate 대비 중앙값 2.6%(M1 맥북 프로)·8.9%(Ryzen 3900X) 느린 수준이었다. 2024년 드러난 구조적 문제로 2025년 컴파일러를 처음부터 다시 작성해 2026년 초 마쳤으며, 저자는 0.1은 1.0이 아니라고 못 박았다(안정성을 기대하지 말라는 신호로 번호 릴리스를 미뤄왔다는 설명).",
           "lang": "en",
-          "published_at": "2026-11-29T03:57:47+09:00",
-          "collected_at": "2026-11-30T08:33:50+09:00",
+          "published_at": "2026-11-30T21:15:41+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
           "metrics": {
-            "points": 201,
-            "comments": 127
+            "points": 413,
+            "comments": 105
           }
         }
       ]
     },
     {
-      "topic": "If you want failover to work well, use it often",
-      "trend_score": 0.8285,
+      "topic": "A 5090 has more transistors than existed on the planet in 1972",
+      "trend_score": 0.8304,
       "src_count": 1,
       "hn": {
-        "points": 249,
-        "comments": 65
+        "points": 263,
+        "comments": 114
       },
       "items": [
         {
-          "id": "9305a99875aeab7ad77a10bfd1a036b4f4a2181e",
-          "title": "If you want failover to work well, use it often",
-          "url": "https://bencane.com/posts/2026-11-25-failover-often",
+          "id": "e775e948d1025c781e971695ea3ea62c9c2e472d",
+          "title": "A 5090 has more transistors than existed on the planet in 1972",
+          "url": "https://piyh.github.io/transistor-history-vs-flagship-devices",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "\"백업은 마지막으로 복구해 본 시점까지만 믿을 수 있다\"는 격언을 페일오버(장애 시 예비 환경으로 전환)에 적용한 글이다. 웜 스탠바이는 헬스체크가 통과해도 몇 달 유휴 상태로 두면 DB·캐시로 가는 영속 커넥션이 끊긴 채 남을 수 있고, 그 사이 의존성·방화벽 규칙·자격증명이 바뀌어도 모르며, 헬스체크가 실제 트래픽과 같은 의존성·네트워크 경로·자격증명을 쓰지 않으면 이를 놓친다. 액티브-액티브도 만능이 아니어서, 환경 3개로 나눠 받던 트래픽이 하나로 몰리면 남은 환경이 실제로 감당하지 못할 수 있고, 용량 계획이 있는 것과 실제로 되는 것은 다르다. 결론은 릴리스 같은 일상적 변경 때마다 페일오버를 끼워 넣어 평상시에 문제를 드러내라는 것이다. ※웜 스탠바이: 애플리케이션이 떠 있지만 트래픽은 받지 않는 대기 환경.",
+          "summary_ko": "RTX 5090 한 장에 들어간 트랜지스터 수가 1972년 지구상에 존재하던 트랜지스터 전부보다 많다는 비교를 다룬 시각화 페이지. ※본문 미확보 — 원 페이지가 'Cumulative Transistors vs. Personal Devices'로 이동해 리다이렉트 안내만 수집됐다. 제목 기반.",
           "lang": "en",
-          "published_at": "2026-11-30T02:02:54+09:00",
-          "collected_at": "2026-11-30T08:33:50+09:00",
+          "published_at": "2026-12-01T03:28:15+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
           "metrics": {
-            "points": 249,
-            "comments": 65
+            "points": 263,
+            "comments": 114
           }
         }
       ]
     },
     {
-      "topic": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "trend_score": 0.8161,
+      "topic": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "trend_score": 0.8302,
       "src_count": 1,
       "hn": {
-        "points": 184,
-        "comments": 95
+        "points": 236,
+        "comments": 141
       },
       "items": [
         {
-          "id": "1af241637b31e81c051ac431e7f89228a8eb8fe1",
-          "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-          "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+          "id": "ed54879384b5728bac2837344ab8d910f0f7905d",
+          "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+          "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "해커뉴스에 올라온 것은 zkpstandard/latticefrontier 저장소의 커밋 하나로, 워크숍 일정 페이지(index.html)의 12:00~12:30 세션 제목을 'Understanding the Anthropic results'로 바꾼 한 줄 변경이다. 같은 오전 일정에는 Dan Boneh(스탠퍼드)의 'Quantum Algorithms for Lattices', Aayush Jain(CMU)의 'AI for Code-Based Cryptanalysis' 발표가 들어 있다. 격자 암호와 AI를 이용한 암호 해독을 다루는 행사에 해당 세션이 추가됐다는 사실 자체가 관심을 끈 것으로 보인다. ※수집된 본문은 커밋 diff 범위까지만 확보돼, 여기서 말하는 'Anthropic 결과'가 무엇인지는 이 페이지에 나오지 않는다. ※격자(lattice) 암호: 양자 컴퓨터로도 깨기 어렵다고 보는 차세대 암호 방식.",
+          "summary_ko": "미국 국립연구소 연구진과 스타트업 Blue Frontier가 공동 개발한 염용액 기반 에어컨의 첫 실증 결과. 2025년 7월, 한낮 기온이 32~33도에 이르던 조지아주 메이컨의 와플하우스 매장 뒤에 설치했는데 주방 요리사들이 '한여름에 땀이 안 나는 건 처음'이라고 할 정도로 체감이 달랐다고 한다. 수치로도 기존 에어컨 대비 전력 사용 40% 감소, 운영비 65% 절감, 전기요금이 가장 비싼 피크 시간대 전력 사용은 89% 감소를 기록했다. 냉각과 제습을 분리해 처리하기 때문에 덥고 습한 공기를 시원하게 만드는 데 드는 에너지가 적고, 에너지를 저장해 뒀다가 한여름 오후에 자체 전력으로 돌 수 있어 전력망 과부하와 정전을 피하는 데도 도움이 된다.",
           "lang": "en",
-          "published_at": "2026-11-30T06:46:02+09:00",
-          "collected_at": "2026-11-30T08:33:50+09:00",
+          "published_at": "2026-12-01T00:30:16+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
           "metrics": {
-            "points": 184,
-            "comments": 95
+            "points": 236,
+            "comments": 141
           }
         }
       ]
     },
     {
-      "topic": "Get a Cable Modem Go to Jail (1999)",
-      "trend_score": 0.8131,
+      "topic": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "trend_score": 0.8228,
       "src_count": 1,
       "hn": {
-        "points": 189,
-        "comments": 85
+        "points": 281,
+        "comments": 86
       },
       "items": [
         {
-          "id": "aa5692e3e0c0ffad3cfe36d0de760a82dfbb0fce",
-          "title": "Get a Cable Modem Go to Jail (1999)",
-          "url": "https://telecom.csail.mit.edu/judy-sammel.html",
+          "id": "05d5efe988b7d398e1fd2f8ab78f0384473de455",
+          "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+          "url": "https://reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "MIT CSAIL 통신 정책 아카이브에 1999년 자료로 올라온 'Get a Cable Modem Go to Jail' 문서다. 제목은 케이블 모뎀을 쓰다 감옥에 갈 수 있다는 뜻이고, URL의 'judy-sammel'은 관련 인물 이름으로 보인다. ※본문 미확보 — 제목 기반 요약이라 사건의 구체적 내용은 확인되지 않았다.",
+          "summary_ko": "Heretic 개발자 Philip Emanuel Weidmann의 사망 소식이 r/LocalLLaMA 커뮤니티에 올라와 Hacker News 상위로 확산됐다. ※본문 미확보 — 게시물 제목만 수집되어 경위나 사실관계는 확인되지 않았다. 제목 기반.",
           "lang": "en",
-          "published_at": "2026-11-29T17:37:49+09:00",
-          "collected_at": "2026-11-30T08:33:50+09:00",
+          "published_at": "2026-12-01T04:15:22+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
           "metrics": {
-            "points": 189,
-            "comments": 85
+            "points": 281,
+            "comments": 86
           }
         }
       ]
     },
     {
-      "topic": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "trend_score": 0.8128,
+      "topic": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "trend_score": 0.7788,
       "src_count": 1,
       "hn": {
-        "points": 226,
-        "comments": 59
+        "points": 151,
+        "comments": 128
       },
       "items": [
         {
-          "id": "21aab46584fa930a0d50a5ef91786a6ae64e513b",
-          "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-          "url": "https://arxiv.org/abs/2609.37693",
+          "id": "88174a0783cc8954dd93cfc32e91947e560a98b3",
+          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "저정밀도 행렬곱(GEMM)으로 FP64 정밀도의 행렬곱을 흉내 내는 Ozaki scheme II 계열 기법들을 하나의 가족으로 묶어, 필요한 저정밀 GEMM 횟수를 최소화하는 조합 최적화 문제로 다시 푼 논문이다. 서로소인 나머지 연산 모듈러스의 선택과 계산 방식을 함께 탐색해 임의의 형식·누산기·내부 차원에 대해 GEMM 수가 가장 적은 조합을 찾고, 가족 전체에 대한 하한도 유도했다. 그 결과 최초의 FP6 기법, 기존보다 GEMM이 적은 FP8 기법, 그리고 주어진 모듈러스 범위 안에서 최적임이 하한으로 증명된 FP4 기법을 얻었다. Blackwell GPU 3종에서 구현한 INT8·FP8·FP4 기법이 모두 네이티브 FP64보다 빨랐고, B300에서는 최대 83배에 이르렀다. ※GEMM: 범용 행렬 곱셈 연산으로, GPU 연산량의 대부분을 차지한다. ※FP64/INT8/FP4: 숫자를 표현하는 비트 정밀도로, 낮을수록 빠르지만 오차가 커진다.",
+          "summary_ko": "DoorDash 엔지니어링 블로그가 검색에 쓰는 LLM 비용을 정확도 손실 없이 98% 줄인 사례를 소개한 글이다. ※본문 미확보 — 기사 본문이 수집되지 않아 구체적인 방법은 확인할 수 없다. 제목 기반.",
           "lang": "en",
-          "published_at": "2026-11-29T15:58:25+09:00",
-          "collected_at": "2026-11-30T08:33:50+09:00",
+          "published_at": "2026-12-01T03:11:45+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
           "metrics": {
-            "points": 226,
-            "comments": 59
+            "points": 151,
+            "comments": 128
           }
         }
       ]
@@ -408,7 +433,7 @@
     {
       "source": "openai",
       "ok": true,
-      "item_count": 1455,
+      "item_count": 1458,
       "error_type": null
     },
     {
@@ -426,7 +451,7 @@
     {
       "source": "mistral",
       "ok": true,
-      "item_count": 94,
+      "item_count": 95,
       "error_type": null
     },
     {
@@ -438,7 +463,7 @@
     {
       "source": "openai_codex",
       "ok": true,
-      "item_count": 204,
+      "item_count": 211,
       "error_type": null
     },
     {
@@ -480,7 +505,7 @@
     {
       "source": "hf_blog",
       "ok": true,
-      "item_count": 919,
+      "item_count": 921,
       "error_type": null
     },
     {

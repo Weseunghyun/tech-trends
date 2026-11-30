@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-01T07:37:41+09:00",
+  "date": "2026-12-01",
+  "categories": {
+    "ai_labs": [
+      {
+        "id": "4dbb5820bd85079e01896a38ac174b36bf01e0db",
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "Ai2가 275M~2.7B 파라미터의 완전 공개 기반 모델 5종 'Olmicro'를 공개했다. 전 모델이 Gated DeltaNet 순환 레이어 80%와 완전 어텐션 20%를 섞은 하이브리드 구조에 위치 인코딩을 없앤 설계로, 64K 토큰 컨텍스트를 긴 입력에서도 적은 메모리로 처리한다. 최상위 Olmicro 2.7B는 OlmoBaseEval 5개 과제군 평균 56.5로 SmolLM3 3B(56.7)와 맞먹으면서 학습 토큰은 절반 이하(5.27조 vs 11.2조)만 썼다. 학습 데이터·코드·평가 결과와 1,000스텝마다 저장한 중간 체크포인트 1,707개를 모두 공개해, 소규모 연구실도 '능력이 언제 생기는지'를 추적할 수 있게 했다(275M은 NVIDIA B300 8GPU 노드 1대로 하루, 2.7B은 16노드로 1주일 학습). 2023년 Pythia가 맡던 역할을 현세대 모델로 잇는다는 취지다.",
+        "lang": "en",
+        "published_at": "2026-12-01T01:17:39+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "7d9b2122caf56112a11d7d952cf320c358aca51b",
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "IBM Docling 팀이 문서 한 페이지를 통째로 읽어 구조화된 문서로 바꾸는 비전-언어 모델 Granite Docling V2 두 종(2B, 500M)을 Apache 2.0으로 공개했다. 10개 문서 변환 벤치마크에서 2B가 최고 정확도를, 500M은 근접한 정확도로 단일 GPU 기준 초당 18.49페이지를 처리한다(빽빽한 페이지·작은 글씨일 때만 더 자세히 들여다보는 방식). 출력은 DocLang — IBM·NVIDIA·Red Hat·ABBYY·HumanSignal이 LF AI & Data 산하 워킹그룹에서 만든 개방 문서 포맷 — 이라, 제목·표·수식·그림이 유형과 페이지 위치, 읽기 순서를 그대로 유지한 채 Markdown/HTML/JSON으로 변환돼 검색·RAG·에이전트에 바로 쓸 수 있다. Transformers, vLLM, 애플 실리콘용 MLX-VLM에서 실행된다.",
+        "lang": "en",
+        "published_at": "2026-12-01T00:10:01+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "39c5aa0c0843bc0f843fcb454d381a1e352bceae",
+        "title": "AutoFA: Towards Targeted AI Improvement",
+        "url": "https://huggingface.co/blog/nvidia/autofa",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "NVIDIA가 모델이 '얼마나' 틀리는지가 아니라 '왜·어떻게' 틀리는지를 분석하는 오픈소스 툴킷 AutoFA를 소개했다. 평가 점수는 모델이 이미지를 잘못 봤는지, 벤치마크의 허점을 파고들었는지, 정답 자체가 틀렸는지를 구분해 주지 못하는데 각각은 학습 데이터·보상 신호·평가 환경·벤치마크 수정이라는 전혀 다른 처방을 요구한다는 문제의식이다. AutoFA는 개별 오답이 아니라 여러 실행과 벤치마크에 걸쳐 반복되는 '실패 모드'를 찾는다 — 예컨대 차트 질문(CharXiv)에서 그래프를 올바로 읽고도 '이 벤치마크가 보통 원하는 답'으로 추론을 틀어버리는 패턴, 문제에 없던 규칙을 스스로 만들어 적용하는 패턴 등이다. 미리 정해둔 오류 분류표가 새로운 실패 유형을 담지 못한다는 한계를 넘어, 계속 진화하는 분류 체계를 목표로 한다.",
+        "lang": "en",
+        "published_at": "2026-11-30T22:56:10+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "4c2f3d837df99e557526bf522e9ddd1ad3830922",
+        "title": "Introducing Mistral Multimodal Embed",
+        "url": "https://mistral.ai/news/mistral-multimodal-embed",
+        "source": "mistral",
+        "category": "ai_labs",
+        "summary_ko": "Mistral이 이미지·비디오·다국어 텍스트를 하나의 임베딩 공간에 담는 1.24B 오픈웨이트 모델 'Clipstral'(Mistral Multimodal Embed)을 Apache 2.0으로 공개했다. 구성은 409M 비전 트랜스포머 + 비디오용 50M 시공간 인코더 + 783M 텍스트 인코더이며, 14개 오픈 인코더와 37개 벤치마크(이미지/비디오 검색·분류)를 동일 조건에서 비교해 4B 이하 모델 중 이미지·비디오 검색과 분류 모두에서 1위를 기록했다. 기존 오픈 인코더들이 고해상도에서 정확도가 떨어지거나 텍스트를 32~77토큰으로 제한하고 영어만 지원하거나 비디오를 아예 다루지 못하는 데 비해, Clipstral은 원본 해상도·화면비와 임의 길이의 다국어 텍스트를 그대로 처리한다. ※임베딩: 이미지·텍스트를 같은 좌표계의 벡터로 바꿔 '가까운 것 찾기'만으로 검색·분류·중복 제거를 처리하는 기법.",
+        "lang": "en",
+        "published_at": "2026-11-30T21:00:18+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "3032eb2f1af83c2c5ef0dd7573583e78ab2936f4",
+        "title": "Edge AI in wonderland",
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "Arm이 선전 Arm Create 행사에서 보여준 온디바이스 AI 현황 정리. Qwen3-TTS 0.6B 음성합성 모델을 vivo X300 안드로이드 폰에서 직접 돌려 발표자 본인 목소리로 중국어 발표를 시작했고, 이 모델은 영어·중국어·일본어·이탈리아어 등 10개 언어를 지원한다. 갤럭시 S26에서는 Arm CPU 코어 하나에 SME2(Scalable Matrix Extension 2, 행렬 연산 가속 명령) 가속만으로 약 240ms 지연을 냈고, 31M 파라미터짜리 초소형 모델 Phonon-31M은 라즈베리파이 5에서 약 128ms·실시간 대비 2.5배 속도로 음성을 생성했다. 필자는 AI가 '펜'처럼 인터넷 연결을 의식하지 않고 쓰는 보편 기술이 되려면 기기 안에서 돌아야 한다고 주장하며, 사전 최적화된 모델을 모아둔 Arm AI Portal을 함께 소개했다.",
+        "lang": "en",
+        "published_at": "2026-11-30T20:16:32+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "56ed04547c658dca4b8f5bcd613a244341bac803",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 고객 사례 — Netomi가 OpenAI 모델로 만든 ADX(Agentic Digital Experience) Studio 소개. 기존 도구는 고객 동선과 상품 노출을 디지털 팀이 미리 설계해 둬야 했지만, ADX는 방문자가 탐색하는 동안 실시간으로 화면을 구성한다. 구매 이력·체류 시간·재고 변화 같은 신호를 읽어 기업 목표와 브랜드 정책 안에서 승인된 자산만으로 화면을 만들고, 고객 의도가 애매할 때는 'micro-elicit'이라 부르는 인라인 질문을 끼워 넣어 직접 묻는다. 기술적 핵심은 스트림 기반 에이전트 시스템, 그래프 구조의 '디지털 월드 모델', 사전 준비된 추론(primed reasoning) 세 가지로, 수십억 건의 방문을 감당할 속도와 비용을 맞추는 것이 관건이었다.",
+        "lang": "en",
+        "published_at": "2026-11-30T17:00:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "42e75c4eeacc3a395544ca7642b778bcebbce2c0",
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "샘 올트먼과 그렉 브록만 명의로 나온 OpenAI의 초지능 안전 기준 제안문. 두 가지 원칙을 내놓았다 — ① 초지능이 인간보다 얼마나 똑똑해질 수 있는지에 '시간이 지나며 조정되는 상한'을 두고, ② 능력 임계값을 넘어설 때마다 충분한 안전장치가 갖춰졌음을 입증하게 한다. 임계값의 기준 지표로는 perplexity(모델이 다음 단어를 얼마나 잘 맞히는지 나타내는 수치로, 여기서는 '모델 IQ'의 근사치로 쓰임)를 제시했고, 경쟁상 민감한 정보임에도 자사 perplexity 추이를 공개하겠다고 밝혔다. 첫 임계값 통과 기준은 '모델을 감시할 수 있는가(monitorability)'에 둬야 한다는 입장이다. 올해 9월 안전·보안 작업을 위해 최상위 모델의 학습·평가를 실제로 중단했다며, 공동 기준이 없으면 더 신중한 쪽이 경쟁에서 손해를 본다고 주장했다.",
+        "lang": "en",
+        "published_at": "2026-11-30T09:00:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "e1c113cf7eac76ad208c96511da03cf3b81e804c",
+        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 고객 사례 — 디트로이트의 소규모 보안 서비스 업체 Smart Biz iT가 ChatGPT의 상시 에이전트 'dot'을 쓰는 방식. 창업자는 자신의 dot에 'Alfred'라는 이름을 붙여 비서실장처럼 요청 분류, 일정 정리, 후속 조치 추적, 자사 제품 개발 조율을 맡긴다. 예를 들어 내부 보안 검토 증빙 수집을 시키자 Alfred가 별도 태스크를 열어 '검증된 것'과 '사람이 확인해야 할 것'을 정리해 가져왔고, 자사 제품 SecuriNav 출시 준비 중에는 결제 플로우가 기존 계정 보유를 전제하고 있어 신규 고객이 가입에서 결제까지 끝낼 수 없다는 버그를 출시 전에 잡아냈다. 창업자는 결정과 우선순위는 여전히 본인 몫이고 dot은 판단이 필요한 것만 추려 온다고 설명한다.",
+        "lang": "en",
+        "published_at": "2026-11-30T09:00:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "6687f7be62c34e4af8b14ad1fa0bb36ceef40b28",
+        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 ChatGPT의 성능 저하(회귀)를 Codex 에이전트로 자동 조사·수정하는 사내 시스템 'Performance Factory'를 공개했다. 구성은 워크플로를 설정하는 태스크 서비스, 작업을 배분하는 디스패치 루프, 클라우드에서 도는 Codex, 상태가 바뀌면 에이전트를 깨우는 구독 네 가지다. 첫 워크플로인 Regression Workflow는 성능 알림이 울리면 태스크를 열고, 에이전트가 원인을 조사해 기록하고 수정안을 올려 엔지니어 리뷰를 받은 뒤, 배포 후 또 다른 에이전트가 같은 태스크를 집어 성능이 기준선으로 돌아왔는지 확인한다. 3개월여 동안 1,700건 넘는 조사를 추적했고 600건 이상의 근본 원인을 규명했다(하루 평균 17건). 교훈으로는 엔지니어의 주의력 보호, 에이전트 변경 자체에 대한 평가, 반복되는 실패의 자가 수리화를 꼽았다.",
+        "lang": "en",
+        "published_at": "2026-11-19T17:00:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "53f2a14376dda94d54be4734bb5e7ea38842035f",
+        "title": "Inside the Codex sandbox",
+        "url": "https://openai.com/index/inside-the-codex-sandbox",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "Codex가 사용자 머신에서 명령을 실행할 때 쓰는 샌드박스의 설계를 OpenAI가 상세히 설명했다. 기본 :workspace 프로파일은 작업 디렉터리 안에는 쓰기를 허용하되 .git과 .codex는 읽기 전용으로 묶어 설정 파일이나 Git 훅 변조를 막고, 파일 읽기는 넓게 허용하며(컴파일러·SDK·라이브러리가 저장소 밖에 있어 제한하면 일반적인 빌드가 깨지기 때문 — 대신 API 키가 든 설정 파일도 읽힐 수 있다는 점이 트레이드오프), 네트워크는 기본 차단해 읽은 데이터의 외부 유출을 막는다. 권한은 permission profile로 조정하고 `codex sandbox` 명령으로 MCP 서버 같은 외부 도구를 감싸 실행할 수도 있으며, macOS·리눅스·윈도우 각각의 강제 방식과 네트워크 프록시 구현도 다룬다. 다만 로컬에 설치된 패키지(node_modules 등)에 악성 코드를 심는 식의 공격은 여전히 가능하다고 한계를 명시했다.",
+        "lang": "en",
+        "published_at": "2026-11-18T17:00:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      }
+    ],
+    "community": [],
+    "github_trending": [],
+    "codex": [],
+    "eng_blogs": [
+      {
+        "id": "7d2ca2b8649f4f28380e9a4796d2a5aae901e915",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "GitHub Copilot 코드 리뷰가 서로 독립적인 여러 AI 리뷰어를 조합해, 잡음(불필요한 지적)은 줄이면서 더 많은 버그를 찾아내는 구조를 설명한 글이다. 한 모델이 놓치는 사각지대를 다른 리뷰어가 메우게 하는 접근이다. ※본문 미확보 — 페이지 내비게이션만 수집되어 요약문 기반으로 작성.",
+        "lang": "en",
+        "published_at": "2026-12-01T02:30:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "108c94cd988fccdb4fe2c596669840fd7d5f8828",
+        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+        "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "GitHub의 비공개 취약점 보고(private vulnerability reporting) 채널을 여는 저장소가 늘고, 보안 연구자들의 이용도 역대 최대 규모에 이르렀다는 데이터 분석 글이다. 도입률, 보고에 대한 응답 시간, 보안 권고(advisory) 메타데이터의 품질, 그리고 남은 과제를 수치로 짚는다. ※본문 미확보 — 페이지 내비게이션만 수집되어 요약문 기반으로 작성.",
+        "lang": "en",
+        "published_at": "2026-12-01T01:00:00+09:00",
+        "collected_at": "2026-12-01T07:32:52+09:00",
+        "metrics": null
+      }
+    ]
+  },
+  "hot_topics": [
+    {
+      "topic": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "trend_score": 1.0,
+      "src_count": 1,
+      "hn": {
+        "points": 734,
+        "comments": 380
+      },
+      "items": [
+        {
+          "id": "bb62c582697b91f8522974f4db870c7cce73d454",
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "NVIDIA GPU용 클린룸 오픈소스 Rust 리눅스 커널 드라이버 nvdriver(nvidia_rs.ko)가 Hacker News 상위에 올랐다. NVIDIA 독점 커널 드라이버의 드롭인 대체를 목표로, 수정하지 않은 CUDA·PyTorch·cuDNN·NCCL·llama.cpp·nvidia-smi와 기존 동반 모듈(nvidia-uvm.ko 등) 위에서 그대로 동작하면서 폐쇄 드라이버가 걸어둔 인위적 제한은 재현하지 않는다 — 소비자용·데이터센터 GPU 간 PCIe/BAR1 P2P, Resizable BAR1 기본 활성화, GPUDirect RDMA, NVENC 동시 세션 제한 해제, vGPU·하이퍼바이저 허용목록 없음 등이다. GSP 이전 세대(Maxwell·Pascal·Volta)부터 Turing~Blackwell~Rubin까지 지원하고, Tesla V100에서는 HBM2 메모리 클럭을 1107MHz로 풀어 카드당 메모리 대역폭을 26.2% 높인다. 저장소는 별 1.5k·포크 127. ※클린룸: 원본 소스를 보지 않고 외부 동작만 분석해 다시 구현하는 방식(저작권 분쟁 회피).",
+          "lang": "en",
+          "published_at": "2026-11-30T21:24:47+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
+          "metrics": {
+            "points": 734,
+            "comments": 380
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Cryptanalytic result from Anthropic: paper title leaked",
+      "trend_score": 0.963,
+      "src_count": 1,
+      "hn": {
+        "points": 423,
+        "comments": 563
+      },
+      "items": [
+        {
+          "id": "a034944dd9a6b9c7691fe221bdad33b7e57d9668",
+          "title": "Cryptanalytic result from Anthropic: paper title leaked",
+          "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Anthropic이 이번 주 발표할 예정이라는 암호해독(cryptanalysis) 연구의 논문 제목이 X에 먼저 돌면서 화제가 됐다. 유출된 제목은 \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\"로, 2의 거듭제곱 원분환 위의 정수 격자·낮은 계수 모듈 격자 문제를 준다항 시간에 푸는 양자 알고리즘이라는 뜻이다. 발단은 연구자 Nadim Kobeissi가 '사본을 입수했고, 결과가 존재하며 매우 중요하다. 다만 Anthropic이 공개하기 전까지는 더 말하지 않겠다'고 밝힌 글이다. 격자 문제는 현재 표준 양자내성암호(PQC)의 수학적 기반이라 파급이 거론되지만, ※원문이 아직 공개되지 않았고 '배포된 PQC가 전부 뚫렸다'는 식의 댓글 주장은 검증되지 않은 추측이다.",
+          "lang": "en",
+          "published_at": "2026-12-01T00:41:36+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
+          "metrics": {
+            "points": 423,
+            "comments": 563
+          }
+        }
+      ]
+    },
+    {
+      "topic": "We Must Pace the Frontier, Part 2",
+      "trend_score": 0.9181,
+      "src_count": 1,
+      "hn": {
+        "points": 286,
+        "comments": 520
+      },
+      "items": [
+        {
+          "id": "e357eaaae9c80a4cc11c1f2ee94a57db81671150",
+          "title": "We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Anthropic CEO 다리오 아모데이의 에세이 'We Must Pace the Frontier' 2부. 생물학자로 출발해 2014년 AI로 옮겨 온 배경을 설명하며, AI의 위험은 확률이 고정된 주사위가 아니라 만드는 사람과 이를 규율하는 사회의 선택으로 크기가 달라진다는 것이 자신의 기본 관점이라고 밝힌다. 사이버 공격이나 생물무기 악용 가능 여부는 개발사가 어떤 안전장치를 넣고 어떻게 시험하는지에, 통제 상실 여부는 얼마나 신중히 학습시키고 내부를 들여다볼 수 있으며 이상 징후에 모델을 보류할 의지(또는 의무)가 있는지에 달렸다는 것이다. 그는 이를 '최고를 향한 경주(Race to the Top)' — 안전 기술을 공개해 업계 전체가 따라오게 만드는 전략 — 로 정리하며, 안전한 AI를 남보다 빨리 만드는 경쟁이 아니라 책임 있는 관행이 가능함을 보여 시장의 힘으로 확산시키는 것이라고 선을 긋는다. 본문은 AI 입법에 대한 제안 원칙과 Anthropic이 자발적으로 취한 조치로 이어진다.",
+          "lang": "en",
+          "published_at": "2026-11-30T22:35:52+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
+          "metrics": {
+            "points": 286,
+            "comments": 520
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Sudoku's Hidden Rule",
+      "trend_score": 0.9168,
+      "src_count": 1,
+      "hn": {
+        "points": 450,
+        "comments": 205
+      },
+      "items": [
+        {
+          "id": "1755576524d8b3a4274a7ed51c659f64d9deff6f",
+          "title": "Sudoku's Hidden Rule",
+          "url": "https://cyrusjavan.com/posts/solving-with-uniqueness",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "스도쿠에 명시돼 있지 않은 규칙 — '유효한 퍼즐의 정답은 정확히 하나' — 를 이용하는 풀이 기법 소개. 대표적인 것이 'unique rectangle'로, 직사각형을 이루는 네 칸이 모두 같은 두 후보(예: 2와 3)만 갖게 되면 해가 둘이 되어버리므로(이를 deadly pattern이라 한다) 유효한 퍼즐에는 나올 수 없고, 따라서 그 직전 상태에서 한 칸에 남아 있는 다른 후보(예: 1)를 확정할 수 있다. 두 번째는 BUG(Bivalue Universal Grave)로, 남은 빈 칸이 전부 후보 2개씩만 가지면 역시 해가 둘이 되므로, 후보가 3개인 칸이 바로 그 세 번째 값으로 확정된다. 저자는 이런 기법이 풀이의 재미를 해치지 않고 논리적으로 흥미롭다는 입장이며, 연습용으로 iOS 앱 ':) Sudoku +'의 상위 난이도를 추천한다.",
+          "lang": "en",
+          "published_at": "2026-11-30T12:49:48+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
+          "metrics": {
+            "points": 450,
+            "comments": 205
+          }
+        }
+      ]
+    },
+    {
+      "topic": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "trend_score": 0.8993,
+      "src_count": 1,
+      "hn": {
+        "points": 452,
+        "comments": 145
+      },
+      "items": [
+        {
+          "id": "aaf7a170ff7e5a106d3a16c7a904fac492a24264",
+          "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+          "url": "https://weights-as-code.pages.dev/",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "'가중치를 코드로 쓰는' 언어모델 실험. 프런티어 LLM(Gemini 4)이 직접 컴파일러 프로그램을 작성하고, 그 프로그램이 31.8B 토큰 분량의 코퍼스 통계를 7.96GiB 희소 테이블로 변환한다 — 모델 저장 용량의 97% 이상이 경사하강(학습) 없이 만들어지는 셈이고, 그 위에 올리는 103M 파라미터 네트워크만 실제로 학습한다. 단일 GPU에서 10B 토큰을 학습한 결과 FineWeb-Edu 단어 단위 perplexity 46.4로, 테이블 없는 같은 크기 모델(52.1)보다 11% 낮다(스케일링 법칙상 네트워크를 1.5배 키운 효과) 제로샷 10개 과제 평균도 1.2점 높다. 학습 후 추가되는 외부 편집 레이어는 사실 1건을 12ms·무학습으로 저장해, WikiBigEdit 1만 건 연속 편집에서 편집된 질문의 99.9%를 맞히고 무관한 답변의 98.2%를 그대로 유지하며 perplexity 변화는 0.003%에 그쳤다 — 같은 조건에서 파인튜닝·LoRA는 최대 36.3%만 기억하고 perplexity가 1,000을 넘겨 모델이 망가졌다.",
+          "lang": "en",
+          "published_at": "2026-11-30T22:00:19+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
+          "metrics": {
+            "points": 452,
+            "comments": 145
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Roc version 0.1.0, eight years in the making",
+      "trend_score": 0.8732,
+      "src_count": 1,
+      "hn": {
+        "points": 413,
+        "comments": 105
+      },
+      "items": [
+        {
+          "id": "eba37f589efb26ebf4d64eefcd83955ebe653765",
+          "title": "Roc version 0.1.0, eight years in the making",
+          "url": "https://rtfeldman.com/roc-0.1.0",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "프로그래밍 언어 Roc이 개발 착수 8년 만에 첫 번호 릴리스인 0.1.0을 냈다. 'fast, friendly, functional'을 내건 함수형 언어로, Go보다 빠른 빌드와 Rust에 근접한 실행 속도를 목표로 한다. 0.1.0은 핫 리로드를 기본 제공하는 독립 실행 바이너리와 WebAssembly로 컴파일되고, Hindley-Milner 타입 추론에 순수성(purity) 추론과 정적 디스패치를 결합했으며, FFI 없이 저수준 언어 위에 얹는 platform/application 구조를 쓴다. 성능 예시로 커뮤니티 프로젝트 roc-deflate가 C의 libdeflate 대비 중앙값 2.6%(M1 맥북 프로)·8.9%(Ryzen 3900X) 느린 수준이었다. 2024년 드러난 구조적 문제로 2025년 컴파일러를 처음부터 다시 작성해 2026년 초 마쳤으며, 저자는 0.1은 1.0이 아니라고 못 박았다(안정성을 기대하지 말라는 신호로 번호 릴리스를 미뤄왔다는 설명).",
+          "lang": "en",
+          "published_at": "2026-11-30T21:15:41+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
+          "metrics": {
+            "points": 413,
+            "comments": 105
+          }
+        }
+      ]
+    },
+    {
+      "topic": "A 5090 has more transistors than existed on the planet in 1972",
+      "trend_score": 0.8304,
+      "src_count": 1,
+      "hn": {
+        "points": 263,
+        "comments": 114
+      },
+      "items": [
+        {
+          "id": "e775e948d1025c781e971695ea3ea62c9c2e472d",
+          "title": "A 5090 has more transistors than existed on the planet in 1972",
+          "url": "https://piyh.github.io/transistor-history-vs-flagship-devices",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "RTX 5090 한 장에 들어간 트랜지스터 수가 1972년 지구상에 존재하던 트랜지스터 전부보다 많다는 비교를 다룬 시각화 페이지. ※본문 미확보 — 원 페이지가 'Cumulative Transistors vs. Personal Devices'로 이동해 리다이렉트 안내만 수집됐다. 제목 기반.",
+          "lang": "en",
+          "published_at": "2026-12-01T03:28:15+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
+          "metrics": {
+            "points": 263,
+            "comments": 114
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "trend_score": 0.8302,
+      "src_count": 1,
+      "hn": {
+        "points": 236,
+        "comments": 141
+      },
+      "items": [
+        {
+          "id": "ed54879384b5728bac2837344ab8d910f0f7905d",
+          "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+          "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "미국 국립연구소 연구진과 스타트업 Blue Frontier가 공동 개발한 염용액 기반 에어컨의 첫 실증 결과. 2025년 7월, 한낮 기온이 32~33도에 이르던 조지아주 메이컨의 와플하우스 매장 뒤에 설치했는데 주방 요리사들이 '한여름에 땀이 안 나는 건 처음'이라고 할 정도로 체감이 달랐다고 한다. 수치로도 기존 에어컨 대비 전력 사용 40% 감소, 운영비 65% 절감, 전기요금이 가장 비싼 피크 시간대 전력 사용은 89% 감소를 기록했다. 냉각과 제습을 분리해 처리하기 때문에 덥고 습한 공기를 시원하게 만드는 데 드는 에너지가 적고, 에너지를 저장해 뒀다가 한여름 오후에 자체 전력으로 돌 수 있어 전력망 과부하와 정전을 피하는 데도 도움이 된다.",
+          "lang": "en",
+          "published_at": "2026-12-01T00:30:16+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
+          "metrics": {
+            "points": 236,
+            "comments": 141
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "trend_score": 0.8228,
+      "src_count": 1,
+      "hn": {
+        "points": 281,
+        "comments": 86
+      },
+      "items": [
+        {
+          "id": "05d5efe988b7d398e1fd2f8ab78f0384473de455",
+          "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+          "url": "https://reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Heretic 개발자 Philip Emanuel Weidmann의 사망 소식이 r/LocalLLaMA 커뮤니티에 올라와 Hacker News 상위로 확산됐다. ※본문 미확보 — 게시물 제목만 수집되어 경위나 사실관계는 확인되지 않았다. 제목 기반.",
+          "lang": "en",
+          "published_at": "2026-12-01T04:15:22+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
+          "metrics": {
+            "points": 281,
+            "comments": 86
+          }
+        }
+      ]
+    },
+    {
+      "topic": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "trend_score": 0.7788,
+      "src_count": 1,
+      "hn": {
+        "points": 151,
+        "comments": 128
+      },
+      "items": [
+        {
+          "id": "88174a0783cc8954dd93cfc32e91947e560a98b3",
+          "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+          "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "DoorDash 엔지니어링 블로그가 검색에 쓰는 LLM 비용을 정확도 손실 없이 98% 줄인 사례를 소개한 글이다. ※본문 미확보 — 기사 본문이 수집되지 않아 구체적인 방법은 확인할 수 없다. 제목 기반.",
+          "lang": "en",
+          "published_at": "2026-12-01T03:11:45+09:00",
+          "collected_at": "2026-12-01T07:32:52+09:00",
+          "metrics": {
+            "points": 151,
+            "comments": 128
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "github_trending",
+      "ok": true,
+      "item_count": 16,
+      "error_type": null
+    },
+    {
+      "source": "anthropic",
+      "ok": true,
+      "item_count": 290,
+      "error_type": null
+    },
+    {
+      "source": "openai",
+      "ok": true,
+      "item_count": 1458,
+      "error_type": null
+    },
+    {
+      "source": "deepmind",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "meta_ai",
+      "ok": true,
+      "item_count": 88,
+      "error_type": null
+    },
+    {
+      "source": "mistral",
+      "ok": true,
+      "item_count": 95,
+      "error_type": null
+    },
+    {
+      "source": "xai",
+      "ok": true,
+      "item_count": 85,
+      "error_type": null
+    },
+    {
+      "source": "openai_codex",
+      "ok": true,
+      "item_count": 211,
+      "error_type": null
+    },
+    {
+      "source": "cloudflare",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "github_blog",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "aws",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "stripe",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "meta_eng",
+      "ok": true,
+      "item_count": 9,
+      "error_type": null
+    },
+    {
+      "source": "reddit_localllama",
+      "ok": false,
+      "item_count": 0,
+      "error_type": "HTTPError"
+    },
+    {
+      "source": "hf_blog",
+      "ok": true,
+      "item_count": 921,
+      "error_type": null
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    }
+  ],
+  "summaries_injected": true
+}
