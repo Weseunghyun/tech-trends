@@ -1,0 +1,627 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T07:39:02+09:00",
+  "date": "2026-12-02",
+  "categories": {
+    "ai_labs": [
+      {
+        "id": "32f300015a9033fe94b3f5049fde5652f42146a6",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+        "source": "deepmind",
+        "category": "ai_labs",
+        "summary_ko": "구글 딥마인드가 세포가 후보 치료제에 어떻게 반응하는지 예측하는 차세대 오픈 파운데이션 모델 CellGemma 를 공개했다. 수천 개의 약물·유전자 표적을 실험실 대신 가상으로 선별해 유망한 치료 전략의 우선순위를 매기는 것이 목적이다. 학술 파트너와 함께 예측을 실제 실험으로 검증했고, CAR T 면역치료에 저항성을 보이던 종양세포를 다시 치료에 반응하게 만드는 후보 약물을 찾아냈다. 약물 하나가 세포 안에서 여러 경로에 연쇄 반응을 일으키고 세포 종류 같은 맥락에 따라 반응이 달라지는 복잡성이 이 문제의 핵심이다. ※CAR T: 환자의 면역세포(T세포)를 조작해 암세포를 공격하게 만드는 치료법.",
+        "lang": "en",
+        "published_at": "2026-12-02T02:01:46+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "6c1f442dff00b5bf4eca0086c69d90b51c129510",
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+        "source": "deepmind",
+        "category": "ai_labs",
+        "summary_ko": "구글 딥마인드가 에이전트형 과학 워크벤치 Antigravity 에 '과학 문헌(Scientific Literature)' 맞춤 기능을 추가했다. 논문을 데이터셋으로 변환하고 인용을 검증해 주는 기능으로, 연구자가 문서를 뒤지는 시간을 줄이는 것이 목표다. 매년 수백만 편의 논문이 쏟아지는 가운데 핵심 측정값이 본문·그림·보충 스프레드시트에 흩어져 묻혀 있고 모든 참고문헌을 일일이 검증해야 해서, 문헌 작업이 과학적 발견의 큰 병목이 됐다는 문제의식에서 출발했다.",
+        "lang": "en",
+        "published_at": "2026-12-02T01:58:29+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "574d73863e278ecf03a82d84050cc1ce8b927592",
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 AWS re:Invent 에서 파트너십 확대를 발표했다. Amazon Bedrock 에 사이버 보안 모델을 올리고, 크레딧과 공동 엔지니어링 지원을 제공한다. Bedrock 에서 운영한 지 6개월도 안 돼 OpenAI 모델이 어느 공급사보다 빠르게 성장했고, 지난달에는 AWS 마켓플레이스를 통한 ChatGPT Enterprise 구매도 열었다. Codex 를 Bedrock 에서 쓸 수 있고, 긴 작업에서 맥락을 유지하는 'Bedrock Managed Agents for OpenAI' 가 퍼블릭 프리뷰로 나왔다. 자격 요건을 갖춘 AWS 고객은 Daybreak Red 를 통해 GPT-6 Cyber 를, Daybreak Blue 를 통해 GPT-6 Sol·Luna 를 써서 자사 애플리케이션의 악용 가능한 결함을 찾고 방어를 시험할 수 있으며, GPT-6.2 Cyber 도 곧 Bedrock 에 올라온다. JPMorgan Chase 가 이 모델들로 레드팀·모의침투를 수행 중이다. 필수 서비스 산업 고객을 대상으로 OpenAI 가 비용을 대는 AWS 크레딧을 총 2,500만 달러(고객당 5만 달러, 2027-03-31 만료) 제공한다. ※레드팀: 공격자 입장에서 방어 체계를 직접 시험해 보는 보안 활동.",
+        "lang": "en",
+        "published_at": "2026-12-02T01:30:00+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "8ce253a3f85cd04a8a0c862fedc4947bf82feb53",
+        "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "Ai2 가 완전 공개형 딥리서치(DR) 에이전트 DR Tulu 2 와, 그 학습용 모의 환경을 자동 생성하는 프레임워크 DR-Anything 을 내놨다. 증류 없이 4B 파라미터만으로 까다로운 벤치마크 10개 중 9개에서 오픈 DR 에이전트 최고 성적을 냈다. 기존 방식은 학습 중 상업용 웹 검색 API 에 의존해 비용·레이트리밋이 병목이었다 — 연구 과제 한 번에 검색이 100회 넘게 들고, 학습 1회에 약 1,000만 건의 검색 쿼리가 발생해 원조 DR Tulu 는 검색 API 비용만 회당 약 5,000달러가 들었다. DR-Anything 은 대상 웹페이지를 미리 모아 로컬에서 제공해 이 비용과 외부 의존을 없앴다. 질문 100개만으로도 새 과제 성능이 올랐고 모의 환경에서 실제 웹으로의 성능 격차는 관측되지 않았다. 최강 오픈 베이스라인(Tongyi DeepResearch) 대비 10개 벤치마크 평균 9.7점, 훨씬 큰 Nemotron 3 Super 120B-A12B 기반 에이전트 대비 8점 이상 앞섰다. 모델 가중치·방법론·학습 인프라·환경을 모두 공개한다.",
+        "lang": "en",
+        "published_at": "2026-12-02T00:56:55+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "9481c9bad7bc5229c5212752c43160fca1493ffb",
+        "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "IBM 리서치가 '모델을 바꾸지 않고 에이전트를 얼마나 개선할 수 있는가' 를 실험했다. 자사 오픈소스 에이전트 CUGA 를 GPT-OSS-120B 로 고정한 채 하니스(모델을 감싸 툴 선택·다단계 실행·최종 답변 생성을 관리하는 코드)만 손봤더니, 멀티홉 과제 성공률이 19% 에서 52.8% 로 올랐다. 처음엔 CUGA 가 툴 선택 12%·멀티홉 19% 로 같은 모델의 LangGraph ReAct 에이전트(50.5%·25.1%)에 밀렸는데, 실패를 들여다보니 원인이 모두 모델이 아니라 하니스였다. 교훈 두 가지 — 이름과 스키마가 비슷한 수백 개 API 를 한꺼번에 프롬프트에 넣으면 모델이 엉뚱한 툴을 고르거나 인자를 지어내므로 툴 선택을 별도 단계로 분리해야 하고, 코드부터 쓰는 방식은 중간 결과를 보기 전에 호출 체인 전체를 확정해 버려서 앞 단계 출력이 필요한 멀티홉에서 깨진다(한 번에 하나씩 호출하고 결과를 확인하는 네이티브 함수 호출 모드를 추가). 개선분은 벤치마크 전용 땜질이 아니라 재사용 가능한 설정 옵션으로 오픈소스 공개했다.",
+        "lang": "en",
+        "published_at": "2026-12-02T00:50:26+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "df7978377c0c98a42cb096de2a5a430a5f3193ce",
+        "title": "Voxtral Transcribe 3: Under the hood.",
+        "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+        "source": "mistral",
+        "category": "ai_labs",
+        "summary_ko": "미스트랄이 음성인식 모델군 Voxtral Transcribe 3 의 기술 상세를 공개했다. 지원 언어가 53개로 늘어 EU 공식 언어 22개와 저자원 아시아·인도계 언어를 포함한다. Small 판은 Mistral Small 4 기반으로 전사와 화자분리 모두 최고 수준이고, Mini 판은 Ministral 3B 기반으로 최대 60분 오디오를 분당 0.003달러에 처리한다. 구조는 양방향 오디오 인코더 + MLP 어댑터 + 언어 디코더를 엔드투엔드로 학습한 형태이고, 실시간판은 인과적 인코더(SwiGLU·RMSNorm·GQA)에 의미 기반 음성활동검출 헤드를 붙여 사용자의 발화 종료(EOT)를 잡아낸다 — 에이전트 응용에 필요한 기능이다. 다국어 정규화기는 오픈소스로 공개했고, 화자분리 평가에서는 기존 타이밍 기반 지표의 결함을 지적하며 전사 기반 지표를 제안했다. ※화자분리(diarization): 누가 언제 말했는지 구분하는 작업. ※컨텍스트 바이어싱: 약품명 같은 도메인 고유 어휘를 미리 알려 인식률을 높이는 기법.",
+        "lang": "en",
+        "published_at": "2026-12-01T21:00:23+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "e093bb0035b60f222f07e3c1578c99d7e55d2814",
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "허깅페이스의 2026년 가을 오픈소스 AI 생태계 보고서다. Qwen3.8-27B 가 공개 첫 달에 좋아요 13,000개를 받아 역대 가장 빠른 호응을 기록했고 3개월 만에 18,000개를 넘겼다. 좋아요 상위 오픈 모델 다수가 중국 연구소(Qwen·Kimi·DeepSeek) 소속이다. 오픈 모델은 이제 독점 프런티어에 벤치마크별로 2~5개월 뒤처지는 수준이며 비용은 대략 10분의 1이다 — 예컨대 GLM-5.2 는 Design Arena 단일턴 HTML 디자인 평가에서 Claude Fable 5 를 앞섰는데 출력 토큰 가격은 100만 토큰당 4.40달러 대 50달러다. Kimi K3 는 GPQA Diamond 93.5%, Terminal-Bench 2.1 88.3% 를 기록했다. 허브에는 공개 모델 300만 개, 데이터셋 100만 개, 스페이스 150만 개가 올라와 있고 올해 10개월 동안 약 200만 개 저장소가 늘었다. 로보틱스 데이터셋과 평가용 데이터셋은 1년 사이 15배로 늘었다.",
+        "lang": "en",
+        "published_at": "2026-12-01T07:15:02+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "6687f7be62c34e4af8b14ad1fa0bb36ceef40b28",
+        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 ChatGPT 의 성능 저하를 자동으로 찾아 고치는 'Performance Factory' 를 공개했다. Codex 에이전트가 클라우드에서 도는 자율 시스템으로, 핵심인 회귀(Regression) 워크플로는 성능 알림이 뜨면 태스크를 열고 에이전트가 원인을 조사해 기록하고 수정안을 제안하면 엔지니어가 검토하며, 배포 후에는 다른 에이전트가 같은 태스크를 집어 성능이 기준선으로 돌아왔는지 확인한다. 3개월 남짓 동안 1,700건 넘는 조사를 추적해 600건 이상의 근본 원인을 밝혔다 — 하루 17건꼴이다. 팀의 작업 방식은 수작업 조사 → Codex 와 협업 → 조사 절차를 공유 스킬로 캡처 → 에이전트 팩토리 순으로 진화했고(이전에 쌓인 성능 분석 도구만 30개가 넘는다), 교훈으로 엔지니어의 주의력을 보호할 것, 에이전트 변경 자체도 평가할 것, 반복되는 실패는 자가 복구로 돌릴 것을 꼽았다.",
+        "lang": "en",
+        "published_at": "2026-11-19T17:00:00+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "53f2a14376dda94d54be4734bb5e7ea38842035f",
+        "title": "Inside the Codex sandbox",
+        "url": "https://openai.com/index/inside-the-codex-sandbox",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 Codex 샌드박스의 설계를 설명했다. Codex 가 사용자 머신에서 명령을 실행할 때 파일시스템과 네트워크 접근을 사용자가 정한 범위로 제한하는 장치다. 기본 :workspace 프로파일은 작업 디렉터리 쓰기는 허용하되 .git 과 .codex 는 읽기 전용으로 묶어 Git 훅이나 설정 파일 변조를 막고, 읽기는 넓게 허용하며(컴파일러·SDK·라이브러리가 저장소 밖에 있어서인데, 대신 API 키가 든 설정 파일도 읽힐 수 있다는 트레이드오프가 있다), 네트워크는 차단해 데이터 유출을 막는 대신 의존성 다운로드 같은 정상 작업도 함께 막힌다. 한계도 솔직히 적었다 — Git 이 무시하는 node_modules 안의 패키지에 악성 코드를 심으면 git status 에 안 잡히고, 에디터가 저장할 때 그 코드를 샌드박스 밖에서 실행할 수 있다. 그래서 샌드박스는 심층 방어의 한 겹이고 학습·정렬이 나머지를 맡는다는 입장이다. VM·컨테이너 대신 macOS·리눅스·윈도우 각각의 OS 기능으로 구현했고, codex sandbox 명령으로 MCP 서버 같은 외부 프로세스를 감싸는 데도 재사용할 수 있다.",
+        "lang": "en",
+        "published_at": "2026-11-18T17:00:00+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "de4cf53f9db96311cdf47867a4e06ac73ec122a0",
+        "title": "Scaling Git at OpenAI",
+        "url": "https://openai.com/index/scaling-git-at-openai",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 Git 호환 백엔드 Pando 를 만들어 사내 모노레포 전체를 옮겼다. Codex 로 병렬 작업이 폭증하면서 브랜치·푸시·머지·페치가 함께 늘었고, 작년 말부터는 페치·푸시가 느려지고 머지가 실패해 신뢰성이 때때로 90% 아래로 떨어졌다. 목표는 두 가지 — 여러 브랜치로의 동시 푸시에 최적화된 수평 확장 쓰기, 그리고 클라이언트가 가용 대역폭을 다 쓸 만큼 빠른 읽기 처리량이다. Git 프로토콜과 클라이언트 호환을 유지해 엔지니어도 에이전트도 쓰던 방식 그대로 쓴다. 운영 결과 푸시 지연 중앙값이 약 5배 줄었고 하루에 1페타바이트에 가까운 Git 데이터를 전송한다. 브랜치별로 갱신을 독립 조율하는 대신 여러 브랜치를 함께 보면 시점이 어긋날 수 있다는 트레이드오프를 택했고, 페치마다 새로 만드는 대신 팩파일을 재사용한다. 클라이언트 개선분은 upstream Git 프로젝트에 기여할 계획이다. ※모노레포: 회사의 모든 코드를 하나의 저장소에 두는 방식.",
+        "lang": "en",
+        "published_at": "2026-11-03T00:30:00+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      }
+    ],
+    "community": [],
+    "github_trending": [],
+    "codex": [],
+    "eng_blogs": [
+      {
+        "id": "14b2335164c88a8bad12675dd487ec659192bd37",
+        "title": "AWS builds for more ambitious agents",
+        "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
+        "source": "aws",
+        "category": "eng_blogs",
+        "summary_ko": "AWS 가 re:Invent 에서 에이전트를 대규모로 돌리기 위한 발표를 모았다. 오픈 웨이트 모델 Amazon Ergo, AWS Greenlight, 그리고 Bedrock·Graviton5·Trainium 의 새 기능들로 품질·비용·통제를 맞추겠다는 구성이다. ※본문 미확보 — 발표 요약문 기반(기사 본문 대신 사이트 내비게이션만 수집됨).",
+        "lang": "en",
+        "published_at": "2026-12-02T02:52:24+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "abc56a89d57ed6db880093fd40e7a44bb95be25d",
+        "title": "AWS is making a higher standard of security possible",
+        "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible",
+        "source": "aws",
+        "category": "eng_blogs",
+        "summary_ko": "AWS 가 re:Invent 에서 보안 제품군을 확장했다. AWS Continuum 에 소프트웨어 공급망·위협·에이전트 관련 기능을 추가하고, AWS Assurance 를 새로 출시했으며, AWS WAF 와 Certificate Manager 에도 기능을 더했다. 보안팀이 AI 를 써서 더 높은 보안 기준을 세우도록 한다는 방향이다. ※본문 미확보 — 발표 요약문 기반. ※WAF: 웹 애플리케이션 방화벽.",
+        "lang": "en",
+        "published_at": "2026-12-02T01:32:44+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "d6163a6a77f09ad246606f0a0ae20bd182d24403",
+        "title": "AWS builds new paths from idea to app for developers",
+        "url": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers",
+        "source": "aws",
+        "category": "eng_blogs",
+        "summary_ko": "AWS 가 개발자와 코딩 에이전트가 아이디어에서 앱까지 가는 경로를 다듬었다. 최신 웹앱 배포용으로 새로 만든 AWS Amplify, 팀 단위로 공유하는 Kiro Crew, 로컬 검증용 AWS Emulator, Lambda Web Functions 등이 포함된다. ※본문 미확보 — 발표 요약문 기반.",
+        "lang": "en",
+        "published_at": "2026-12-01T12:30:48+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "ca5d3e830d7812c01ef3101e2c2b5e9b71fc940b",
+        "title": "Post-quantum cryptography is still safe",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe",
+        "source": "cloudflare",
+        "category": "eng_blogs",
+        "summary_ko": "클라우드플레어가 '양자내성암호(PQC)는 여전히 안전하다' 고 정리했다. 앤트로픽이 PQC 의 토대인 격자 문제에 대한 새 수학 결과를 발표하면서 불안이 일었지만, 그 공격을 실제로 돌리려면 아직 존재하지 않는 규모의 양자컴퓨터가 필요하고 실행 시간도 은하의 수명보다 길다는 것이다. 따라서 지금 암호화된 데이터와 인터넷 연결은 안전하다는 결론이다. ※본문 미확보 — 요약문 기반(기사 본문 대신 태그 목록만 수집됨). ※격자 문제: 양자컴퓨터로도 풀기 어렵다고 여겨져 차세대 암호의 기반이 되는 수학 문제.",
+        "lang": "en",
+        "published_at": "2026-12-01T10:04:14+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "a404d4615ff2ffe74d357aa435b0bad8affae0d2",
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "GitHub 이 Copilot 코드 리뷰의 내부 구조를 설명했다. 서로 독립적인 여러 AI 리뷰어를 조합해, 찾아내는 버그는 늘리면서 쓸데없는 지적(노이즈)은 줄이는 방식이다. ※본문 미확보 — 요약문 기반.",
+        "lang": "en",
+        "published_at": "2026-12-01T02:30:00+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "ed87db155de0a9b99b143a1ec6888f0ff92f9481",
+        "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+        "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "GitHub 이 비공개 취약점 신고(private vulnerability reporting) 채택 현황을 데이터로 정리했다. 이 비공개 창구를 여는 저장소가 늘고 있고 보안 연구자들의 이용도 사상 최대 규모다. 채택률, 응답 시간, 보안 권고(advisory) 메타데이터 품질, 그리고 남은 과제를 데이터로 짚는다. ※본문 미확보 — 요약문 기반.",
+        "lang": "en",
+        "published_at": "2026-12-01T01:00:00+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "8a2a155f0c1c8dfe3c865a62348f2efcc0d61163",
+        "title": "Art of play in the age of AI",
+        "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "코드가 그 어느 때보다 빨리 나오는 만큼, 순전히 재미로 하는 프로젝트에 쓸 시간이 생겼다는 이야기. 그런 '놀이' 과정에서 개발자로서 무엇을 배울 수 있는지 다룬다. ※본문 미확보 — 요약문 기반.",
+        "lang": "en",
+        "published_at": "2026-11-26T01:00:00+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "6abe1afb8f1f9d20b4ee8b980c65a7afedf294d0",
+        "title": "How to choose the next safe step in application modernization",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "레거시 애플리케이션 현대화를 안전하게 한 걸음씩 진행하는 방법을 다룬 글이다. 현재 상태를 진단하고, 범위가 분명히 제한된 다음 단계를 고른 뒤, 그 방법 자체를 GitHub Copilot 에이전트 스킬로 만들어 재사용하는 흐름을 제시한다. ※본문 미확보 — 요약문 기반.",
+        "lang": "en",
+        "published_at": "2026-11-26T00:00:00+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "73d620500d363b9a2ec41dd5447dea95daad3158",
+        "title": "These are the gifts developers will actually want",
+        "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "개발자에게 줄 만한 연말 선물 추천 모음이다. GitHub 의 블랙프라이데이 할인 안내도 함께 실렸다. ※본문 미확보 — 요약문 기반.",
+        "lang": "en",
+        "published_at": "2026-11-25T01:00:00+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      },
+      {
+        "id": "1933b50a235fc800b02384bf024e68f949225b0a",
+        "title": "The best things in open source are built together",
+        "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "GitHub 이 새 오픈소스 프로젝트 두 가지를 공개했다. 협업을 위한 Replica 와, 접근성을 위한 Open Source Accessibility Framework 다. ※본문 미확보 — 요약문 기반.",
+        "lang": "en",
+        "published_at": "2026-11-20T01:00:00+09:00",
+        "collected_at": "2026-12-02T07:32:44+09:00",
+        "metrics": null
+      }
+    ]
+  },
+  "hot_topics": [
+    {
+      "topic": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "trend_score": 1.0,
+      "src_count": 2,
+      "hn": {
+        "points": 147,
+        "comments": 35
+      },
+      "items": [
+        {
+          "id": "32f300015a9033fe94b3f5049fde5652f42146a6",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+          "source": "deepmind",
+          "category": "ai_labs",
+          "summary_ko": "구글 딥마인드가 세포가 후보 치료제에 어떻게 반응하는지 예측하는 차세대 오픈 파운데이션 모델 CellGemma 를 공개했다. 수천 개의 약물·유전자 표적을 실험실 대신 가상으로 선별해 유망한 치료 전략의 우선순위를 매기는 것이 목적이다. 학술 파트너와 함께 예측을 실제 실험으로 검증했고, CAR T 면역치료에 저항성을 보이던 종양세포를 다시 치료에 반응하게 만드는 후보 약물을 찾아냈다. 약물 하나가 세포 안에서 여러 경로에 연쇄 반응을 일으키고 세포 종류 같은 맥락에 따라 반응이 달라지는 복잡성이 이 문제의 핵심이다. ※CAR T: 환자의 면역세포(T세포)를 조작해 암세포를 공격하게 만드는 치료법.",
+          "lang": "en",
+          "published_at": "2026-12-02T02:01:46+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": null
+        },
+        {
+          "id": "0a209611f4bf5e69587c051e2d1888a6bf73320f",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "해커뉴스에서 화제가 된 구글 딥마인드의 CellGemma 발표. 사람 세포가 후보 치료제에 어떻게 반응할지 예측하는 오픈 파운데이션 모델로, 수천 개의 약물과 유전자 표적을 실험 대신 가상으로 선별해 유망한 치료 전략을 추려 준다. 학술 파트너와 함께 예측을 실험실에서 검증했고, CAR T 면역치료에 저항성이던 종양세포를 다시 치료에 반응하게 만드는 후보 약물을 찾아냈다. 약물 하나가 세포 내 여러 경로에 연쇄 반응을 일으키고 세포 종류에 따라 반응이 달라져 지금까지는 후보를 고를 신뢰할 만한 방법이 없었다는 점이 배경이다. ※CAR T: 환자의 면역세포를 조작해 암을 공격하게 하는 치료법.",
+          "lang": "en",
+          "published_at": "2026-12-02T02:06:27+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": {
+            "points": 147,
+            "comments": 35
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "trend_score": 0.9256,
+      "src_count": 1,
+      "hn": {
+        "points": 655,
+        "comments": 287
+      },
+      "items": [
+        {
+          "id": "2fab1b5d17b3d0b46d06d1876070ce27e988ca80",
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://aboutamazon.com/amazon-ergo",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "아마존이 공개한 오픈 웨이트 모델 Amazon Ergo 소개. 제목이 내세우는 특징은 빠른 속도와 비용 효율이다. 같은 날 수집된 AWS re:Invent 발표 글에도 Ergo 가 주요 신규 발표로 함께 언급된다. ※본문 미확보 — 제목 기반. ※오픈 웨이트: 모델 가중치를 공개해 직접 내려받아 돌릴 수 있는 형태.",
+          "lang": "en",
+          "published_at": "2026-12-02T02:52:30+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": {
+            "points": 655,
+            "comments": 287
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Cryptopocalypse",
+      "trend_score": 0.8655,
+      "src_count": 1,
+      "hn": {
+        "points": 397,
+        "comments": 232
+      },
+      "items": [
+        {
+          "id": "d4367fbb365234800117d236be5803dd9b291337",
+          "title": "Cryptopocalypse",
+          "url": "https://argmin.net/p/cryptopocalypse",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "argmin.net(Ben Recht 의 블로그)에 올라온 'Cryptopocalypse' 라는 글이 해커뉴스에서 화제가 됐다. ※본문 미확보 — 제목 기반이라 내용은 확인하지 못했다.",
+          "lang": "en",
+          "published_at": "2026-12-02T00:37:49+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": {
+            "points": 397,
+            "comments": 232
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Advent of Code 2026",
+      "trend_score": 0.8535,
+      "src_count": 1,
+      "hn": {
+        "points": 247,
+        "comments": 471
+      },
+      "items": [
+        {
+          "id": "8a34a31e54d25f99d53d12eba606ed8ab0d19e65",
+          "title": "Advent of Code 2026",
+          "url": "https://adventofcode.com/",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "매년 12월에 열리는 프로그래밍 퍼즐 이벤트 Advent of Code 의 2026년판이 시작됐다. 12월 1일부터 하루에 하나씩 퍼즐이 공개되고 참가자들은 언어를 가리지 않고 풀어 리더보드를 겨룬다. 수집된 페이지에서는 달력·리더보드·스폰서(제인 스트리트 등) 정보만 확인됐다. ※본문 미확보 — 페이지 구조상 퍼즐 본문은 로그인 후에만 보인다.",
+          "lang": "en",
+          "published_at": "2026-11-30T20:52:50+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": {
+            "points": 247,
+            "comments": 471
+          }
+        }
+      ]
+    },
+    {
+      "topic": "C++ needs to catch up",
+      "trend_score": 0.8477,
+      "src_count": 1,
+      "hn": {
+        "points": 289,
+        "comments": 306
+      },
+      "items": [
+        {
+          "id": "840371f9b79569df263773d28e154a7af0389373",
+          "title": "C++ needs to catch up",
+          "url": "https://vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "'C++ 는 따라잡아야 한다(C++ needs to catch up)' 는 제목의 Vinnie Falco(Boost 라이브러리 기여자) 글이 해커뉴스에서 화제가 됐다. ※본문 미확보 — 제목 기반이라 구체적 주장은 확인하지 못했다.",
+          "lang": "en",
+          "published_at": "2026-12-01T17:18:00+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": {
+            "points": 289,
+            "comments": 306
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Goals don't work. Rely on your values",
+      "trend_score": 0.8377,
+      "src_count": 1,
+      "hn": {
+        "points": 374,
+        "comments": 149
+      },
+      "items": [
+        {
+          "id": "7a1218d41d2de27677727e7b7d138e040c6a668a",
+          "title": "Goals don't work. Rely on your values",
+          "url": "https://adam.ci/train/goals-do-not-work",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "'목표는 작동하지 않는다, 가치에 기대라' 는 생산성 에세이. 목표를 세우는 일과 실제로 달성하는 일은 별개라는 것이 요지다. 우리는 이미 하고 있는 일이 아니라 '하고 싶다고 생각하는 일' 을 기준으로 목표를 세우기 때문에, 목표를 이루려면 새 습관을 끼워 넣고 일상 루틴을 바꿔야 한다. 그런데 '인생을 바꾼다' 는 건 먼 미래의 추상적인 결심이 아니라 오늘·내일, 그리고 그 뒤 매일의 일과를 실제로 교체하는 일이라서 — 12월 31일에 주 3회 운동을 상상하는 건 즐겁지만 지금 하는 어떤 활동을 운동으로 바꿀지 고르는 건 괴롭다 — 야심 찬 목표일수록 미뤄지고 잊힌다. 저자는 목표에서 출발하는 대신 '삶의 내용' 자체를 들여다보고 일과를 설계하는 방식을 자기 계획 시스템으로 제안한다.",
+          "lang": "en",
+          "published_at": "2026-12-01T20:00:09+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": {
+            "points": 374,
+            "comments": 149
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Michael Caine has died",
+      "trend_score": 0.8365,
+      "src_count": 1,
+      "hn": {
+        "points": 371,
+        "comments": 148
+      },
+      "items": [
+        {
+          "id": "60ac92a8e32976f595308ea3f090107f84accd5c",
+          "title": "Michael Caine has died",
+          "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "배우 마이클 케인 경이 12월 1일 런던 자택에서 93세로 별세했다. 가족이 발표했으며 '바라던 대로 평온하게, 가족들에 둘러싸여' 눈을 감았다고 전했다. 60년에 걸친 경력 동안 160편의 영화에 출연했고 'Hannah and Her Sisters'(1986)와 'The Cider House Rules' 로 아카데미 남우조연상을 두 차례 받았다. 'Alfie'(1966), 배트맨 시리즈 등이 대표작으로 꼽힌다.",
+          "lang": "en",
+          "published_at": "2026-12-02T02:09:12+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": {
+            "points": 371,
+            "comments": 148
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "trend_score": 0.8048,
+      "src_count": 1,
+      "hn": {
+        "points": 294,
+        "comments": 124
+      },
+      "items": [
+        {
+          "id": "61444d911f5b1f9637656604bd05df9f3ecf5caf",
+          "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+          "url": "https://requesty.ai/blog/claude-5-minute-prompt-cache",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "코딩 에이전트 트래픽 30일치(2026-10-24~11-22, Claude Code·OpenCode·Codex·Pi·Kilo)를 분석해 프롬프트 캐시 만료가 요금에 미치는 영향을 측정한 글이다. Claude 총 요금의 23.1% 가 개발자가 자리를 비운 사이 만료된 캐시를 다시 쓰는 데 들어갔고, 같은 조건에서 GPT 는 9.3% 였다. 30분이 넘는 휴식에서는 양쪽 다 캐시가 사라져 비슷하지만(Claude 7.8%, GPT 8.5%), 5~30분 구간에서는 Claude 가 15.2% 를 잃고 GPT 는 0.8% 만 잃는다. 원인은 기본 캐시 유효시간(TTL) 차이다 — 토큰 배수는 양쪽 모두 캐시 읽기 입력가의 0.05배, 캐시 쓰기 1.25배로 같은데, 기본 TTL 이 Claude 는 5분, GPT 는 최소 30분이다. 21만 토큰짜리 Opus 5.5 세션에서 8분만 쉬어도 0.04달러짜리 캐시 읽기가 1.05달러짜리 캐시 쓰기로 바뀌고, 해당 구간 Opus 5.5 일시정지의 81% 에서 이 일이 벌어진다. 장기 TTL 옵션은 Claude 가 1시간(쓰기 2.0배), GPT 가 12시간(2.5배, Responses API)이다. ※프롬프트 캐시: 매 턴 반복 전송되는 앞부분을 저장해 싸게 재사용하는 기능. ※TTL: 캐시가 유지되는 시간.",
+          "lang": "en",
+          "published_at": "2026-12-02T01:27:59+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": {
+            "points": 294,
+            "comments": 124
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Micromorts – visualizing your chances of dying doing everyday activities",
+      "trend_score": 0.8034,
+      "src_count": 1,
+      "hn": {
+        "points": 271,
+        "comments": 142
+      },
+      "items": [
+        {
+          "id": "0b64819e470fecda43c484b9e05b31027cc3386c",
+          "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+          "url": "https://hugo0.com/micromorts",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "일상 활동의 사망 위험을 '마이크로모트' 단위로 비교해 보여 주는 인터랙티브 페이지다. 1 마이크로모트는 100만분의 1의 사망 확률로, 1970년대 Ronald Howard 가 제안하고 David Spiegelhalter 가 대중화한 단위다. 영국에서 1,000km 를 운전하면 약 1 마이크로모트이고, 평균적인 미국 30세가 7시간을 사는 것도 비슷한 수준이다. 계산은 '마이크로모트 = 10⁶ × 사망자 ÷ 노출' 로 하고, 사망자와 노출을 같은 인구·기간에서 가져와 출처를 원문 그대로 인용한다. 177개 항목을 담았고 각 값에 90% 구간을 붙였는데, 사망 건수의 포아송 오차와 분모·정의의 불확실성을 결합한 것이다. 집계 대상은 '점프 도중', '수술 후 90일 이내' 처럼 명시된 구간의 급성 위험뿐이라, 예컨대 신장 기증 311 마이크로모트는 수술 후 90일까지만 보고 이후의 신부전은 제외한다. 비교 기준점은 2024년 미국 생명표 기준 30세의 하루 3.48 마이크로모트다.",
+          "lang": "en",
+          "published_at": "2026-12-01T23:13:59+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": {
+            "points": 271,
+            "comments": 142
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Ty 1.0: Fast Python type checker and language server",
+      "trend_score": 0.7965,
+      "src_count": 1,
+      "hn": {
+        "points": 328,
+        "comments": 84
+      },
+      "items": [
+        {
+          "id": "224096a5afab3620eb29c9eec18ee654132aa99c",
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Astral 이 러스트로 만든 파이썬 타입 체커 겸 언어 서버 ty 의 1.0 정식판을 내놨다. mypy·Pyright·Pyrefly 의 대안을 표방하며, 이미 OpenAI 의 기본 타입 체커로 수백만 줄의 핵심 파이썬 코드를 검사하고 있다 — 이관 결과 검사 시간이 중앙값 24배 빨라지고 최대 메모리 사용량은 73% 줄었다. 벤치마크에서는 18개 프로젝트 중 16개에서 가장 빨랐고 기하평균으로 Pyrefly 보다 1.46배, Zuban 보다 3.56배 빠르다(둘 다 러스트로 작성된 경쟁 도구). 에디터에서 수정 후 진단을 갱신하는 속도는 17개 중 14개에서 가장 빨랐다(Pyrefly 대비 7.73배, Zuban 대비 3.22배). 구조 자체를 '증분 처리' 중심으로 설계한 덕이다. 채택도 빨라서 PyPI 다운로드가 2025년 10월 대비 29배 늘었고, 다운로드 상위 25,000개 패키지 감사에서 타입 체커를 쓰는 저장소의 11.6% 가 ty 를 써 mypy·Pyright 에 이어 3위, 최근 1년 안에 만들어진 저장소로 좁히면 22.6% 다. uv tool install ty@latest 로 설치한다.",
+          "lang": "en",
+          "published_at": "2026-12-02T01:55:20+09:00",
+          "collected_at": "2026-12-02T07:32:44+09:00",
+          "metrics": {
+            "points": 328,
+            "comments": 84
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "github_trending",
+      "ok": true,
+      "item_count": 16,
+      "error_type": null
+    },
+    {
+      "source": "anthropic",
+      "ok": true,
+      "item_count": 290,
+      "error_type": null
+    },
+    {
+      "source": "openai",
+      "ok": true,
+      "item_count": 1459,
+      "error_type": null
+    },
+    {
+      "source": "deepmind",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "meta_ai",
+      "ok": true,
+      "item_count": 88,
+      "error_type": null
+    },
+    {
+      "source": "mistral",
+      "ok": true,
+      "item_count": 96,
+      "error_type": null
+    },
+    {
+      "source": "xai",
+      "ok": true,
+      "item_count": 85,
+      "error_type": null
+    },
+    {
+      "source": "openai_codex",
+      "ok": true,
+      "item_count": 209,
+      "error_type": null
+    },
+    {
+      "source": "cloudflare",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "github_blog",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "aws",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "stripe",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "meta_eng",
+      "ok": true,
+      "item_count": 9,
+      "error_type": null
+    },
+    {
+      "source": "reddit_localllama",
+      "ok": false,
+      "item_count": 0,
+      "error_type": "HTTPError"
+    },
+    {
+      "source": "hf_blog",
+      "ok": true,
+      "item_count": 922,
+      "error_type": null
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    }
+  ],
+  "summaries_injected": true
+}
