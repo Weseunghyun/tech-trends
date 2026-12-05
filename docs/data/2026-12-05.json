@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-05T21:46:12+09:00",
+  "date": "2026-12-05",
+  "categories": {
+    "ai_labs": [
+      {
+        "id": "9d208886566157201476ec2257b0891d4e120b65",
+        "title": "Expanding AI access for California’s public servants",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI for Government 이 캘리포니아주와 주 전역 협약을 맺어, 주·지방정부 직원이 ChatGPT Enterprise 를 1인당 월 플랫폼 비용 없이 사용료 50% 할인으로 쓸 수 있게 했다. 최소 좌석 수나 최소 지출 약정이 없어 소규모 카운티·시도 필요한 만큼만 시작할 수 있고, 약 4천만 주민 대상 행정 처리 속도와 공공 프로그램 안내 개선이 목표다. 선례로 미네소타에서는 번역 초안 작업이 수 주에서 48시간 이내로 줄었고, 노스캐롤라이나 주 재무부는 주민에게 지급해야 할 돈을 보유한 기업을 찾는 데 활용했다. OneGov 2.0 이니셔티브의 일부이며 12월 10일 설명 웨비나가 예정돼 있다.",
+        "lang": "en",
+        "published_at": "2026-12-05T01:00:00+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "294380d1fa5d8b939a007dc3485a753b26291856",
+        "title": "Ash: a leading Physical AI model built for the edge",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "Multiverse Computing 이 자사 CompactifAI 압축 기술을 Physical Intelligence 의 오픈소스 로봇 모델 π0.5 에 적용해 만든 소형 VLA 모델 Ash 를 공개했다(※VLA: 카메라 영상과 문장 지시를 받아 로봇 동작을 출력하는 비전-언어-행동 모델). Ash-Droid 1.51B·Ash-Libero 1.46B 파라미터로 원본 3.62B 대비 약 60% 작아졌고 가중치 파일은 7.47GB → 약 3GB 로 줄었는데, 벤치마크는 오히려 올랐다(MolmoSpaces 20.5%→30.8%, RoboLab 30.6%→41.8%, LIBERO-PRO 53.7%→58.1%). 지연은 40~50% 감소하고 메모리는 절반이라, 원본이 메모리 부족으로 올라가지 못하던 Jetson Orin Nano Super 8GB 에서 230ms 로 돌아가고 Raspberry Pi 5(INT8)에서는 16.9초 → 7.1초로 2.4배 빨라졌다. 작업 순서는 텐서 네트워크 분석 → 압축 → 원본을 교사로 둔 재학습(healing) → 파인튜닝 4단계다.",
+        "lang": "en",
+        "published_at": "2026-12-05T00:30:06+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "6c7d117aaa8ba0fcb7505ee00f489d52b74dc320",
+        "title": "Sierra completes 3 months of work in 2 days with Codex",
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "AI 상담 에이전트 기업 Sierra 가 사내 AI 플랫폼 'Pinecone' 을 Codex 로 구축한 사례다. 에이전트 하네스(※모델 주변에서 도구 사용과 작업 수행을 관리하는 소프트웨어)를 직접 만들면 팀 단위로 수개월이 걸리는데, Codex app server 에 연결해 도구·MCP 연결·스킬·스레드 관리를 맡기고 1주 만에 엔드투엔드 클라우드 에이전트를 가동시켰다. 사내 출시 3개월 만에 직원 90% 이상이 사용하게 됐고, 플랫폼 전반을 손봐야 하는 역할 기반 접근 제어(RBAC) 추가는 원래 최소 한 분기(약 3개월)로 잡았던 작업을 2일에 끝냈다.",
+        "lang": "en",
+        "published_at": "2026-12-04T09:00:00+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "dbb2285f26a4166af3115c22229b367bca84b54e",
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "url": "https://huggingface.co/blog/qwen4",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "알리바바 Qwen 팀이 Qwen4-35B-A3B 를 공개했다. 네이티브 멀티모달 MoE 구조로(※MoE: 토큰마다 전체 전문가 중 일부만 활성화하는 방식) 라우팅 전문가 256개, 주 파라미터 약 35B 중 토큰당 약 3.8B 만 활성화되며 여기에 레이어별 n-gram 임베딩(PLE) 약 20.5B 가 더해져 총 약 56B 다. 텍스트·이미지·비디오 입력을 네이티브로 받고 컨텍스트는 100만 토큰, 라이선스는 Apache-2.0 이다. 텍스트 디코더는 4개 레이어 패턴을 10회 반복하는데 앞 3개는 고정 크기 메모리를 갱신하는 Gated DeltaNet, 4번째는 토큰을 4개 단위 그룹으로 묶어 최대 512그룹(약 2,048토큰)만 골라 보는 Qwen Sparse Attention 이다. transformers·llama.cpp·vLLM·SGLang·MLX·TRL 등에 day-0 지원이 들어갔고 BF16/FP8/GGUF 체크포인트와 reasoning_effort 단계 조절(xhigh/high/low/off)을 제공한다.",
+        "lang": "en",
+        "published_at": "2026-12-04T09:00:00+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "2e54e22cac874bfc9fd6452617d6ecb8a5b65d3e",
+        "title": "Content authenticity and detection tools for generative AI transparency",
+        "url": "https://mistral.ai/news/content-authenticity",
+        "source": "mistral",
+        "category": "ai_labs",
+        "summary_ko": "Mistral 이 생성물 표시(marking)와 탐지 기능을 제품·추론 계층에 도입했다. 출력물 자체에 사람 눈에 보이지 않고 기계만 탐지하는 신호를 넣는 워터마킹과, 디지털 서명·타임스탬프를 담은 C2PA 표준 메타데이터(※C2PA: 콘텐츠 출처·이력 표시를 위한 개방 기술 표준) 두 가지를 독립적으로 함께 쓴다. Vibe 에서는 기본 상시 활성(OCR·음성 전사 모델 제외)이고, Studio·API 사용자는 추론 단계에서 켜고 끌 수 있게 했다 — 자체 또는 제3자 표시 솔루션을 하류에 두려는 조직을 고려한 것이다. 탐지용 API 와 공개 검증 페이지도 같이 공개했으며, EU AI Act 등 각국 규제 대응을 명시적 배경으로 든다.",
+        "lang": "en",
+        "published_at": "2026-12-02T19:43:32+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "97eeb16efc6f3bb58aa1dd101b9045238002c017",
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "Amazon·Anthropic·Apple·Cloudflare·Google·Microsoft·OpenAI·Oracle 이 미국 정부 지침을 지지하는 공동 성명을 냈다. 조직들이 NIST 의 양자내성암호(PQC) 표준 알고리즘으로 옮기고 그 이전을 최대한 앞당길 것을 촉구하며, 인터넷 전반에서 이 전환을 구현하는 조직과 정부를 지원하겠다는 내용이다(※PQC: 양자컴퓨터로도 깨기 어렵도록 설계된 암호 알고리즘). 내용 자체는 짧은 지지 선언이다.",
+        "lang": "en",
+        "published_at": "2026-12-02T17:00:00+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "7a06834cd28ce19f3cb8be2ae2c2736ab60849e2",
+        "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+        "url": "https://mistral.ai/news/glm-5-4",
+        "source": "mistral",
+        "category": "ai_labs",
+        "summary_ko": "Z.ai 의 최신 코딩·에이전트 플래그십 모델 GLM-5.4 가 공개 당일(day zero) Mistral Cloud 에 올라갔다. Z.ai 의 Loop Transformer 구조를 처음 적용한 모델로, GLM-5 베이스의 28개 레이어를 두 번 반복해 재사용함으로써 파라미터를 늘리지 않고 추론 깊이만 키운 것이 특징이다. 이미지 입력을 받아 UI 스크린샷이나 아키텍처 다이어그램에서 바로 작업할 수 있고, 컨텍스트 최대 100만 토큰·출력 최대 128K, thinking 모드·함수 호출·컨텍스트 캐싱·구조화 출력을 지원하며 활성 파라미터는 750B 다. 가격은 GLM-5.3 과 동일하게 입력 $1.4/M, 캐시된 입력 $0.14/M, 출력 $4.4/M 이고, EU 리전 엔드포인트와 제로 데이터 보존이 적용된다.",
+        "lang": "en",
+        "published_at": "2026-12-02T14:19:19+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "a7ba952ed867e5a71a7be750b8ccc5a136672cef",
+        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 와 Salesforce 가 파트너십을 확대했다. 베타로 공개된 강화 Salesforce 플러그인으로 ChatGPT 에서 음성으로 고객 정보를 짚어보고, 상시 에이전트 'dots' 에 진행 중인 업무를 위임할 수 있다 — 예컨대 미팅 브리핑을 계속 최신으로 유지하다가 지원 이슈가 격상되면 Salesforce 에서 최신 내용을 가져와 Slack 에 먼저 알리는 식이다. Sales Cloud 신규 스킬에 더해 Marketing Cloud·Revenue Cloud 워크플로가 추가되어 파이프라인 리스크 점검과 후속 메일 초안, 캠페인 준비·성과 평가, 견적 작성과 Salesforce 승인 절차 라우팅을 다룬다. Salesforce 쪽은 자사 전 개발자·지식 근로자에게 ChatGPT Enterprise 와 Codex 를 제공하며, 데이터 이전 없이 기존 Salesforce 권한·통제를 그대로 사용한다.",
+        "lang": "en",
+        "published_at": "2026-12-02T10:05:00+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "5c2ffaef248a2a1173489bcdec1d70bd513296e3",
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "source": "anthropic",
+        "category": "ai_labs",
+        "summary_ko": "Anthropic 이 게시한 양자내성암호(PQC) 전환 공동 성명이다(※PQC: 양자컴퓨터로도 깨기 어렵도록 설계된 암호 알고리즘). 조직들이 NIST 의 PQC 표준 알고리즘으로 옮기고 이전을 최대한 서두를 것을 촉구한 미국 정부 지침을 강력히 지지하며, 인터넷 전반의 전환 구현을 돕겠다는 내용이다. 서명사는 Amazon·Anthropic·Apple·Cloudflare·Google·Meta·Microsoft·OpenAI·Oracle 로, 같은 날 OpenAI 가 올린 판본과 달리 Meta 가 포함돼 있다.",
+        "lang": "en",
+        "published_at": "2026-12-02T09:00:00+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      },
+      {
+        "id": "257bab04e1f6a9246397b4d313255927fc3c0a9f",
+        "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+        "url": "https://openai.com/business/customer-stories/godaddy",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "GoDaddy 가 OpenAI Daybreak 기반의 AI 침투 테스트 플랫폼을 만들어, 신규 제품과 주요 기능 개선마다 보안 테스트를 자동으로 돌리고 테스트 자체를 제품 출시 과정에 편입시켰다. Daybreak Blue 는 개발자의 코드 리뷰와 취약점 선별(무엇이 실제 대응이 필요한지 판단)을 돕고, Daybreak Red 는 공격자 관점의 약점 탐색(레드팀)을 맡아 코드의 결함과 그것이 악용되는 경로를 함께 본다. 엔지니어의 코드 생산 속도를 보안팀이 수작업으로 따라갈 수 없다는 문제의식에서 설계·위협 모델링 단계부터 AI 를 적용했고, 자동화에 맡길 영역과 사람 판단이 필요한 영역은 행위의 결과·되돌릴 수 있는지·고객 영향이 어떤지를 기준으로 가른다. 같은 역량을 취약점이 누적된 레거시 시스템으로 확대하는 작업도 진행 중이다.",
+        "lang": "en",
+        "published_at": "2026-12-02T09:00:00+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      }
+    ],
+    "community": [],
+    "github_trending": [],
+    "codex": [
+      {
+        "id": "c095d114f1cad363bdc76a3f677c963550b86679",
+        "title": "Codex CLI Release: 0.174.0",
+        "url": "https://developers.openai.com/codex/changelog#github-release-468588976",
+        "source": "openai_codex",
+        "category": "codex",
+        "summary_ko": "Codex CLI 0.174.0 버전이 릴리스됐다. ※본문 미확보 — 제목 기반.",
+        "lang": "en",
+        "published_at": "2026-12-04T09:00:00+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      }
+    ],
+    "eng_blogs": [
+      {
+        "id": "2188180bade550f5253056e1ed1217737e7d0dc3",
+        "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+        "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search",
+        "source": "meta_eng",
+        "category": "eng_blogs",
+        "summary_ko": "Meta 가 광고 추천 모델에 더 긴 사용자 참여 이력을 쓰기 위해 LLM 의 RAG 기법을 차용한 기술을 공개했다(※RAG: 검색 증강 생성, 외부 문서를 검색해 모델 입력에 덧붙이는 방식). 기존 LastN 방식은 최근 N 개 이벤트나 일수만 남겨 단순하고 잡음을 걸러주지만, 관련 있는 과거 이력을 버리고 모든 사용자에게 같은 컷오프를 적용하는 한계가 있었다. 새 방식은 참여 이력을 문서 모음으로, 광고 요청 하나를 쿼리로 보고 RAG 의 쿼리·인덱스·검색·증강 네 단계를 그대로 대응시킨다 — 쿼리는 최신성·사용자 코호트·광고 카테고리·관심 주제를 담고, 인덱스는 이력을 시간과 주제 단위로 쪼개며, 검색 모델이 점수를 매겨 관련성 높은 일부만 고른다. 결과는 Facebook 피드·릴스에서 클릭률 1%, 전환율 1.2% 상승이며 이력을 선형으로 늘리는 것 대비 연산 효율이 5~10배다. 풀어야 했던 과제로는 관련 상호작용 선별, 이력 길이에 선형~제곱으로 늘어나는 비용, 최근 데이터만 반복 학습하며 과거 패턴을 덮어쓰는 파국적 망각을 꼽았다.",
+        "lang": "en",
+        "published_at": "2026-12-05T03:56:54+09:00",
+        "collected_at": "2026-12-05T21:40:52+09:00",
+        "metrics": null
+      }
+    ]
+  },
+  "hot_topics": [
+    {
+      "topic": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "trend_score": 1.0,
+      "src_count": 1,
+      "hn": {
+        "points": 922,
+        "comments": 630
+      },
+      "items": [
+        {
+          "id": "28b623dd60bf5fbcbdf3eaf8b45f29674c18b7a2",
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "NSA 가 \"현재 쓰이는 일부 암호 시스템의 보안에 영향을 주는 최근 발견\" 을 언급하며 타원곡선암호(ECC)의 즉시 PQC 전환을 권고한 것을 두고, 필자는 이것이 새 발견이 아니라 NSA 가 늦어도 2015년부터 알고 있던 256비트 곡선 공격의 재발견일 것이라고 추정한다. LLM 이 그 공격을 재현해낼 수 있음이 드러나면서 더는 비밀로 둘 때의 감시 이득이 공개 위험보다 크지 않게 됐다는 가설이다. 근거로 2015년 CNSA 1.0 승인 목록이 타원곡선에만 192비트(P-384)를 요구하고 RSA·모듈러 지수 DH 에는 128비트를 허용한 점, 그 전 Suite B 에 있던 P-256 이 조용히 빠진 점, 2017년 NIST 가 밝힌 Curve25519 표준화 의사가 끝내 실현되지 않은 점, 같은 2015년 NSA 가 벤더들에게 ECC 로 옮기느라 큰 돈을 쓰지 말고 PQC 를 기다리라고 권고한 점을 든다. 사실이라면 Five Eyes 가 포착해 둔 인터넷 트래픽에 표적 복호화를 할 수 있었다는 뜻인데, Curve25519 는 Chrome·Firefox·WireGuard·Signal·WhatsApp 의 오랜 기본값이었다. ※공개 정황을 엮은 필자 추론이며 확인된 사실이 아니다.",
+          "lang": "en",
+          "published_at": "2026-12-05T01:00:11+09:00",
+          "collected_at": "2026-12-05T21:40:52+09:00",
+          "metrics": {
+            "points": 922,
+            "comments": 630
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Intellectual Debt After Generative AI",
+      "trend_score": 0.9361,
+      "src_count": 1,
+      "hn": {
+        "points": 603,
+        "comments": 407
+      },
+      "items": [
+        {
+          "id": "25e8d71784839aa849a7cb609cac1b3ccf30e367",
+          "title": "Intellectual Debt After Generative AI",
+          "url": "https://noemamag.com/intellectual-debt-after-generative-ai",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "1992년 Ward Cunningham 이 상사에게 코드 품질을 설명하려 끌어온 \"기술 부채\" 비유에서 출발해, 2019년 인터넷법 학자 Jonathan Zittrain 이 확장한 \"지적 부채\" 개념을 생성형 AI 시대에 적용한 에세이다. 지적 부채란 효과는 있는데 작동 원리를 설명할 수 없는 지식의 축적으로, 아스피린이 기전을 모른 채 한 세기 가까이 팔린 것이 예다. 2025년 6월 MIT 미디어랩이 참가자 54명을 대상으로 낸 프리프린트 \"Your Brain on ChatGPT\" 는 ChatGPT 로 에세이를 쓴 집단에서 EEG(뇌파) 연결성 저하, 자기가 쓴 내용에 대한 회상 약화, 주인의식 저하를 관찰했고, 이후 AI 없이 쓸 때도 연결성이 낮게 나온 것을 \"인지 부채\" 로 불렀다. 필자의 논지는 과거 기관이 좁은 목적에 한해 의식적으로 지던 지적 부채가 이제 지식 노동 전반의 기본값이 됐다는 것 — 1,500만 건 이상의 생의학 초록 분석에서 2022년 이후 언어모델이 선호하는 어휘가 급증했고, 영국 HEPI 조사에서는 학생들의 평가 과제 생성형 AI 사용이 거의 보편화됐다.",
+          "lang": "en",
+          "published_at": "2026-12-04T16:24:44+09:00",
+          "collected_at": "2026-12-05T21:40:52+09:00",
+          "metrics": {
+            "points": 603,
+            "comments": 407
+          }
+        }
+      ]
+    },
+    {
+      "topic": "My OpenAI Dot made a discovery without me asking",
+      "trend_score": 0.9319,
+      "src_count": 1,
+      "hn": {
+        "points": 654,
+        "comments": 318
+      },
+      "items": [
+        {
+          "id": "2ced144ca3035b94c4d6c979f09c39b19cf173b9",
+          "title": "My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "관심 주제를 모니터링하라고만 설정해 둔 OpenAI 'dot'(상시 에이전트)이 지시 없이 스스로 미해결 수학 문제의 기록을 깬 사례다. 2026년 12월 4일 dot 은 상수 가중치 부호 A(32,12,15) 에서 633단어짜리 부호를 찾았다고 보고했는데, 이는 Brouwer 표에 실린 630보다 3 많은 값이며 200,028쌍을 전부 검사해 모든 단어의 가중치가 15, 최소 거리가 12 임을 확인했다는 설명과 16진수 패치가 함께 왔다. 이틀 전인 12월 2일 공개된 Drake Stapleton 의 630단어 부호를 모니터링 중 발견해 시드의 2^20 affine span 을 열거하고 가중치 15인 285,139개를 추려 교환 가능한 조합을 찾는 방식이었고, GPU 나 별도 유료 연산 없이 호스팅된 JavaScript 런타임의 일반 CPU 로 약 12초 + 17초 만에 끝냈다. 필자는 지시대로 부호를 재구성해 A(32,12,15) ≥ 633 을 독립 검증했으며, 개선 자체는 쉬운 축이지만 시키지 않은 일을 스스로 했다는 자율성이 놀랍다고 적었다.",
+          "lang": "en",
+          "published_at": "2026-12-05T09:32:42+09:00",
+          "collected_at": "2026-12-05T21:40:52+09:00",
+          "metrics": {
+            "points": 654,
+            "comments": 318
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Into which trinitarian heresy hath ye fallen?",
+      "trend_score": 0.914,
+      "src_count": 1,
+      "hn": {
+        "points": 511,
+        "comments": 363
+      },
+      "items": [
+        {
+          "id": "feb46bcae4230a36e5206303be7972e04e65a46d",
+          "title": "Into which trinitarian heresy hath ye fallen?",
+          "url": "https://blesswrong.com",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "채색 필사본 형식으로 꾸민 삼위일체 이단 판별 퀴즈 사이트다. 신학·그리스도론 지식을 가볍게 시험해 보라는 취지의 놀이형 페이지다. ※본문 거의 미확보 — 사이트 소개 문구 기반.",
+          "lang": "en",
+          "published_at": "2026-12-05T02:48:54+09:00",
+          "collected_at": "2026-12-05T21:40:52+09:00",
+          "metrics": {
+            "points": 511,
+            "comments": 363
+          }
+        }
+      ]
+    },
+    {
+      "topic": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "trend_score": 0.8862,
+      "src_count": 1,
+      "hn": {
+        "points": 545,
+        "comments": 182
+      },
+      "items": [
+        {
+          "id": "f4d0cf5080bc98bf6c1962c39a6f118e272bb8f0",
+          "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+          "url": "https://cleanyour.tv",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Android TV·Google TV 에서 광고와 블로트웨어를 꺼버리고 홈 화면을 Apple TV 풍의 가벼운 런처로 바꾸는 오픈소스 프로젝트다. 루팅이 필요 없고 앱을 지우지도 않으며 Wi-Fi 디버깅(ADB)으로 동작해 명령 한 줄로 전부 되돌릴 수 있다고 소개한다. 설치 방식이 특이한데, TV 개발자 옵션에서 디버깅을 켠 뒤 저장소의 PROMPT.md 를 Claude Code 같은 셸 접근 가능한 코딩 어시스턴트에 붙여넣으면 어시스턴트가 같은 Wi-Fi 에서 TV 를 찾아 단계별로 진행한다. 공개 7주 만에 GitHub 스타 63,100개·포크 8,300개·기여자 440명을 모았고 147개 브랜드 537개 모델이 테스트됐으며 58개국에서 595건이 보도됐다. Samsung Tizen·LG webOS·Fire TV 는 지원하지 않고, 그쪽은 리모컨으로 추적을 끄는 별도 안내 페이지로 보낸다.",
+          "lang": "en",
+          "published_at": "2026-12-05T00:44:29+09:00",
+          "collected_at": "2026-12-05T21:40:52+09:00",
+          "metrics": {
+            "points": 545,
+            "comments": 182
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Claude still falls for old jailbreak exploits",
+      "trend_score": 0.8582,
+      "src_count": 1,
+      "hn": {
+        "points": 373,
+        "comments": 221
+      },
+      "items": [
+        {
+          "id": "977b13d55e777f24e5394d98e5deac3b7b438630",
+          "title": "Claude still falls for old jailbreak exploits",
+          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "IEEE Spectrum 기고문으로, AI 보안·해석가능성 연구자 David Kuszmar 가 Anthropic 이 보고된 기존 취약점에 대응하지 않는다고 주장한다. 지난 11월 Anthropic 은 기업가치 1조 5천억 달러로 역사상 최대 규모 IPO 를 치렀는데, 필자는 Anthropic 이 안전을 중시하는 회사로 자리매김해 왔지만 정작 소프트웨어 보안 문제에는 경쟁사와 똑같이 사실상 관심을 두지 않았다고 본다. 7월에는 카네기멜런대 SEI CERT 의 공동연구자들과 함께 LLM 의 내장 보호장치를 우회하는 탈옥(jailbreak) 기법 7가지를 찾아, 화염병 제조법 같은 위험 정보를 출력하게 만들었다고 밝혔다. ※연구자 1인의 주장을 담은 기고문이며, 본문 상당 부분은 로그인 요구로 확보되지 않았다.",
+          "lang": "en",
+          "published_at": "2026-12-05T03:03:19+09:00",
+          "collected_at": "2026-12-05T21:40:52+09:00",
+          "metrics": {
+            "points": 373,
+            "comments": 221
+          }
+        }
+      ]
+    },
+    {
+      "topic": "An OS with no threads: The Actor Model",
+      "trend_score": 0.8301,
+      "src_count": 1,
+      "hn": {
+        "points": 340,
+        "comments": 151
+      },
+      "items": [
+        {
+          "id": "6d1c89afe915df261a9ed249fd264ee7e219afb5",
+          "title": "An OS with no threads: The Actor Model",
+          "url": "https://timdbg.com/posts/dbgos-actor-model",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Rust 로 직접 OS(DbgOS)를 만드는 연재 중 동시성 설계를 다룬 글이다. 1973년 Hewitt·Bishop·Steiger 논문의 액터 모델 — 각 액터가 독립적으로 돌고 자기 메일박스를 가지며 오직 메시지로만 통신하고 데이터는 공유하지 않는 방식 — 을 \"모든 것은 액터\" 라는 전제로 OS 전체에 밀어붙였다. 공유 상태를 없애면 액터 하나와 그것이 주고받는 메시지만 따로 떼어 추론하고 테스트할 수 있다는 것이 동기로, 키보드 액터 → 윈도 매니저 → 터미널 창 → 콘솔 앱 같은 연쇄로 설명한다. DbgOS 의 모듈은 액터와 데이터 타입 메타데이터를 담은 ELF 바이너리이고, 이 타입 메타데이터가 직렬화 형식이자 신버전 타입으로의 마이그레이션 경로 역할을 한다. 결과로 얻은 것은 락 없는 스레드리스 동시성, 강한 데이터 분리, 그리고 상태를 잃지 않는 모듈 핫스왑이다.",
+          "lang": "en",
+          "published_at": "2026-12-04T18:34:13+09:00",
+          "collected_at": "2026-12-05T21:40:52+09:00",
+          "metrics": {
+            "points": 340,
+            "comments": 151
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Google Play Integrity locks out alternative operating systems",
+      "trend_score": 0.8221,
+      "src_count": 1,
+      "hn": {
+        "points": 339,
+        "comments": 129
+      },
+      "items": [
+        {
+          "id": "0994248539d061c85e277d786bc8ebff59359768",
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Google 이 2022년 SafetyNet Attestation API 폐기를 예고하고 Play Integrity API 로 대체한 뒤(구 API 는 2025년 1월 완전 종료) 대체 운영체제 사용자가 겪는 배제를 정리한 위키 문서다. Play Integrity 는 Google 이 기기를 인증하는 구조라, MEETS_DEVICE_INTEGRITY 나 MEETS_STRONG_INTEGRITY 를 요구하는 앱은 Google 이 허용한 OS 에서만 동작하며 이 등급은 Android 13 이상에서만 제공된다. 2026년 GrapheneOS 사용자들은 Volkswagen 공식 앱으로 차량을 제어할 수 없게 됐고(VW 측은 커스텀 ROM 미지원이라고 회신), EU 디지털 신분증 지갑 앱과 연령 확인 앱도 같은 검사를 걸어 LineageOS·GrapheneOS·부트로더 해제 기기·구형 기기 사용자가 자기 정부 문서에 접근하지 못한다는 문제 제기가 공식 저장소에 올라왔다. Google 은 변조된 앱·봇·위험 환경을 막는 사기 방지 도구라고 설명하지만, GrapheneOS 는 이것이 보안이 아니라 사업적 결정이며 표준 Android 하드웨어 어테스테이션 API 로 대체 OS 의 공식 서명 키를 허용하는 편이 더 강력한 보증이라고 반박한다.",
+          "lang": "en",
+          "published_at": "2026-12-05T15:44:19+09:00",
+          "collected_at": "2026-12-05T21:40:52+09:00",
+          "metrics": {
+            "points": 339,
+            "comments": 129
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "trend_score": 0.8197,
+      "src_count": 1,
+      "hn": {
+        "points": 320,
+        "comments": 138
+      },
+      "items": [
+        {
+          "id": "13935a87102cd7639baa08e02b6608e84caf298c",
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+          "url": "https://github.com/weavon/weavon",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "문서 변환기 Pandoc 3.13 을 안전한 Rust 로 다시 구현한 드롭인 대체재다. 9.26MB 바이너리에 129개 포맷, Lua 5.4, citeproc 를 담았고 pandoc 이라는 이름으로 실행하면 기존 스크립트와 필터가 호환 모드로 그대로 돌아간다. 기준 테스트 65,937개 중 65,891개가 일치해 99.93% 라고 주장하며 알려진 차이는 따로 문서화해 뒀다. v0.2.0 에서는 --pdf-engine=embedded 로 TeX 없이 텍스트·수식·SVG 를 렌더링하고 폰트 서브셋 임베딩과 PDF 태그 작성까지 하며, Word·PowerPoint 를 같은 포맷으로 변환할 때 원본 패키지 조각을 보존해 변경 없는 문서는 무손실 왕복이 된다. 이 밖에 --filter FILE.wasm 으로 샌드박스된 WebAssembly 필터 실행, PyO3·Node-API 바인딩을 제공하며 라이선스는 MIT/Apache-2.0 이다. ※제목의 15~50배 속도 향상은 프로젝트 자체 벤치마크 수치다.",
+          "lang": "en",
+          "published_at": "2026-12-05T01:03:19+09:00",
+          "collected_at": "2026-12-05T21:40:52+09:00",
+          "metrics": {
+            "points": 320,
+            "comments": 138
+          }
+        }
+      ]
+    },
+    {
+      "topic": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "trend_score": 0.7976,
+      "src_count": 1,
+      "hn": {
+        "points": 288,
+        "comments": 109
+      },
+      "items": [
+        {
+          "id": "7d5f5749e8da202c5de232ac7f265faaf89dbc7c",
+          "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+          "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "256비트 타원곡선에 비용은 크지만 실현 가능한 공격이 존재한다는 정황에 대응해, 수명이 긴 SSH·PGP 키를 찾아 교체하는 실무 안내다. 필자가 드는 가장 강한 정황은 Google 이 ECDSA P-256 을 쓰는 루트·중간 CA 인증서를 2027년 3월 17일 이후 받지 않겠다고 발표한 것 — 모든 CA 에 영향을 주는 조치치고 약 100일은 매우 짧고 전체 웹 트래픽의 약 25%가 걸린 일이라 이유 없이 할 리가 없다는 것이다. 점검은 SSH 에이전트에 대해 `ssh-add -L | grep -E '^[^ ]*(nistp256|25519)'`, PGP 에 대해 `gpg -k --keyid-format long` 에 grep 을 거는 식으로 한다. 양자 안전 SSH 키는 아직 현실적이지 않아서(OpenSSH 10.6p2 의 mldsa44-ed25519 는 IETF 초안 단계이고 GitHub 도 미지원) 당장은 P-384(`ssh-keygen -t ecdsa -b 384`)나 RSA-4096 이 임시 대안이며, 하드웨어 키(-sk)는 -b 옵션이 무시되므로 실제 생성된 곡선을 확인해야 하고 Bitwarden 은 ED25519 와 RSA 만 지원한다. 필자는 \"지금 모든 걸 멈추고 할 일\" 은 아니지만 향후 3개월 안에 처리하는 편이 신중하다고 본다.",
+          "lang": "en",
+          "published_at": "2026-12-05T07:28:51+09:00",
+          "collected_at": "2026-12-05T21:40:52+09:00",
+          "metrics": {
+            "points": 288,
+            "comments": 109
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "github_trending",
+      "ok": true,
+      "item_count": 16,
+      "error_type": null
+    },
+    {
+      "source": "anthropic",
+      "ok": true,
+      "item_count": 291,
+      "error_type": null
+    },
+    {
+      "source": "openai",
+      "ok": true,
+      "item_count": 1471,
+      "error_type": null
+    },
+    {
+      "source": "deepmind",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "meta_ai",
+      "ok": true,
+      "item_count": 88,
+      "error_type": null
+    },
+    {
+      "source": "mistral",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "xai",
+      "ok": true,
+      "item_count": 85,
+      "error_type": null
+    },
+    {
+      "source": "openai_codex",
+      "ok": true,
+      "item_count": 207,
+      "error_type": null
+    },
+    {
+      "source": "cloudflare",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "github_blog",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "aws",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "stripe",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "meta_eng",
+      "ok": true,
+      "item_count": 9,
+      "error_type": null
+    },
+    {
+      "source": "reddit_localllama",
+      "ok": false,
+      "item_count": 0,
+      "error_type": "HTTPError"
+    },
+    {
+      "source": "hf_blog",
+      "ok": true,
+      "item_count": 928,
+      "error_type": null
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    }
+  ],
+  "summaries_injected": true
+}
