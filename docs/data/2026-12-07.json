@@ -1,0 +1,615 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-07T08:32:08+09:00",
+  "date": "2026-12-07",
+  "categories": {
+    "ai_labs": [
+      {
+        "id": "6687f7be62c34e4af8b14ad1fa0bb36ceef40b28",
+        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 성능 회귀(regression)를 자동으로 찾아 고치는 'Performance Factory'를 공개했다. 성능 알림이 울리면 작업이 열리고 Codex 에이전트가 원인을 조사해 기록한 뒤 수정안을 올리며, 배포 후 다른 에이전트가 성능이 기준선으로 돌아왔는지 검증한다. 3개월여 동안 1,700건 넘는 조사를 추적해 600건 이상의 근본 원인을 규명했고, 이는 하루 17건의 자동 조사에 해당한다. 사람이 메트릭·트레이스를 뒤지고 30종이 넘는 자체 성능 도구를 쓰던 단계 → Codex를 파트너로 쓰는 단계 → 조사 절차를 공용 스킬로 묶는 단계를 거쳐 지금의 에이전트 워크플로에 도달했다고 설명한다.",
+        "lang": "en",
+        "published_at": "2026-11-19T17:00:00+09:00",
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "53f2a14376dda94d54be4734bb5e7ea38842035f",
+        "title": "Inside the Codex sandbox",
+        "url": "https://openai.com/index/inside-the-codex-sandbox",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "Codex가 사용자 PC에서 명령을 실행할 때 거는 샌드박스의 내부 설계 해설이다. 기본 ':workspace' 프로필은 작업 폴더 안에서는 쓰기를 허용하되 .git·.codex는 읽기 전용으로 묶고, 파일 읽기는 빌드 도구를 위해 폭넓게 허용하며, 네트워크는 차단해 데이터 유출을 막는다. VM이나 컨테이너로 옮기는 대신 macOS·Linux·Windows 각각의 OS 기능으로 제한을 거는 방식이며, 'codex sandbox' 명령으로 MCP 서버 같은 다른 도구도 감쌀 수 있다. 글은 한계도 명시한다 — 예컨대 node_modules 안 패키지를 오염시키면 에디터가 저장할 때 샌드박스 밖에서 실행될 수 있어, 훈련·정렬과 함께 다층 방어로 보완한다는 입장이다. ※MCP: 모델이 외부 도구를 호출하도록 표준화한 프로토콜.",
+        "lang": "en",
+        "published_at": "2026-11-18T17:00:00+09:00",
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "de4cf53f9db96311cdf47867a4e06ac73ec122a0",
+        "title": "Scaling Git at OpenAI",
+        "url": "https://openai.com/index/scaling-git-at-openai",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 Git 호환 백엔드 'Pando'를 만들어 사내 모노레포 전체를 옮겼다. Codex로 병렬 작업이 폭증하면서 fetch·push가 느려지고 머지가 실패해 신뢰도가 때때로 90% 아래로 떨어진 것이 배경이다. Pando는 브랜치별로 독립적으로 갱신을 조율해 서로 다른 브랜치의 push를 병렬 처리하고, packfile(여러 객체를 묶어 압축한 Git 포맷)을 fetch마다 새로 만들지 않고 재사용해 읽기 처리량을 올린다. 운영에서 push 지연 중앙값이 약 5배 줄었고 하루 1페타바이트에 가까운 Git 데이터를 전송하며, Git 클라이언트 개선분은 업스트림에 기여하고 있다.",
+        "lang": "en",
+        "published_at": "2026-11-03T00:30:00+09:00",
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "298c8de07d18f423dad39eb2358f85464fd4cd53",
+        "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+        "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "ChatGPT 10억+ 사용자를 받치는 저장 플랫폼 'Habitat'의 2부로, 밑단의 Azure Cosmos DB를 어떻게 키웠는지 다룬다. 멀티테넌시로 시작했다가 논리 파티션 키 한계·시끄러운 이웃 문제로 워크로드 격리와 단일테넌시를 시도했지만 팀마다 용량 계획을 떠안고 과다 프로비저닝되는 비용 문제에 부딪혔고, 결국 데이터 이동 기능을 갖춘 '공동 관리 멀티테넌시'로 되돌아왔다(핫키 스로틀링·QoS·서버리스 모드 도입). 성능 면에서는 가능한 한 사용자 가까이 데이터를 두고, 가장 작고 지연에 민감한 데이터셋만 광범위 복제하며 나머지는 통합 캐시에 맡기고, 프록시를 Rust로 바꿔 오버헤드를 줄여 읽기 12배 개선을 얻었다. 40개 리전·500페타바이트 규모다.",
+        "lang": "en",
+        "published_at": "2026-10-24T02:00:00+09:00",
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "edef63b51aedc0121d1aea11f9472c530dce47d4",
+        "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+        "url": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "ChatGPT의 광고 시스템을 처음부터 새로 만든 이야기다. 기존 광고는 검색어·페이지뷰 같은 명확한 이벤트에 반응하지만 대화형에서는 의도가 여러 턴에 걸쳐 변하기 때문에, 후처리 학습한 자체 프런티어 LLM이 검색·랭킹·적합성 평가·경매를 도구 호출로 수행하는 구조를 택했다. 핵심 설계 결정 세 가지는 ①대화와 세션을 넘어 맥락을 기억하는 상태 유지형 광고 세션, ②대화 맥락과 저변의 의도를 해석하는 맞춤 LLM, ③광고 선택을 ChatGPT 답변 생성과 완전히 분리된 서비스로 돌려 광고가 답변에 영향을 주지 않게 한 것이다. 출시 200일이 채 안 돼 연환산 매출 10억 달러에 도달했고 10만 곳 넘는 광고주가 집행했다고 밝혔다.",
+        "lang": "en",
+        "published_at": "2026-10-21T16:00:00+09:00",
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "1de8e62ff715d1f1b849a16afe7dfd3ed7898410",
+        "title": "Using thousands of AI agents to uncover new leads in biological data",
+        "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI·PerturbAI·Scripps Research가 GPT-Rosalind 기반 AI 에이전트 수천 개를 병렬로 돌려, 쥐 뇌 수백만 개 세포의 전뇌 CRISPR 아틀라스를 32분 만에 해석했다. 에이전트마다 유전자 교란 하나씩 맡아 세포 반응을 분석하고 문헌을 검색해 설명을 제안했고, 그 보고서들을 합쳐 유전자·세포 효과·논문·추정 기전을 잇는 'reasoning atlas'를 만들었다. 연구팀은 사람이 같은 분석을 하나씩 했다면 수개월에서 1년이 걸렸을 것으로 추정하며, 에이전트 결과는 기존 인간 분석을 재현하면서 질병 연관 유전자 둘이 뇌세포에 다르게 작용한다는 점, 콜레스테롤 조절과 신경퇴행의 연관 가능성 같은 새 단서도 내놨다. 중요도 평가도 블라인드 전문가 판단과 일치했다. ※CRISPR: 특정 유전자를 끊거나 바꾸는 유전자 편집 기술.",
+        "lang": "en",
+        "published_at": "2026-10-21T13:50:00+09:00",
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "9201054eeb4c743a362c75cf2659f9f4fa5831f6",
+        "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
+        "url": "https://openai.com/index/cloudflare-cyber",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "Cloudflare가 OpenAI 모델(Daybreak 경유)로 고객 코드의 취약점을 조사하고, 자사 네트워크의 실시간 트래픽·보안 신호를 덧붙여 우선순위를 매긴 뒤 패치안과 WAF 규칙을 고객 검토용으로 준비하는 서비스를 운영 중이다. 해당 경로가 활성인지, 의심 트래픽을 받고 있는지, 기존 보안 통제가 이미 막고 있는지를 함께 보여주는 게 차별점이다. Cloudflare는 2026년 1분기 기준 하루 평균 2,340억 건의 위협을 차단하며 웹 트래픽의 약 20%를 프록시한다. 또 개발자 4명이 Codex로 미뤄두던 제품을 3일 만에 재구축했고 토큰 비용은 $1,100이었다고 밝혔다(기존 방식이면 개발자 10배와 수개월 소요 추정). ※WAF: 웹 애플리케이션 방화벽.",
+        "lang": "en",
+        "published_at": "2026-10-21T09:00:00+09:00",
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "b2deaf97c98cf0ff4faa064745605c03e4946e77",
+        "title": "Democratic governance of frontier AI, part II: Empowering cyber defenders",
+        "url": "https://openai.com/index/empowering-cyber-defenders",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 '프런티어 AI의 민주적 거버넌스' 2부로 사이버 방어자 역량 강화 청사진을 발표했다. 핵심 전제는 '방어자의 창(defender's window)' — 고도화된 공격용 AI 역량이 널리 퍼지기 전에 방어 측에 먼저 쥐여줄 수 있는 제한된 기회가 지금이라는 것이다. 제안은 세 축이다. ①프런티어 모델·에이전트 보안 책임을 명확히 하고 위험 행동 탐지와 신뢰할 수 있는 셧다운 통제를 유지, ②방어자에게 도구·훈련·기술 지원을 제공하고 오래된 시스템을 교체하는 사이버보안 현대화, ③정부 평가와 독립 기술 심사 강화, 일관된 사고 보고 요건 수립, 대응·복구 조율 개선. 자사 모델에서 겪은 정렬 실패·보안 사고 경험을 근거로 업계 전반의 더 강한 안전장치와 책임이 필요하다고 적었다.",
+        "lang": "en",
+        "published_at": "2026-10-21T09:00:00+09:00",
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "b3fcb2e42d321123382678ef1b3ee803b99778a9",
+        "title": "Franchisee reconciles cash in 94% less time with ChatGPT Work",
+        "url": "https://openai.com/index/ted-taylor-restaurant",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "뉴멕시코에서 Schlotzsky's·Cinnabon 공동 브랜드 매장 3곳을 운영하는 개인 프랜차이지의 ChatGPT Work 활용 사례다. 연 1회 메뉴 가격 재책정(레시피 원가·품목 인기·지역 경쟁사 가격·매장/배달 경제성을 함께 보는 작업)이 5일에서 1~2시간으로 95% 줄었고, 월간 현금 대사는 94%, 급여 처리는 매회 4시간이 줄었다. 노동 분석은 매출·인건비 데이터에 읽기 전용 접근을 주고 예정·예산·실제 시간을 예측 및 실제 매출과 비교하되 직전 12주 경향까지 반영해 초과근무와 이상 시프트를 표시하며, 이 방식으로 연 최대 10만 달러의 현금흐름을 확보할 수 있다고 본다. 처음엔 수작업 분석과 병행했는데 ChatGPT 쪽이 지역 비교를 더 깊게 해 경쟁력을 잃을 뻔한 인상을 피하게 해줬다고 한다.",
+        "lang": "en",
+        "published_at": "2026-10-20T19:00:00+09:00",
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "a84b6a7bee5c68a62fa1b04f99f725df56faa90e",
+        "title": "Terminal X matches senior investor judgment 88.6% with GPT-6.1",
+        "url": "https://openai.com/index/terminal-x",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "Terminal X는 투자사 시니어 투자자들의 판단이 사람 머릿속에만 남아 사라지는 '메모리 부채'를 겨냥해, 그 판단을 에이전트에 encoding하는 Capital Memory 운영체제를 판다. JPMorgan·Blackstone 출신 엔지니어가 고객사에 상주해 신뢰받는 메모를 역설계하고 수백 개 에이전트로 자산군·전략별로 나눠 구현하며, 판단과 긴 컨텍스트가 필요한 단계는 GPT-6.1 Sol이, 토큰 효율이 중요한 대량 처리는 GPT-6 Luna가 맡는다. 산출물은 54개 항목 루브릭으로 채점하는 Eval Agent가 검증하는데, GPT-6.1 Sol로 바꾼 뒤 펀드 운용 지침에서 벗어난 추천을 약 25% 더 잡아냈고 쿼리당 비용은 약 30% 낮았으며 인간 검토자와의 일치율은 220bp 올랐다. 한 사모펀드 고객은 실사·투자 메모 자동화로 연 240만 달러를 아꼈다고 보고했다. ※bp(베이시스포인트): 0.01%포인트.",
+        "lang": "en",
+        "published_at": "2026-10-20T16:00:00+09:00",
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      }
+    ],
+    "community": [],
+    "github_trending": [
+      {
+        "id": "bca476fd34631d9d662cd56662a8baa94313727b",
+        "title": "Niko1221/Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "Strata는 소비자용 PC에서 큰 AI 모델을 돌리게 해주는 오픈소스 추론 엔진으로, Windows·Linux·Mac 원클릭 설치를 내세운다(53.7k★, MIT). Intel·AMD·Nvidia·Apple 하드웨어를 모두 지원하고 계정 없이 쓰며, 데스크톱 앱으로도 쓰고 기존 코딩 도구에 붙일 수도 있다. 모델은 하드웨어별 '팩'으로 묶여 제공되는데, 예를 들어 Qwen4-35B-A3B는 Compact 11.49GB(12GiB GPU)·Balanced 22.64GB(24GiB)·Ultra 28.08GB(32GiB)로 나뉘고 최소 6GiB GPU 또는 16GiB Mac에서 시작된다. Tencent Hy4-Flash처럼 RAM 용량(64/96/128GiB) 기준으로 나뉜 팩도 있다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "f3f7900e4a420e65dca4860e5481be5985ddc1b2",
+        "title": "bitcoin/bitcoin",
+        "url": "https://github.com/bitcoin/bitcoin",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "비트코인 코어의 공식 통합·스테이징 저장소다(91.7k★, C++, MIT). 비트코인 P2P 네트워크에 연결해 블록과 트랜잭션을 내려받아 전부 검증하는 풀노드 구현이며, 지갑과 GUI는 선택적으로 빌드할 수 있다(GUI 개발은 bitcoin-core/gui 저장소에서 별도 진행). master 브랜치는 정기적으로 빌드·테스트되지만 안정성을 보장하지 않고, 공식 릴리스는 릴리스 브랜치의 태그로 나온다. 프로젝트는 '테스트와 코드 리뷰가 개발의 병목'이며 실수 하나가 사용자 자산 손실로 이어지는 보안 중대 프로젝트임을 명시하고 있다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "5b71294a71c6eeff6872f4a3793b9b2c2fbe8177",
+        "title": "andrewyng/openworker",
+        "url": "https://github.com/andrewyng/openworker",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "Andrew Ng의 OpenWorker는 일상 업무용 데스크톱 AI 앱과 그걸 만드는 Harness SDK를 함께 내놓은 프로젝트다(21.3k★, MIT). 앱은 내 컴퓨터에서 돌면서 조사·작성·코드 리뷰·PR 검토 같은 일을 하고, 클라우드 모델 키를 쓰거나 Ollama로 로컬 모델을 돌릴 수 있으며, 어떤 통합에 접근할지와 어떤 동작에 사람 승인이 필요한지를 직접 정한다. 명령은 NVIDIA OpenShell 샌드박스 안에서 실행할 수 있다. SDK 쪽은 에이전트 루프·툴 호출·승인·스트리밍·지속 세션을 대신 처리해주며, TypeScript 패키지(@openworkerai/harness-sdk)로 쓰거나 Rust 엔진을 앱에 임베드할 수 있다. macOS는 서명·공증 완료, Windows 빌드는 아직 코드 서명 전이라 SmartScreen 경고가 뜬다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "a30369a1d2546e51c3e318bc93b0977f67db592d",
+        "title": "jundot/omlx",
+        "url": "https://github.com/jundot/omlx",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "oMLX는 Apple Silicon Mac 전용 LLM 추론 서버로, macOS 메뉴바에서 직접 관리한다(24.7k★, Apache-2.0). 연속 배칭(여러 요청을 끊김 없이 묶어 처리)과 계층형 KV 캐시가 핵심인데, 캐시를 메모리 핫 티어와 SSD 콜드 티어에 걸쳐 유지해 대화 도중 컨텍스트가 바뀌어도 과거 컨텍스트가 요청들 사이에서 재사용된다. 제작자는 '자주 쓰는 모델은 메모리에 고정하고 무거운 모델은 필요할 때 교체하며 컨텍스트 한도를 정하는 것'을 기존 서버들이 못 해서 직접 만들었다고 밝혔고, 목표는 Claude Code 같은 도구로 실제 코딩할 때 로컬 LLM을 쓸 만하게 만드는 것이다. dmg 또는 Homebrew로 설치하고 MCP도 선택적으로 지원한다. ※KV 캐시: 이미 처리한 토큰의 중간 계산 결과를 저장해 재계산을 피하는 구조.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "d41cb98c070c8b1b54ada06bb03efafb5d863fed",
+        "title": "Infisical/infisical",
+        "url": "https://github.com/Infisical/infisical",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "Infisical은 시크릿(비밀값)·인증서·키·특권 접근(PAM)·AI 에이전트 접근을 한 플랫폼에서 관리하는 오픈소스 보안 인프라다(32.6k★). 보안 도구를 보안 전문가만이 아니라 모든 팀이 쓸 수 있게 하자는 목표를 내세우며, Infisical Cloud와 셀프호스팅을 모두 제공한다. 저장소 토픽에서 보듯 Kubernetes 연동, 사설 CA 및 ACME 기반 인증서 자동화, 환경변수 관리, DevSecOps 워크플로를 한데 묶는다. ※PAM(Privileged Access Management): 관리자 권한처럼 위험도가 높은 접근을 따로 통제하는 체계.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "1c9d47a9794512b728120064b4e1ef5b112970d2",
+        "title": "debpalash/VoiceStudio",
+        "url": "https://github.com/debpalash/VoiceStudio",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "VoiceStudio는 완전히 로컬에서 도는 오픈소스 ElevenLabs 대안으로, 음성 복제·음성 디자인·영상 더빙·받아쓰기·전사·오디오북 제작을 646개 언어로 지원한다(124.5k★, AGPL-3.0). 노트북·데스크톱·서버는 물론 휴대폰과 태블릿에서도 돌아가는 것을 내세우며, CUDA와 MLX(Apple Silicon) 양쪽 백엔드를 갖추고 있다. 저장소에는 백엔드·프런트엔드·Electron 데스크톱·모바일 앱·CLI가 모두 들어 있다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "2a1e3dadc98090a95c578735126eb85d86933031",
+        "title": "RinDig/icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "icm-architect는 '폴더 구조를 곧 에이전트 아키텍처로 쓰는' ICM(Interpretable Context Methodology) 워크스페이스를 설계하거나 기존 폴더·레포·볼트를 그 형태로 재구조화해주는 에이전트 스킬이다(7.2k★, MIT). 오케스트레이션 코드를 구조로 대체한다는 발상으로, 번호를 매긴 폴더가 순서를, 계층이 컨텍스트 범위를, 평범한 마크다운 파일이 상태를 담는다 — 에이전트 하나가 적절한 시점에 적절한 파일만 읽으면 멀티 에이전트 프레임워크가 하던 일을 하고, 사람은 아무 폴더나 열어 현재 상태를 볼 수 있다는 주장이다. Build(설명에서 구조를 뽑아 최소 워크스페이스 생성)와 Restructure(기존 파일을 catalog/contract/factory/product/dead로 분류해 마이그레이션 맵을 제안 후 이전) 두 모드가 있다. 개방형 Agent Skills 포맷(SKILL.md)을 따라 Codex·Gemini CLI·Claude Code·Cursor·GitHub Copilot 등에서 공통으로 동작한다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "b01295803dfe98918834333ecc6d27b5766ba65d",
+        "title": "unslothai/unsloth",
+        "url": "https://github.com/unslothai/unsloth",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "Unsloth가 LLM과 디퓨전 모델을 로컬에서 실행하고 학습까지 할 수 있는 네이티브 데스크톱 앱을 내놨다(81.6k★). Windows(x64/ARM64)·macOS·Linux·WSL을 지원하고 멀티 GPU 구성, NVIDIA·AMD·Intel GPU, CPU, Vulkan 백엔드까지 커버한다. GGUF·MLX·NVFP4·FP8 포맷과 Qwen4, Qwen3.8, GLM-5.3-Flash, Kimi K3, DeepSeek-V4, Gemma 4, Qwen-Image-2.1 같은 모델을 다루며, 임베딩·오디오·디퓨전 모델도 포함한다. 로컬 모델을 Claude Code·Codex·MCP에 연결해 에이전트 도구로 쓰는 경로도 제공한다. 설치는 설치 스크립트, Docker, Homebrew, winget 중 선택할 수 있다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "3def475be658213e62a9fcfef739198d890a0360",
+        "title": "thesysdev/openui",
+        "url": "https://github.com/thesysdev/openui",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "OpenUI는 '생성형 UI'의 개방 표준을 표방하는 풀스택 프레임워크다(19.2k★, MIT). 중심에는 모델이 만들어내는 UI를 위한 간결한 스트리밍 우선 언어 OpenUI Lang이 있는데, 같은 UI를 표현할 때 JSON보다 토큰을 최대 67% 적게 쓴다고 주장한다. 모델 출력을 텍스트로만 받지 않고, 내가 허용한 컴포넌트 라이브러리에서 프롬프트 지침을 자동 생성하고, 토큰이 도착하는 대로 구조화된 UI를 점진적으로 렌더링하는 흐름이다. 프레임워크 중립 코어 위에 React·Vue·Svelte·Angular 런타임이 올라가며, React에는 차트·폼·테이블·레이아웃 컴포넌트와 바로 쓰는 채팅 인터페이스가 기본 포함된다. (README는 공식 코인·토큰이 없다고 따로 경고한다.)",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      },
+      {
+        "id": "2f34f15dd83f6eed2440de73afccd750165c8a2d",
+        "title": "ArnasDon/wacrm",
+        "url": "https://github.com/ArnasDon/wacrm",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "wacrm은 WhatsApp 공식 Business API(Cloud API) 위에서 돌아가는 셀프호스팅 CRM 템플릿이다(3.6k★, fork 7.5k, MIT). 공유 받은편지함, 연락처, 영업 파이프라인, 브로드캐스트, 노코드 자동화를 갖췄고, 레포 자체가 제품이라 클론하거나 포크해 브랜딩한 뒤 직접 호스팅하는 방식이다. Kommo·Trengo·respond.io·WATI 같은 호스팅형 경쟁 서비스와 대비해 데이터가 벤더 클라우드가 아니라 자기 Supabase 프로젝트에 남고 좌석당 과금이 없다는 점을 내세운다. Next.js·TypeScript 기반이며 MCP 서버도 포함한다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-07T08:26:46+09:00",
+        "metrics": null
+      }
+    ],
+    "codex": [],
+    "eng_blogs": []
+  },
+  "hot_topics": [
+    {
+      "topic": "Making open-source models reliable research assistants for mathematicians",
+      "trend_score": 1.0,
+      "src_count": 1,
+      "hn": {
+        "points": 718,
+        "comments": 275
+      },
+      "items": [
+        {
+          "id": "f2d94beae2b6d67966d0c3c5a74e75663b26a951",
+          "title": "Making open-source models reliable research assistants for mathematicians",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Tencent 연구 페이지로, 오픈소스 모델을 수학자의 신뢰할 만한 연구 보조 도구로 만드는 작업을 다루는 것으로 보인다. ※본문 미확보 — 제목 기반.",
+          "lang": "en",
+          "published_at": "2026-12-07T01:04:41+09:00",
+          "collected_at": "2026-12-07T08:26:46+09:00",
+          "metrics": {
+            "points": 718,
+            "comments": 275
+          }
+        }
+      ]
+    },
+    {
+      "topic": "LLM UI smells and how to avoid them",
+      "trend_score": 0.9793,
+      "src_count": 1,
+      "hn": {
+        "points": 603,
+        "comments": 264
+      },
+      "items": [
+        {
+          "id": "ee15c5b8f713bdb575ec007ae7ac880a67d001d5",
+          "title": "LLM UI smells and how to avoid them",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "LLM이 만들어내는 UI의 전형적인 '냄새'를 모아 정리한 글이다(GitHub Gist, 354★). 저자는 영화에서 '동기 없는 카메라 워크'가 최악이듯, UI의 장식도 상태 변화를 전달하거나 주의를 유도하지 않으면 전부 소음이라고 본다. 원인 세 가지를 든다 — ①분포 수렴: 제약이 없으면 모델은 2019~2024년 Tailwind·Dribbble 튜토리얼의 평균치(보라색 그라데이션, 둥근 카드, Inter 폰트, 3열 기능 그리드)로 수렴한다. ②RLHF의 화려함 함정: 빠르게 평가하는 사람은 겉보기에 공들인 듯한 출력에 높은 점수를 줘, 절제된 기능적 UI가 손해를 본다. ③컨텍스트 누출: 개발자가 '브라우저에서 클라이언트 사이드로 돌려줘'라고 하면 모델이 '100% Client-Side WebAssembly Processing' 같은 문구를 헤더에 박아버린다. 구체적 사례로는 모든 카드 위에 붙는 모노스페이스 대문자 '아이브로우' 라벨(// SYSTEM STATUS: OPTIMAL 류)을 첫 번째 냄새로 꼽는다. ※RLHF: 사람 피드백을 이용한 강화학습.",
+          "lang": "en",
+          "published_at": "2026-12-06T22:36:11+09:00",
+          "collected_at": "2026-12-07T08:26:46+09:00",
+          "metrics": {
+            "points": 603,
+            "comments": 264
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Local models are good enough now",
+      "trend_score": 0.9772,
+      "src_count": 1,
+      "hn": {
+        "points": 481,
+        "comments": 399
+      },
+      "items": [
+        {
+          "id": "e7fba0029b55cf866d7a8a6765e3e572a2288264",
+          "title": "Local models are good enough now",
+          "url": "https://potluria.com/blog/local-models-are-good-enough-now",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "로컬에서 돌리는 모델이 이제 실용적으로 충분하다는 취지의 개인 블로그 글이다. ※본문 미확보 — 제목 기반.",
+          "lang": "en",
+          "published_at": "2026-12-06T21:32:50+09:00",
+          "collected_at": "2026-12-07T08:26:46+09:00",
+          "metrics": {
+            "points": 481,
+            "comments": 399
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "trend_score": 0.8909,
+      "src_count": 1,
+      "hn": {
+        "points": 316,
+        "comments": 182
+      },
+      "items": [
+        {
+          "id": "9365393c5cb822b2396b0d08bd9b01a663cc693e",
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "CBS 보도를 인용해, 미 상무장관 Howard Lutnick과 고위 관계자들이 엔비디아 칩의 중국 수출·밀수에 대한 부서 내부 조사를 반복적으로 가로막았고, 결국 조사관들이 이례적으로 자료를 FBI에 넘겼다는 내용이다. 수출 통제를 담당하는 상무부 산업안보국(BIS)에서 사건이 열려도 '그냥 사라졌다'는 직원 증언이 나왔고, 전체 50~60건의 조사가 젠슨 황 및 엔비디아 법무책임자 Tim Teter와의 면담 이후 대폭 축소됐다는 주장이 실렸다. 최고경영자가 젠슨 황과 혼외 관계였던 Megaspeed에 대한 조사도 만류됐는데, 이 회사는 결국 130억 달러어치 엔비디아 서버를 구매했다. Lutnick 측 대변인은 개입 의혹을 '완전히 거짓'이라고 부인했다. ※BIS: 민감 기술이 적성국으로 수출되지 않게 통제하는 상무부 조직.",
+          "lang": "en",
+          "published_at": "2026-12-07T05:21:36+09:00",
+          "collected_at": "2026-12-07T08:26:46+09:00",
+          "metrics": {
+            "points": 316,
+            "comments": 182
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "trend_score": 0.8697,
+      "src_count": 1,
+      "hn": {
+        "points": 295,
+        "comments": 140
+      },
+      "items": [
+        {
+          "id": "98cd7671b794d7d9ce5a33b83d2da74fbc1c5cef",
+          "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+          "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "인텔이 2026년 11월 스펙 업데이트에서 하이퍼스레딩 관련 결함을 공식 문서화했다. 영향 범위는 Alder Lake(ADL095), Raptor Lake 및 리프레시(RPL081), Meteor Lake(MTL085), 일부 Core Ultra 200U(ARL080)로 12~14세대에 걸친다. 특정 미세구조 조건에서 지연이 긴 명령이 실행되면, 같은 물리 코어를 공유하는 한 논리 스레드가 다른 스레드의 명령 실행을 지연시키는 현상이다. 인텔은 실리콘 레벨에서 'No Fix'로 표시해 하드웨어 리비전 계획이 없음을 밝혔고 메인보드·노트북 제조사를 통한 BIOS/펌웨어 완화 가능성만 언급했으며, 어떤 명령이 유발하는지·얼마나 자주 일어나는지·실제 성능 영향은 공개하지 않았다. 하이퍼스레딩을 켠 시스템만 해당되고, 인텔은 Arrow Lake·Lunar Lake에서 이미 하이퍼스레딩을 뺐다가 2028년 Coral Rapids Xeon에서 SMT를 재도입할 계획이다. ※하이퍼스레딩(SMT): 물리 코어 하나를 논리 코어 둘처럼 쓰는 기술.",
+          "lang": "en",
+          "published_at": "2026-12-06T16:53:47+09:00",
+          "collected_at": "2026-12-07T08:26:46+09:00",
+          "metrics": {
+            "points": 295,
+            "comments": 140
+          }
+        }
+      ]
+    },
+    {
+      "topic": "I randomly started caring about coconut water",
+      "trend_score": 0.8649,
+      "src_count": 1,
+      "hn": {
+        "points": 256,
+        "comments": 170
+      },
+      "items": [
+        {
+          "id": "5150c108b8768ed3fd4a9ec9cd147258b86357b3",
+          "title": "I randomly started caring about coconut water",
+          "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "비살균 코코넛 워터에 빠진 개인 기록이다. 코코넛 워터는 식물학적으로 과즙이라 오렌지 주스처럼 가열 살균하면 향 성분이 깨지는데, 2011년 Harmless Harvest가 고압처리(HPP)로 '생' 제품을 내놓기 전까지 미국 슈퍼마켓 제품은 사실상 전부 살균품이었다. 15년이 지난 지금도 비살균 제품을 파는 큰 회사는 소수이고 가격은 약 2배이며, 산화 때문에 분홍빛을 띤다. 저자는 어린 코코넛과 오래된 코코넛, 태국산과 베트남산의 맛 차이까지 구분된다며 30개 브랜드 40종 이상을 리뷰한 공개 데이터베이스를 직접 만들었고, 살균 제품이 거의 예외 없이 낮은 점수를 받았다고 한다(상위 3개는 Harmless Harvest, Nana's Farms, Kirkland).",
+          "lang": "en",
+          "published_at": "2026-12-02T01:14:11+09:00",
+          "collected_at": "2026-12-07T08:26:46+09:00",
+          "metrics": {
+            "points": 256,
+            "comments": 170
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Cracking the cryptogram in a Zürich law firm's window",
+      "trend_score": 0.8516,
+      "src_count": 1,
+      "hn": {
+        "points": 364,
+        "comments": 65
+      },
+      "items": [
+        {
+          "id": "32ac7149eec0addad016a42149fcc76d64d54155",
+          "title": "Cracking the cryptogram in a Zürich law firm's window",
+          "url": "https://dogatekin.com/blog/zurich-cryptogram",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "취리히 Höschgasse 전차 정류장 옆 건물(스위스 로펌 Walder Wyss 사무실) 창에 설치된 기호 6패널을 암호문으로 보고 해독해간 기록이다. 기호가 단어처럼 묶여 있고 반복되며 구두점까지 있어 치환 암호로 추정했고, 3D 컷아웃이라 건물 안에서는 좌→우로 읽힐 것이므로 패널 6이 시작이라고 가정했다. 전사 방법이 핵심인데, 각 기호를 '왼쪽 선 높이·오른쪽 선 높이·굵은 수직선이 나온 모서리' 세 값으로 쪼개 D42, A13 같은 코드명을 붙였고 이론상 4×4×3=48가지라 웬만한 알파벳을 덮는다. 세 글자 단어 몇 개가 네 번 이상 반복되는 것을 확인해 단순 치환 암호라는 가설을 굳혔다.",
+          "lang": "en",
+          "published_at": "2026-12-07T01:20:37+09:00",
+          "collected_at": "2026-12-07T08:26:46+09:00",
+          "metrics": {
+            "points": 364,
+            "comments": 65
+          }
+        }
+      ]
+    },
+    {
+      "topic": "How Hot Are Mitochondria?",
+      "trend_score": 0.8509,
+      "src_count": 1,
+      "hn": {
+        "points": 280,
+        "comments": 109
+      },
+      "items": [
+        {
+          "id": "3422e9b2d5795d74e7d3c80696a0f6e6eaf87a42",
+          "title": "How Hot Are Mitochondria?",
+          "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "'미토콘드리아는 얼마나 뜨거운가'라는 단순한 질문이 물리학적 역설로 이어진다는 글이다. 2018년 한 연구팀이 실제로 측정해 세포 나머지가 38℃일 때 미토콘드리아는 50℃라는 결과를 얻었지만, 열전달 계산으로는 살아있는 세포 안에서 그 정도 온도 차가 생기는 것이 약 8자릿수(1억 배) 차이로 불가능하다 — 이 불일치가 지금까지 남아 'hot mitochondria paradox'로 불린다. 규모 감각을 위해 저자는 미토콘드리아 하나가 ATP 형태로 약 0.1피코와트를 내는데 부피가 약 1세제곱마이크로미터라 체적 출력밀도가 약 10만 W/m³이고, 이는 태양 중심부의 약 300 W/m³보다 수백 배 크다고 짚는다(본문에 태양의 낮은 출력밀도에 대한 독자 지적과 보충 설명도 달려 있다). ※피코와트: 1조분의 1와트.",
+          "lang": "en",
+          "published_at": "2026-12-02T00:58:51+09:00",
+          "collected_at": "2026-12-07T08:26:46+09:00",
+          "metrics": {
+            "points": 280,
+            "comments": 109
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "trend_score": 0.8479,
+      "src_count": 1,
+      "hn": {
+        "points": 224,
+        "comments": 161
+      },
+      "items": [
+        {
+          "id": "186ec0b565b2aa37b5c0c58da87334f99c52149a",
+          "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+          "url": "https://blog.everstrike.io/mt-gox-repayment-timeline",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "마운트곡스 신탁관리인이 변제 기한을 2027년 10월 31일로 네 번째 연기했다. 2014년 2월 출금 중단으로부터 13년이 넘고 첫 변제로부터 3년이 넘는 시점이다. 온체인에는 아직 약 34,387 BTC가 남아 있는데(Arkham 추정), 이는 지급 시작 전 141,000 BTC의 약 24%다. 전체의 4분의 3가량이 첫 1년 안에 지급된 뒤 사실상 멈춰 있고 — 채권자 약 24,000명 중 첫 달에 17,000명, 2025년 3월까지 약 19,500명이 받았다 — 남은 것은 거래소 계정을 끝내 등록하지 않았거나 신원확인에 실패한 긴 꼬리다. 변제 재원은 회수한 도난 코인이 아니라 2014년 3월 비어 있는 줄 알았던 구형 지갑에서 발견된 약 20만 BTC와 이전 매각 현금이었다.",
+          "lang": "en",
+          "published_at": "2026-12-06T23:28:54+09:00",
+          "collected_at": "2026-12-07T08:26:46+09:00",
+          "metrics": {
+            "points": 224,
+            "comments": 161
+          }
+        }
+      ]
+    },
+    {
+      "topic": "How fast can you break an elliptic curve?",
+      "trend_score": 0.7806,
+      "src_count": 1,
+      "hn": {
+        "points": 194,
+        "comments": 60
+      },
+      "items": [
+        {
+          "id": "0d84139e1919899a5604d5b8ecb750c03deea458",
+          "title": "How fast can you break an elliptic curve?",
+          "url": "https://ecdlp.live/",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "타원곡선 이산로그 문제(ECDLP)를 실제로 얼마나 빨리 풀 수 있는지 매일 스피드런으로 측정해 공개하는 '라이브 카나리아' 사이트다. 브라우저에서 도는 36비트 워밍업부터 일일 스프린트(52·64비트), 단일/멀티 GPU 마라톤(80·96비트), secp112r1·P-160·P-192 같은 레거시 징검다리, 그리고 Ed25519·secp256k1·P-256·P-384 같은 실제 운영 곡선까지 소수 곡선 12개를 Pollard's rho 기준 연산량(2^18~2^192)과 함께 나열한다. 페어링 친화 곡선 6개도 따로 추적하는데 BN254는 약 2^100(exTNFS), BLS12-381은 약 2^124(SexTNFS) 수준으로 표시된다. 오픈소스 Rust CLI로 구현됐다. ※카나리아: 실제로 깨질 시점이 가까워지는지 미리 보여주는 조기경보 지표.",
+          "lang": "en",
+          "published_at": "2026-12-07T02:44:04+09:00",
+          "collected_at": "2026-12-07T08:26:46+09:00",
+          "metrics": {
+            "points": 194,
+            "comments": 60
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "github_trending",
+      "ok": true,
+      "item_count": 11,
+      "error_type": null
+    },
+    {
+      "source": "anthropic",
+      "ok": true,
+      "item_count": 292,
+      "error_type": null
+    },
+    {
+      "source": "openai",
+      "ok": true,
+      "item_count": 1472,
+      "error_type": null
+    },
+    {
+      "source": "deepmind",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "meta_ai",
+      "ok": true,
+      "item_count": 88,
+      "error_type": null
+    },
+    {
+      "source": "mistral",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "xai",
+      "ok": true,
+      "item_count": 85,
+      "error_type": null
+    },
+    {
+      "source": "openai_codex",
+      "ok": true,
+      "item_count": 206,
+      "error_type": null
+    },
+    {
+      "source": "cloudflare",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "github_blog",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "aws",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "stripe",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "meta_eng",
+      "ok": true,
+      "item_count": 9,
+      "error_type": null
+    },
+    {
+      "source": "reddit_localllama",
+      "ok": false,
+      "item_count": 0,
+      "error_type": "HTTPError"
+    },
+    {
+      "source": "hf_blog",
+      "ok": true,
+      "item_count": 928,
+      "error_type": null
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    }
+  ],
+  "summaries_injected": true
+}
