@@ -1,0 +1,652 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-09T07:39:56+09:00",
+  "date": "2026-12-09",
+  "categories": {
+    "ai_labs": [
+      {
+        "id": "7f54199f24ceec73f9bb1374f9def4cabc66910c",
+        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+        "url": "https://huggingface.co/blog/allenai/specter3",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "Ai2가 과학 논문·특허 검색용 임베딩 모델군 SPECTER3와 평가 벤치마크 SPECTER-Bench를 공개했다. ※임베딩: 텍스트를 숫자 벡터로 바꿔 벡터 간 거리로 관련성을 판단하게 하는 기법. 2023년 공개된 전작 SPECTER2는 Hugging Face에서 1,200만 회 넘게 내려받혔고 OpenReview의 심사자 매칭에도 쓰이는 사실상의 표준이었는데, 최근 LLM 기반 범용 임베딩 모델이 과학 검색에서 이를 앞지르기 시작하면서 재설계에 들어갔다. SPECTER3는 2.7억~40억 파라미터의 4종 모델로 나오며 학습 데이터셋과 평가 코드도 함께 공개된다. Ai2는 자사 연구 보조 에이전트(Paper Finder, Theorizer)가 '질문에 답하기 전에 근거 문헌을 먼저 찾아야 한다'는 점을 들어, 범용 질의가 아니라 연구자와 리서치 에이전트가 실제로 하는 검색 패턴에 맞춰 학습했다고 설명한다. 512토큰까지만 읽던 SPECTER2의 입력 길이 제약 등 설계 전반을 다시 손봤다.",
+        "lang": "en",
+        "published_at": "2026-12-09T05:06:21+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "32a73805d6620782ffb51bddebbe1f1725c76d56",
+        "title": "Scaling a coordinated response to critical vulnerabilities",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 중대 취약점 대응에 Codex와 자사 프런티어 모델을 투입하는 방식을 공개했다. 발단은 Searchlight Cyber의 Adam Kues가 Codex와 OpenAI Daybreak 모델로 찾아낸 Windows용 .NET 취약점 'NemesIIS'로, Microsoft Exchange Server와 SharePoint Server가 공유하는 공통 소프트웨어의 논리 결함 연쇄다. 두 제품이 같은 코드를 다르게 쓰기 때문에 한쪽이 취약하다고 다른 쪽 위험도를 알 수 없는 것이 문제였는데, Codex로 양쪽 바이너리를 분석하고 자체 보유 환경에서 검증한 결과 Exchange는 인증 없는 원격 코드 실행(RCE)이 가능했고 SharePoint는 사이트 콘텐츠 편집 권한을 가진 계정이 있어야 가능했다. 이 차이는 어느 서버를 먼저 막을지를 가르는 정보다. OpenAI는 Searchlight Cyber와 공동으로 Microsoft에 보고하고 미국 CISA에도 통지했으며, 패치가 나오기 전 임시 방어책을 Codex로 설계·시험했다고 밝혔다.",
+        "lang": "en",
+        "published_at": "2026-12-09T03:00:00+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "dae8af6d855396c032214894da485b404d65cd67",
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+        "source": "deepmind",
+        "category": "ai_labs",
+        "summary_ko": "Google DeepMind가 이미지 모델 Nano Banana 3를 공개했다. 핵심은 '정밀 편집'으로, 이미지 안의 특정 객체만 골라 나머지 장면은 그대로 둔 채 수정할 수 있고 이미지를 편집 가능한 레이어로 분리할 수도 있다. 투명 배경 생성, 색 조정, 여러 턴에 걸친 대화형 편집에서의 인물·사물 일관성 유지, 최대 8K 업스케일링을 지원한다. Gemini 앱, Google AI Studio, Google Flow, Gemini API에서 바로 쓸 수 있고 Adobe·Figma 같은 외부 창작 도구에도 연결된다.",
+        "lang": "en",
+        "published_at": "2026-12-08T23:20:38+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "cc87b25e86111816cd4f4cad0d41e40cc327816a",
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 Perplexity 고객 사례를 공개했다. Perplexity는 지식 노동용 에이전트 플랫폼 'Computer'를 만들고 있으며, GPT-6 Astra와 GPT-6 Sol을 조합해 소프트웨어 작성부터 문서 생성까지 장기 과제(long-horizon task)를 끝내게 한다. 사내 개발에는 Codex를, 시스템 전반의 보안 취약점 탐색에는 Daybreak를 쓴다. Perplexity의 엔터프라이즈·인프라 담당 VP Nate Kupp는 \"GPT-6 Sol과 Astra의 성능, 특히 코딩과 소프트웨어 작업에서의 성능에 매우 고무돼 있다\"고 말했다. 소프트웨어 개발 수명주기 중 점점 더 많은 부분을 Codex에 넘기고 있다는 것이 사례의 골자다.",
+        "lang": "en",
+        "published_at": "2026-12-08T17:00:00+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "9d8294588bf0e28a92444706b015aaf9698e2fb7",
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "글로벌 대체투자 운용사 Millennium이 OpenAI와 다년 계약을 맺고 ChatGPT·Codex 및 OpenAI 전문 인력 접근을 확대한다. OpenAI는 GPT-6 Astra, GPT-6.2 Sol 같은 모델이 금융기관·은행·헤지펀드에서 빠르게 채택되는 흐름 속의 계약이라고 설명했다. Millennium은 일찍부터 OpenAI 모델을 도입해 투자·기술·운영 팀의 리서치와 분석 워크플로에 적용해 왔고, 이번 확대 계약으로 OpenAI의 응용 AI 엔지니어가 계속 상주하듯 협업한다. OpenAI의 금융권 고객에는 JPMorgan Chase, Synchrony Bank, Morgan Stanley, Evercore, Customers Bank 등이 있다.",
+        "lang": "en",
+        "published_at": "2026-12-08T14:00:00+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "58b934a41ffdc68851c661390f6a25642f0db6b1",
+        "title": "Post-quantum SSH on the Hub",
+        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "Hugging Face가 2026년 12월 9일 09:00 UTC에 hf.co(Git over SSH), ssh.hf.space(Spaces), ssh.hf.jobs(Jobs)의 SSH 호스트 키를 교체한다. 새 키 묶음에는 양자내성(post-quantum) 호스트 키가 포함된다. ※양자내성 암호: 미래의 양자컴퓨터로도 깨기 어렵게 설계된 암호 방식. 영향 대상은 SSH로 접속하는 사용자뿐으로, 리모트가 `git@hf.co:`로 시작하면 해당되고 `https://huggingface.co/`면 무관하다. 교체 시점부터 SHA-1 서명(ssh-rsa)은 거부되지만 RSA 키 자체는 계속 쓸 수 있다(2016년 OpenSSH 7.2 이후 클라이언트는 SHA-2로 서명). DSA(ssh-dss) 키는 완전히 폐기되고 Ed25519·ECDSA·RSA는 유지된다. 12월 3일부터 하이브리드 양자내성 키 교환 `mlkem768x25519-sha256`이, 12월 7일부터 `ssh-mldsa44-ed25519` 계정 키 등록이 가능하다. 사용자는 `ssh-keygen -R`로 기존 known_hosts 항목을 지우고 새 항목을 넣어야 하며, CI에서 호스트 키를 고정했다면 교체 전에 새 줄을 미리 추가해 두는 것이 무중단 방법이다.",
+        "lang": "en",
+        "published_at": "2026-12-08T09:00:00+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "6687f7be62c34e4af8b14ad1fa0bb36ceef40b28",
+        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 ChatGPT의 성능 저하를 자동으로 찾아 고치는 클라우드 시스템 'Performance Factory'를 공개했다. 성능 알림이 울리면 작업이 열리고, Codex 에이전트가 원인을 조사해 기록한 뒤 수정안을 내 엔지니어 검토를 받고, 배포 후에는 다른 에이전트가 같은 작업을 이어받아 성능이 기준선으로 돌아왔는지 확인한다. 조사·수정안 작성·완화 검증까지 회귀(regression) 대응 전 과정이 자동화된 셈이다. 3개월 남짓 동안 1,700건 넘는 조사를 추적해 600건 이상의 근본 원인을 규명했으며, 하루 평균 17건꼴이다. 시스템은 작업 서비스(설정 가능한 워크플로), 작업을 배정하는 디스패치 루프, 클라우드의 Codex, 변화가 생기면 에이전트를 깨우는 구독의 네 부분으로 구성된다. 교훈으로는 엔지니어의 주의력 보호, 에이전트 변경 자체에 대한 평가, 반복 실패의 자가 수리화를 꼽았다.",
+        "lang": "en",
+        "published_at": "2026-11-19T17:00:00+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "53f2a14376dda94d54be4734bb5e7ea38842035f",
+        "title": "Inside the Codex sandbox",
+        "url": "https://openai.com/index/inside-the-codex-sandbox",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 Codex 샌드박스의 내부 설계를 공개했다. ※샌드박스: 프로그램이 실행 중 접근할 수 있는 범위를 제한하는 격리 장치. 사용자는 '권한 프로파일(permission profile)'로 파일시스템과 네트워크 제한을 정의한다. Git 저장소를 작업 루트로 쓰는 기본 `:workspace` 프로파일은 작업 공간 내 쓰기를 허용하되 `.git`과 `.codex`는 읽기 전용으로 묶어 `.codex/config.toml`이나 `.git/hooks` 변조를 막고, 컴파일러·런타임·SDK 접근을 위해 파일시스템 읽기는 넓게 허용하며, 네트워크는 기본 차단한다. 넓은 읽기 허용은 머신의 다른 민감 파일(API 키가 든 설정 등)도 읽힐 수 있다는 트레이드오프를 동반하고, OpenAI도 `node_modules/prettier` 같은 로컬 설치 패키지에 악성 코드를 심는 식의 공격은 여전히 가능하다고 인정한다. `codex sandbox` 명령으로 MCP 서버 같은 외부 프로세스도 같은 샌드박스에 넣을 수 있고, macOS·Linux·Windows 각각의 OS 수준 강제 방식도 설명한다.",
+        "lang": "en",
+        "published_at": "2026-11-18T17:00:00+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "de4cf53f9db96311cdf47867a4e06ac73ec122a0",
+        "title": "Scaling Git at OpenAI",
+        "url": "https://openai.com/index/scaling-git-at-openai",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 Git 호환 자체 백엔드 'Pando'를 만들어 사내 모노레포 전체를 이전했다. 배경은 Codex가 만든 병렬 개발량 폭증이다 — 브랜치·푸시·머지가 늘고 개발 환경·연구 작업·CI에서 동시에 페치가 쏟아지면서 작년 말부터 페치·푸시가 느려지고 머지가 실패해 신뢰성이 때때로 90% 아래로 떨어졌다. Pando의 목표는 두 가지로, 여러 브랜치로의 동시 푸시에 맞춘 수평 확장형 쓰기와 클라이언트가 가용 대역폭을 다 쓸 만큼의 읽기 처리량이다. Git 프로토콜·클라이언트 호환을 유지해 엔지니어와 에이전트 모두 기존 워크플로를 그대로 쓴다. 운영 결과 푸시 지연 중앙값이 약 5배 줄었고 하루 1페타바이트에 가까운 Git 데이터를 전송한다. 글은 3단계 커밋(3PC)·WAL 같은 기존 분산 Git 패턴과 비교해 인과 일관성(causal consistency)을 택한 이유를 설명하고, Git 프로젝트 자체에도 개선을 기여하고 있다고 밝혔다.",
+        "lang": "en",
+        "published_at": "2026-11-03T00:30:00+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "298c8de07d18f423dad39eb2358f85464fd4cd53",
+        "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+        "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI의 온라인 스토리지 플랫폼 'Habitat' 확장기 2편으로, 이번엔 기반 저장소인 Azure Cosmos DB를 어떻게 키웠는지 다룬다. Habitat은 40개 지역 10억 명 넘는 사용자에게 밀리초 단위로 응답해야 하고 현재 500페타바이트 이상을 담고 있다. 멀티테넌시는 3단계를 거쳤다 — ①Cosmos DB 기본 기능 의존(논리 파티션 키 한계, 시끄러운 이웃, 약한 파티션 문제) ②워크로드 격리와 단일 테넌트 시도(총량 성장 예측이 안 돼 용량 계획 실패) ③공동 관리(co-managed) 컨테이너 기반의 기본 멀티테넌시 + 데이터 이동 기능(핫키 스로틀링, QoS, 서버리스 모드). 성능은 가능한 한 사용자 가까이에 데이터를 두고, 가장 작고 지연에 민감한 데이터셋만 광범위 복제하며, 나머지는 통합 캐시에 맡기고, 프록시 오버헤드는 Rust로 줄이는 방식으로 끌어올려 읽기 성능 12배 개선을 얻었다. ※CDC(Change Data Capture): 데이터 변경분을 실시간으로 다른 시스템에 흘려보내는 기법 — 이 확장도 함께 다룬다.",
+        "lang": "en",
+        "published_at": "2026-10-24T02:00:00+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      }
+    ],
+    "community": [],
+    "github_trending": [
+      {
+        "id": "338c5bbdf532a0af39657e6d1d1bf845ad61f066",
+        "title": "helm/helm",
+        "url": "https://github.com/helm/helm",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩에 오른 helm/helm은 쿠버네티스의 패키지 매니저다. Chart(차트)라는 패키지 단위로 미리 설정된 쿠버네티스 리소스를 묶어 다루며, 리눅스의 apt/yum이나 macOS의 homebrew에 해당하는 위치다. 차트는 최소한 패키지 설명(Chart.yaml)과 쿠버네티스 매니페스트를 담은 템플릿 하나 이상으로 구성된다. Helm은 템플릿을 렌더링해 쿠버네티스 API와 통신하며 노트북·CI/CD 등 어디서든 실행된다. 용도는 공개 차트로 패키징된 소프트웨어 설치, 자기 애플리케이션의 차트 배포, 재현 가능한 빌드 구성, 매니페스트 관리, 릴리스 이력 관리다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "c289dc3d991e222b970344c35cf58dc3763342a2",
+        "title": "ruvnet/ruflo",
+        "url": "https://github.com/ruvnet/ruflo",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩의 ruvnet/ruflo는 Claude Code·Codex 위에 얹는 '에이전트 메타 하네스'를 표방한다. ※하네스: LLM에 도구·메모리·실행 루프를 붙여 실제 작업을 시키는 실행 껍데기. 다중 에이전트 스웜(swarm) 배포, 자율 워크플로 조율, 대화형 AI 시스템 구축을 내걸고 적응형 메모리, 자가 학습, 페더레이션, 벡터 RAG 통합을 기능으로 제시한다. 사용법은 프로젝트 폴더에서 `npx ruflo@latest init`을 돌리는 것으로, 이 명령이 에이전트·훅·메모리·MCP 서버를 프로젝트에 추가하면 Claude Code가 다음 기동 때 자동으로 인식한다. Codex 등 다른 MCP 클라이언트도 지원하며 ruOS라는 데스크톱 앱도 함께 배포한다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "826a13c8090acb8dfa730e0912e52e7b9e20adc8",
+        "title": "prettier/prettier",
+        "url": "https://github.com/prettier/prettier",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩의 prettier/prettier는 '의견이 강한(opinionated)' 코드 포매터다. 코드를 파싱한 뒤 최대 줄 길이를 고려해 자체 규칙으로 다시 출력하는 방식이라, 원 저자의 서식 취향이 무엇이든 결과가 한 가지로 수렴한다. 지원 범위는 JavaScript·TypeScript·Flow·JSX·JSON, CSS·SCSS·Less, HTML·Vue·Angular, GraphQL·Markdown·YAML이다. 에디터 저장 시, pre-commit 훅, CI 어디서든 돌릴 수 있고, README는 이 도구의 효용을 \"코드 리뷰에서 서식 지적 댓글을 다시는 달지 않아도 되는 것\"이라고 설명한다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "aafe96da93afb8189a938041210db4ee6607d1ee",
+        "title": "fluxcd/flux2",
+        "url": "https://github.com/fluxcd/flux2",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩의 fluxcd/flux2는 쿠버네티스용 지속적 전달(CD) 도구다. Git 저장소나 OCI 아티팩트 같은 '설정의 출처'와 클러스터 상태를 계속 동기화하고, 새 코드가 들어오면 설정 갱신을 자동화한다. ※GitOps: 클러스터의 바람직한 상태를 Git에 선언해 두고 도구가 실제 상태를 거기에 맞추는 운영 방식. v2는 쿠버네티스의 API 확장 체계를 쓰도록 처음부터 다시 만들었고 Prometheus 등 생태계 핵심 요소와 통합되며, 멀티테넌시와 임의 개수의 Git 저장소 동기화 같은 오래 요청돼 온 기능을 지원한다. 구성 요소는 조립 가능한 API와 전용 도구 모음인 GitOps Toolkit이고, CNCF 졸업(graduated) 프로젝트로 다수 조직이 운영에 쓰고 있다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "1261f03c93da61bd086ee4b7b84dcd2c9515e05f",
+        "title": "rohitg00/ai-engineering-from-scratch",
+        "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩의 rohitg00/ai-engineering-from-scratch는 AI 엔지니어링을 밑바닥부터 배우는 무료 오픈소스 커리큘럼이다(MIT 라이선스). 모델 내부 구조, 검색(retrieval) 파이프라인, 에이전트 런타임을 직접 구현한 뒤 테스트하고 실패를 들여다보며 코드와 평가 결과를 남기는 '만들면서 배우기' 방식이다. 20개 단계(phase), 542개 레슨으로 구성되며 Python·TypeScript·Rust·Julia·Go를 다룬다. 웹사이트에서 읽거나 로컬에서 코드를 돌리는 것 외에, `npx skills add rohitg00/ai-engineering-from-scratch` 한 줄로 자기 코딩 에이전트를 튜터로 바꿔 쓰는 경로를 제공한다. 한국어를 포함해 20개 이상 언어 번역본이 있다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "1e2056fc90499fc5f05ba85f76f3a605bb82bbe6",
+        "title": "elastic/elasticsearch",
+        "url": "https://github.com/elastic/elasticsearch",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩의 elastic/elasticsearch는 분산 검색·분석 엔진이자 확장형 데이터 스토어, 벡터 데이터베이스다. 운영 규모 워크로드에서 속도와 관련성(relevance)에 최적화돼 있고 Elastic Stack 플랫폼의 기반이다. 대규모 데이터셋을 준실시간으로 검색하고 벡터 검색을 수행하며 생성형 AI 애플리케이션과 연동한다. 주요 용도는 RAG(검색 증강 생성), 벡터 검색, 전문(full-text) 검색, 로그, 메트릭, APM(애플리케이션 성능 모니터링), 보안 로그 등이다. ※RAG: 모델이 답하기 전에 외부 문서를 먼저 검색해 근거로 삼게 하는 기법.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "666779e4f744bdb58566a2aab52d427699df56dd",
+        "title": "nodejs/node",
+        "url": "https://github.com/nodejs/node",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩의 nodejs/node는 오픈소스 크로스 플랫폼 JavaScript 런타임이다. 프로젝트는 개방형 거버넌스 모델로 운영되며 OpenJS Foundation이 지원한다. README는 기여자에게 협력적 태도를 요구하고 반대 의견의 건설적 교환과 타협을 권장하되, 다른 참가자를 반복적으로 위축시키거나 소진시키는 기여자는 TSC(기술 운영 위원회)가 제한·차단할 수 있다고 명시한다. 문서는 지원 정책, 릴리스 종류(LTS·Current·Alpha·나이틀리), 바이너리 검증, 빌드 방법, 보안, 기여 절차, 현 프로젝트 팀 구성을 다룬다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "20b52029e3604190e5cc57db99bdfe91ec64cf46",
+        "title": "magnitudedev/magnitude",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩의 magnitudedev/magnitude는 모델을 GPU·RAM·SSD에 걸쳐 분산 배치해 일반 Mac·PC에서도 돌리는 오픈소스 추론 엔진이다. 즉 VRAM에 다 안 들어가는 큰 오픈 모델을 메모리 계층을 넘나들며 실행하는 것이 핵심이다. Apple Silicon, NVIDIA, AMD, Intel은 물론 CPU만으로도 동작한다. Pi, OpenCode, Hermes, Codex 등 이미 쓰고 있는 에이전트에 원클릭으로 연결된다고 밝힌다. 설치는 macOS(Apple Silicon·Intel), Windows x64, Linux x64/ARM64용 인스톨러를 받거나 서버라면 `curl -fsSL https://magnitude.dev/install.sh | sh`로 CLI만 넣는 방식이다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "4e2207eccfd431ee3a2258eee0e610d91bde0155",
+        "title": "rancher/rancher",
+        "url": "https://github.com/rancher/rancher",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩의 rancher/rancher는 오픈소스 컨테이너 관리 플랫폼이다. 운영 환경에서 컨테이너를 돌리는 조직을 대상으로, 어디서든 쿠버네티스를 띄우고 IT 요구사항을 충족시키며 DevOps 팀에 권한을 주는 것을 내건다. 안정 릴리스는 v2.16.0이다. `sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher` 한 줄로 띄운 뒤 브라우저로 https://localhost 에 접속하는 것이 퀵스타트다. 릴리스 알림은 포럼의 announcements 카테고리나 RSS로 받을 수 있고, OS별 지원 버전은 별도 지원 매트릭스를 따른다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "49cb778078eac1f6fff3fb90090ffb52c6806e18",
+        "title": "goharbor/harbor",
+        "url": "https://github.com/goharbor/harbor",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩의 goharbor/harbor는 CNCF 졸업(graduated) 오픈소스 컨테이너 레지스트리다. 컨테이너 이미지와 OCI 아티팩트를 정책, 역할 기반 접근 제어(RBAC), 취약점 스캔, 서명과 함께 안전하게 관리한다. 오픈소스 Docker Distribution을 확장해 보안·신원·관리 기능을 덧붙인 구조이며, 빌드 지점 가까이에 레지스트리를 두는 것을 이점으로 든다. 프로젝트는 두 개 시간대에서 격주 커뮤니티 콜을 운영한다. README는 main 브랜치가 개발 중 불안정하거나 깨져 있을 수 있으니 안정 바이너리가 필요하면 릴리스를 쓰라고 명시한다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      }
+    ],
+    "codex": [],
+    "eng_blogs": [
+      {
+        "id": "76cc91978765c4ba753f474c9d0ba1aa8e3f1151",
+        "title": "Secure your repository in two minutes with gh secure",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "GitHub이 공개 저장소의 핵심 보안 설정을 한 번에 켜 주는 무료 명령줄 확장 `gh secure`를 내놨다. gh CLI에 붙는 확장으로, 저장소마다 설정 화면을 돌아다니며 하나씩 켜던 작업을 한 번의 실행으로 끝내는 것이 목적이다. 소요 시간은 블로그 제목대로 2분 수준으로 제시된다. ※본문 미확보 — 수집된 페이지가 내비게이션 영역에서 잘려 개별 설정 항목 목록은 확인하지 못했다.",
+        "lang": "en",
+        "published_at": "2026-12-09T05:06:26+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "764965d0975f34c6ba47e483c559280fc83f7ed6",
+        "title": "Making sites using Cloudflare easier to find",
+        "url": "https://blog.cloudflare.com/ai-discovery",
+        "source": "cloudflare",
+        "category": "eng_blogs",
+        "summary_ko": "Cloudflare가 자사를 쓰는 사이트를 검색·AI 쪽에서 더 잘 발견되게 하는 기능을 전체 고객으로 확대한다. 파일럿 단계에서 네트워크의 1%만 사용해 수억 개의 새 페이지를 발견해 냈고, 이제 같은 혜택을 Cloudflare를 쓰는 모든 사이트에 제공한다는 내용이다. 맥락은 크롤러·AI 검색 쪽으로, 글에는 AI, AI Search, Bots, Crawlers, Discovery 태그가 붙어 있다. ※본문 미확보 — 수집된 페이지가 태그·내비게이션 영역에서 잘려 구체적인 동작 방식과 적용 일정은 확인하지 못했다.",
+        "lang": "en",
+        "published_at": "2026-12-09T04:06:08+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      },
+      {
+        "id": "80e6343e4231a6c2ab1a67f0262a4f77951e4175",
+        "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
+        "url": "https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026",
+        "source": "stripe",
+        "category": "eng_blogs",
+        "summary_ko": "Stripe가 자사 제품군에 올려 둔 OpenRouter의 데이터를 바탕으로, OpenRouter를 통과한 토큰 3.13 경(quadrillion)개를 분석한 2026년 AI 경제 보고를 냈다. 분석 대상은 2025년 12월부터 2026년 11월 30일까지의 2,090억 건 요청으로, 어떤 모델이 쓰였는지, 무엇에 쓰였는지, 토큰 가격이 어떻게 변했는지를 추적했다. ※OpenRouter: 여러 제공사의 LLM을 한 API로 중개·라우팅하는 플랫폼 — 그래서 특정 벤더에 치우치지 않은 사용량 통계가 나온다. ※본문 미확보 — 수집된 페이지가 제품 메뉴 영역에서 잘려 개별 수치는 확인하지 못했다(같은 데이터를 다룬 OpenRouter의 'State of AI, 2026' 항목 참조).",
+        "lang": "en",
+        "published_at": "2026-12-08T09:00:00+09:00",
+        "collected_at": "2026-12-09T07:32:57+09:00",
+        "metrics": null
+      }
+    ]
+  },
+  "hot_topics": [
+    {
+      "topic": "Tell HN: Ten years ago I asked HN for help",
+      "trend_score": 1.0,
+      "src_count": 1,
+      "hn": {
+        "points": 1365,
+        "comments": 232
+      },
+      "items": [
+        {
+          "id": "fe0f0e23c00a3b98aba68193f662dee7f7907e9e",
+          "title": "Tell HN: Ten years ago I asked HN for help",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "HN 1위권(1,366점, 232개 댓글)에 오른 'Tell HN' 글로, 10년 전 같은 곳에 도움을 청했던 사람의 후일담이다. 작성자는 2016년 소프트웨어 공학 학위를 받고 석 달 뒤 부모 집에 돌아와 있던 상태에서, 연 3만 유로짜리 Java·PHP 유지보수 제안을 거절한 뒤 250통 넘는 지원서를 쓰며 글을 올렸다. 당시 HN의 조언은 대체로 \"아무 일이나 잡아라, 그리고 병원에 가라\" 두 가지였다. 앞의 조언은 바로 따랐고 2018년에 취업·독립·체중 감량을 보고하는 글을 올렸지만, 우울은 사라지지 않았다. 두 번째 조언은 작년에야 따랐고 ADHD와 경증 우울증 진단을 받아 치료 중이라고 밝힌다. ADHD 과잉진단 담론을 너무 많이 읽은 탓에 스스로 진료를 미뤘던 것을 후회한다는 것이 글의 핵심이다.",
+          "lang": "en",
+          "published_at": "2026-12-08T17:17:34+09:00",
+          "collected_at": "2026-12-09T07:32:57+09:00",
+          "metrics": {
+            "points": 1365,
+            "comments": 232
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "trend_score": 0.9885,
+      "src_count": 1,
+      "hn": {
+        "points": 714,
+        "comments": 676
+      },
+      "items": [
+        {
+          "id": "c301634240690eb97ce2ff57fc09692ac52e8aa6",
+          "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+          "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "수학자 Levent Alpöge가 X(옛 트위터)에, 익명의 공동연구자와 함께 Claude를 '매우 많이' 활용해 정수론의 주요 난제들에 대한 증명을 얻었다고 주장하는 글을 올렸다. 열거된 목록은 abc 추측(수체 위에서, 균일하고 1차 항까지 최적, Szpiro 포함), 유효 Roth(부분공간 정리 포함), 유효 Mordell(Shafarevich 포함), Vojta 추측(Bombieri-Lang 포함), 모든 혼합 시무라 다양체에 대한 유효 Zilber-Pink, '절대 shtuka'에 대한 후보 정의, erh·Artin·Dedekind의 새 증명 등이다. 본인은 며칠 전 GRH(일반화 리만 가설) 건에 이어 나온 결과이며 \"찾아 헤매던 올바른 정의를 발견한 순간 나머지는 준비돼 있었다\"고 썼다. ※아직 동료심사를 거치지 않은 당사자의 주장이며, 검증 전까지는 확정된 사실이 아니다.",
+          "lang": "en",
+          "published_at": "2026-12-08T08:34:06+09:00",
+          "collected_at": "2026-12-09T07:32:57+09:00",
+          "metrics": {
+            "points": 714,
+            "comments": 676
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Nano Banana 3",
+      "trend_score": 0.9556,
+      "src_count": 1,
+      "hn": {
+        "points": 706,
+        "comments": 359
+      },
+      "items": [
+        {
+          "id": "babec62046a1ec5f591da217de991acff076d684",
+          "title": "Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Google의 이미지 모델 Nano Banana 3 발표가 HN 인기글에 올랐다. 이미지 안의 특정 객체만 골라 나머지는 그대로 둔 채 편집하고, 이미지를 편집 가능한 레이어로 분리하며, 투명 배경 생성과 색 조정, 최대 8K 업스케일링을 지원하는 것이 핵심이다. 여러 턴에 걸친 편집에서도 인물·사물의 일관성이 유지된다고 밝혔다. Gemini 앱, Google AI Studio, Google Flow, Gemini API에서 당일부터 사용 가능하고 Adobe·Figma 같은 창작 도구에도 연결된다.",
+          "lang": "en",
+          "published_at": "2026-12-09T02:03:55+09:00",
+          "collected_at": "2026-12-09T07:32:57+09:00",
+          "metrics": {
+            "points": 706,
+            "comments": 359
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Security Update Regarding HashiCorp CI Systems",
+      "trend_score": 0.9535,
+      "src_count": 1,
+      "hn": {
+        "points": 732,
+        "comments": 320
+      },
+      "items": [
+        {
+          "id": "984b97d61b2cc56b6da8411862900d7023bf9659",
+          "title": "Security Update Regarding HashiCorp CI Systems",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "HashiCorp가 CI(지속적 통합) 시스템 무단 접근 사고에 대한 후속 보안 공지(HCSEC-2026-64)를 냈다(최초 12월 7일, 갱신 12월 8일). 현재까지의 조사·검증으로는 공개된 커뮤니티·엔터프라이즈 릴리스가 침해됐다는 증거는 발견되지 않았다. 세부 결과는 ①Signore1 서명 키 노출 조사 완료 — 키가 침해되거나 유출된 증거 없음 ②12월 4~8일 릴리스 서명 활동 기록 검토 — 무단 서명 성공 사례 없음 ③main·release 브랜치의 공개·비공개 저장소 커밋·머지와 GitHub Actions 워크플로 로그 검토 완료 — 침해 증거 없음 ④Vault Enterprise·Community Edition 릴리스 바이너리 무결성 검증 완료 — 이상 없음. 다만 조사는 끝나지 않았고, HashiCorp가 관리하는 Terraform 프로바이더와 Vault 크리덴셜 엔진을 우선순위로 계속 점검 중이다. 12월 7일 공지의 예방 지침(관련 활동 로그 검토 등)은 여전히 유효하다.",
+          "lang": "en",
+          "published_at": "2026-12-08T21:57:15+09:00",
+          "collected_at": "2026-12-09T07:32:57+09:00",
+          "metrics": {
+            "points": 732,
+            "comments": 320
+          }
+        }
+      ]
+    },
+    {
+      "topic": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "trend_score": 0.9382,
+      "src_count": 1,
+      "hn": {
+        "points": 550,
+        "comments": 418
+      },
+      "items": [
+        {
+          "id": "9381283c90909dc61c076ec9d0ad44fa74c85b3d",
+          "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "url": "https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Donald Knuth가 올해 크리스마스 강연 제목을 \"Claude and The Art of Computer Programming\"으로 잡은 것에 대한 참관기다. 강연은 어느 Claude인지(섀넌? 모네?) 청중을 떠보는 농담으로 시작해 LLM과의 조우 연대기로 이어졌다. 2022년 Stephen Wolfram이 GPT가 만든 MMIX 프로그램을 디버깅해 보라고 보냈을 때 Knuth가 사적으로 꾸짖은 편지 — \"이런 뻔한 가짜에 시간을 쓰지 말고 이항계수나 고치라\"는 내용 — 의 출력물도 공개했다. 하지만 그 자신도 결국 끌려들어가, Gemini가 완성된 적 없는 책의 스페인어판을 찾았다고 우기는 등의 환각 수집품을 보여 줬다. 글에서 가장 구체적인 대목은 오류 신고 통계다. Knuth는 책의 오류 신고 한 건마다 2.56달러 수표를 지급해 왔고 그 수표를 받는 것은 전산학과 학생들에게 훈장이었는데, 2026년 5월경부터 신고가 급증해 한 통에 17건, 다른 통에 91건, 이어 200건 넘는 오류가 첨부돼 오기 시작했다는 것이다.",
+          "lang": "en",
+          "published_at": "2026-12-08T23:48:53+09:00",
+          "collected_at": "2026-12-09T07:32:57+09:00",
+          "metrics": {
+            "points": 550,
+            "comments": 418
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Ask HN: I'm burned out",
+      "trend_score": 0.9061,
+      "src_count": 1,
+      "hn": {
+        "points": 494,
+        "comments": 273
+      },
+      "items": [
+        {
+          "id": "c76ae3362f178d35839d5c5e47b64f0daee06195",
+          "title": "Ask HN: I'm burned out",
+          "url": "https://news.ycombinator.com/item?id=50808749",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "HN 인기글(497점, 274개 댓글)에 오른 'Ask HN: I'm burned out'로, AI 시대 개발자의 번아웃을 토로한 글이다. 작성자는 AI·에이전틱 코딩·프런티어 모델이 열어 준 가능성에 흥분하면서도 커리어 통틀어 가장 심한 소진을 겪고 있다고 말한다. 요지는 모순이다 — 만들 수 있는 것은 훨씬 많아졌고 아이디어를 구현하는 속도도 빨라졌는데, 변화가 너무 빨라 따라갈 수 없고 주의가 흩어지며, 정작 만든 것을 사람들에게 닿게 하고 주목과 유통을 얻는 일은 그 어느 때보다 어려워졌다는 것이다. 아무도 주목하지 않는다면 훌륭한 소프트웨어를 만들 수 있다는 게 무슨 의미냐는 물음으로 글을 맺는다.",
+          "lang": "en",
+          "published_at": "2026-12-08T23:25:02+09:00",
+          "collected_at": "2026-12-09T07:32:57+09:00",
+          "metrics": {
+            "points": 494,
+            "comments": 273
+          }
+        }
+      ]
+    },
+    {
+      "topic": "The EU is sneaking Chat Control through the backdoor",
+      "trend_score": 0.8993,
+      "src_count": 1,
+      "hn": {
+        "points": 501,
+        "comments": 232
+      },
+      "items": [
+        {
+          "id": "b0757e78c811d9611735f229887ee422f588c9e1",
+          "title": "The EU is sneaking Chat Control through the backdoor",
+          "url": "https://thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "EU가 이른바 'Chat Control'(메시지 대량 감시 규정)을 뒷문으로 통과시키려 한다고 주장하는 글이다. ※Chat Control: 아동 성착취물 탐지를 명분으로 종단간 암호화 메신저의 내용을 기기 단계에서 검사하도록 의무화하려는 EU 입법안으로, 프라이버시 침해 논란 끝에 여러 차례 좌초된 바 있다. ※본문 미확보 — 기사 본문을 가져오지 못해 제목 기반으로만 정리했다. 구체적 주장과 근거는 원문을 확인해야 한다.",
+          "lang": "en",
+          "published_at": "2026-12-09T01:59:41+09:00",
+          "collected_at": "2026-12-09T07:32:57+09:00",
+          "metrics": {
+            "points": 501,
+            "comments": 232
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Local LLM development is here?",
+      "trend_score": 0.7894,
+      "src_count": 1,
+      "hn": {
+        "points": 177,
+        "comments": 207
+      },
+      "items": [
+        {
+          "id": "1df66038322e2d1f0e221e1d5d805d3267b10c33",
+          "title": "Local LLM development is here?",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "개인 블로그 Klabbet이 2026년 12월 4일 공개된 Qwen4를 로컬에서 돌려 유료 프런티어 모델과 맞대 본 실측 기록이다. 동기는 프라이버시(사내 코드를 외부에 맡기는 문제), 비용(토큰 가격이 과도하게 보조되고 있다는 판단) 두 가지다. 벤치마크는 실제 업무 과제 하나(프런트엔드+백엔드, 기존 방식으로 1~2시간, AI 없이는 6~8시간 분량)를 Qwen4 35B A3B와 Copilot이 붙여 준 GPT Terra 6.1에 똑같이 던지는 방식이었다. 계획 수립은 Qwen4가 4분 30초, GPT가 5분으로 로컬 모델이 오히려 빨랐고 품질도 거의 대등했으나 보안 관련 항목을 일부 빠뜨렸다. 구현 단계에서 격차가 벌어져 Qwen4는 89분에 수정 지시 10회, GPT는 58분에 4회였다. 생성 속도 자체는 비슷했고 차이는 결과를 검토해 다시 시키는 횟수에서 나왔다는 것이 필자의 결론이다.",
+          "lang": "en",
+          "published_at": "2026-12-08T20:43:29+09:00",
+          "collected_at": "2026-12-09T07:32:57+09:00",
+          "metrics": {
+            "points": 177,
+            "comments": 207
+          }
+        }
+      ]
+    },
+    {
+      "topic": "State of AI, 2026",
+      "trend_score": 0.7657,
+      "src_count": 1,
+      "hn": {
+        "points": 219,
+        "comments": 84
+      },
+      "items": [
+        {
+          "id": "bb3d53942d34235ae331299d34ed3d58ad0b18b4",
+          "title": "State of AI, 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "OpenRouter가 1년간 처리한 토큰 3.1 경(quadrillion)개를 분석한 'State of AI, 2026' 보고서다. 총량부터 극적이다 — 2025년 12월 1일 주간에 5.4조 토큰이던 것이 2026년 11월 마지막 전체 주간에는 250조 토큰이 됐다. 가장 큰 변화는 '에이전트 이륙'으로, 11월 기준 에이전트 API 키가 전체 토큰의 79%를 보냈다(2025년 12월 19%). 에이전트는 한 과제를 끝내려고 모델을 수십~수백 번 호출하며 자기 작업물을 반복해 다시 읽기 때문에, 10월 평균 요청당 토큰이 에이전트 86,200개 대 사람 약 3,500개로 약 24배 차이가 났다. 그래서 업계가 캐시 최적화에 매달렸는데, 캐시된 입력 토큰 대비 캐시 안 된 입력 토큰은 약 8배, 출력 토큰은 28배 비싸다. 두 번째 축은 오픈웨이트 모델의 약진으로, 11월 9일 주간 토큰의 73%(11월 23일 주간 78%)를 오픈웨이트가 처리했다(2025년 12월 1일 주간 31%). 다만 단가 차이 때문에 지출 기준으로는 여전히 비공개 가중치 모델이 매출의 4분의 3 가까이를 가져간다. 1월 초~11월 말 유료 토큰은 52배 늘었다.",
+          "lang": "en",
+          "published_at": "2026-12-09T02:00:16+09:00",
+          "collected_at": "2026-12-09T07:32:57+09:00",
+          "metrics": {
+            "points": 219,
+            "comments": 84
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Frank Miller has died",
+      "trend_score": 0.7438,
+      "src_count": 1,
+      "hn": {
+        "points": 185,
+        "comments": 76
+      },
+      "items": [
+        {
+          "id": "c2c3574f461d5b640a0b5890650f0fa8fcdee997",
+          "title": "Frank Miller has died",
+          "url": "https://hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "만화가 Frank Miller가 69세로 별세했다. 동생 Steve Miller에 따르면 일요일 뉴욕의 병원에서 죽상동맥경화성 심혈관 질환으로 사망했다. Miller는 DC·Marvel에서의 작업과 자신의 창작물로 만화라는 매체의 표현 수위를 끌어올린 작가로, 대표작은 『Batman: The Dark Knight Returns』, 『Batman: Year One』, 출세작 『Daredevil』, 그리고 『300』과 『Sin City』다. 거칠고 체감적이며 영화적인 미학을 칸 만화에 들여와 1980년대에 만화계를 넘어 대중문화·미술계 인물이 됐고, 할리우드에서도 수요가 컸다. 동생은 \"다섯 살에 평생의 일을 선언했고, 열아홉에 뉴욕에 맞섰으며, 스물여섯에 내게 인생의 목표를 이뤘다고 털어놨다\"는 추모사를 남겼다.",
+          "lang": "en",
+          "published_at": "2026-12-09T02:15:28+09:00",
+          "collected_at": "2026-12-09T07:32:57+09:00",
+          "metrics": {
+            "points": 185,
+            "comments": 76
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "github_trending",
+      "ok": true,
+      "item_count": 21,
+      "error_type": null
+    },
+    {
+      "source": "anthropic",
+      "ok": true,
+      "item_count": 292,
+      "error_type": null
+    },
+    {
+      "source": "openai",
+      "ok": true,
+      "item_count": 1475,
+      "error_type": null
+    },
+    {
+      "source": "deepmind",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "meta_ai",
+      "ok": true,
+      "item_count": 88,
+      "error_type": null
+    },
+    {
+      "source": "mistral",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "xai",
+      "ok": true,
+      "item_count": 85,
+      "error_type": null
+    },
+    {
+      "source": "openai_codex",
+      "ok": true,
+      "item_count": 205,
+      "error_type": null
+    },
+    {
+      "source": "cloudflare",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "github_blog",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "aws",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "stripe",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "meta_eng",
+      "ok": true,
+      "item_count": 9,
+      "error_type": null
+    },
+    {
+      "source": "reddit_localllama",
+      "ok": false,
+      "item_count": 0,
+      "error_type": "HTTPError"
+    },
+    {
+      "source": "hf_blog",
+      "ok": true,
+      "item_count": 930,
+      "error_type": null
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    }
+  ],
+  "summaries_injected": true
+}
