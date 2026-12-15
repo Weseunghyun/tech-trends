@@ -1,590 +1,467 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T07:36:56+09:00",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T07:38:31+09:00",
+  "date": "2026-12-16",
   "categories": {
     "ai_labs": [
       {
-        "id": "91f25bb73689731ae68b78e6a384a7b30eb3dd66",
-        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "id": "ae32fbd774cb5e7f6b64c37aa98b54d1301a0677",
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+        "source": "deepmind",
+        "category": "ai_labs",
+        "summary_ko": "구글 딥마인드가 음악 생성 모델 Lyria 4 를 공개했다. 프롬프트를 넣어 클립을 받고 마음에 안 들면 처음부터 다시 하던 기존 방식과 달리, 생성 전에 곡 전체의 구성을 먼저 설계하고, 사용자가 직접 녹음한 오디오 위에 곡을 쌓거나 특정 구간·악기 스템만 바꿔 끼울 수 있다. 이미 완성된 부분을 망가뜨리지 않고 한 군데만 고치는 것이 핵심이다. Google Flow Music, Gemini API, Google AI Studio, Gemini 앱(AI Ultra 구독자 대상)에 배포를 시작했고 기업용은 API 프라이빗 프리뷰다. ※스템: 보컬·드럼처럼 악기별로 분리해 둔 오디오 트랙.",
+        "lang": "en",
+        "published_at": "2026-12-16T03:01:30+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
+        "metrics": null
+      },
+      {
+        "id": "0eed3d618a97cbf63b27744b391364af30148f05",
+        "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+        "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
         "source": "hf_blog",
         "category": "ai_labs",
-        "summary_ko": "IBM 리서치가 Granite 4.1 기반의 'Programmatic Inference(ProgInf)' 기법을 공개했다. 요청을 한 번에 답하는 대신, 학습된 Program Generator가 요청 속 검증 가능한 요구사항(단어 수 제한, 항목 순서, 표 합계 일치 등)을 Python 프로그램으로 컴파일하고, Executor가 그 프로그램의 모델 호출을 처리하면서 체크에 실패한 호출만 피드백과 함께 재시도한다. 7개 지시 수행 벤치마크 평균 점수가 3B에서 4.7점, 8B에서 5.3점 올랐고, ProgInf를 쓴 3B가 직답 방식의 8B와 맞먹는 성능(42.1 대 41.0)을 냈다. 생성기만 LoRA 어댑터로 학습하고 실행기는 베이스 모델을 그대로 쓰며, 프로그램 작성에는 오픈소스 라이브러리 Mellea를 쓴다. ※LoRA: 모델 전체가 아니라 작은 추가 파라미터만 학습하는 경량 미세조정 기법.",
+        "summary_ko": "NVIDIA 가 표(테이블) 데이터를 LLM 의 새로운 입력 모달리티로 취급하는 Kumo-Labs TLP 를 공개했다. 표 전용 파운데이션 모델 KumoTabular 가 라벨된 행과 질의 행을 읽고, 작게 학습된 프로젝터가 그 표현을 LLM(Nemotron 3 Nano) 토큰 임베딩 공간의 토큰 몇 개로 변환한다. 행이 몇 개든 컨텍스트 소비량이 일정한 것이 요점으로, 테스트에 쓴 7.1만 행 표는 텍스트로 풀면 2,100만 토큰이 넘어 Nemotron 의 262K 컨텍스트의 약 80배, 당시 프런티어 모델 기준으로도 20배라 원래는 넣을 수 없는 크기였다. 합성 데이터만으로 사전학습했고 OpenMDW-1.1 라이선스로 상업적 사용이 가능하며 가중치와 코드가 공개돼 있다. ※TFM: 과제마다 따로 학습하지 않고 표 데이터 예측을 범용으로 처리하는 파운데이션 모델.",
         "lang": "en",
-        "published_at": "2026-12-15T06:49:44+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-16T03:00:53+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "596894ac2d3e333ef035786dd430fd736d57ebfb",
-        "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-        "url": "https://openai.com/index/norad-tracks-santa-2026",
+        "id": "3234257a61f6ade9537f02e07bc2c8cece293070",
+        "title": "The judgement bubble",
+        "url": "https://openai.com/index/the-judgement-bubble",
         "source": "openai",
         "category": "ai_labs",
-        "summary_ko": "OpenAI가 NORAD(북미항공우주방위사령부)의 연례 '산타 추적' 행사와 올해도 협업해, ChatGPT 안에 세 가지 홀리데이 활동을 담은 NORAD Holiday Workshop을 열었다. 엘프 옷·머리모양·소품을 골라 꾸미고 색칠공부 페이지로 출력하는 Dress Your Elf, 원하는 장난감을 디자인해 실물 느낌 이미지로 확인하는 Toy Workshop, 호두까기 인형·크리스마스 캐럴 같은 고전을 빈칸 채우기로 각색해 ChatGPT가 이어 쓰게 하는 Story Creator다. www.NORADSanta.org의 홀리데이 활동 메뉴에서 접근할 수 있다.",
+        "summary_ko": "초지능 AI 가 나와도 인간의 판단이 남는 이유를 '조언의 비용' 으로 설명한 OpenAI 블로그 에세이다. 아무리 뛰어난 조언자라도 조언자의 머리에서 내 머리로 내용을 옮기는 통신 비용이 들고, 지시가 세밀해질수록 내 시간과 주의력을 더 잡아먹기 때문에, 어느 반경 안에서는 내 판단이 더 나아서가 아니라 이미 내 머릿속에 있다는 이유만으로 이긴다는 주장이다. 저자들은 이 보호 구역을 '판단 버블' 이라 부르고, 메모·코드베이스·세무 신고처럼 비동기로 완성품만 받으면 되는 일은 버블이 줄어들지만 법정 변론처럼 실시간 대응이 필요한 일은 버블이 남는다고 본다. 저자 2인의 '다음 경제' 연재 3편이며 OpenAI 의 공식 입장이 아니라고 명시돼 있다.",
         "lang": "en",
-        "published_at": "2026-12-15T05:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-16T03:00:00+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "250fe17bbcbb989ed0b513c933f44b8e52a7300b",
-        "title": "Meet Skydive",
-        "url": "https://openai.com/index/meet-skydive",
+        "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
+        "title": "Dynamic Weird Machine Programming",
+        "url": "https://openai.com/index/dynamic-weird-machine-programming",
         "source": "openai",
         "category": "ai_labs",
-        "summary_ko": "OpenAI가 맥용 ChatGPT 데스크톱 앱에 'Skydive'를 공개했다. 화면을 보고 클릭·입력·앱 탐색을 대신 해주는 컴퓨터 조작 인터페이스로, 기존 ChatGPT 컴퓨터 사용 기능보다 10배 이상 빠르다고 밝혔다. 음성이나 타이핑으로 지시하면 실시간으로 작업이 진행되는 것을 보면서 중간에 끼어들어 방향을 바꿀 수 있고, 화면 위에 그래픽을 겹쳐 지금 무엇을 하는지 표시하거나 간단한 그림·주석을 그릴 수도 있다. GPT-6 모델 계열의 컴퓨터 사용 속도·정확도·정렬 개선이 바탕이며, 오늘부터 EEA(유럽경제지역)·영국·스위스를 제외한 Pro 사용자 전원과 전 세계 Business Premium 사용자에게 배포된다. 윈도우 지원과 제외 지역 확대는 준비 중이다.",
+        "summary_ko": "OpenAI 가 GPT-6 Cyber 로 NGINX HTTP/2 취약점을 실증하며 '동적 위어드 머신 프로그래밍' 기법을 공개했다. 모든 환경에서 통하는 익스플로잇 하나를 미리 만드는 대신, 공격 도중 흘러나온 힙 메모리 내용을 모델이 읽고 페이로드와 기법을 그 자리에서 바꿔 가는 방식이다. 기존 고정 익스플로잇이 계속 실패하던 조건에서 GPT-6 Cyber 는 모든 시도에서 코드 실행에 성공했다. OpenAI 는 '이론상 가능하지만 실제 악용은 어렵다' 고 낮게 매겨 둔 취약점들을 다시 평가하고 CVSS 점수를 상향하라고 방어 측에 권고했다. 해당 취약점은 일본 보안업체 Ikotas Labs 가 Codex 로 발견해 공유한 것이다. ※힙: 프로그램이 실행 중 동적으로 할당하는 메모리 영역으로, 다른 요청의 트래픽에 따라 배치가 계속 바뀌어 안정적 악용이 어렵다.",
         "lang": "en",
-        "published_at": "2026-12-15T03:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-16T03:00:00+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "6b47347d51fbf3ad472c84c598172ed4b27c073a",
-        "title": "Is insurance the answer?",
-        "url": "https://openai.com/index/is-insurance-the-answer",
-        "source": "openai",
+        "id": "175c6ba53705d9e344df13edab2c18e4b16c6e7c",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+        "source": "deepmind",
         "category": "ai_labs",
-        "summary_ko": "OpenAI 블로그에 실린 Dean Ball의 기고(본인 견해이며 OpenAI 입장이 아님이라고 명시)로, 프런티어 AI 거버넌스의 '제3자 독립 평가'를 무엇으로 굴릴 것인가를 다룬다. 평가 결과를 정부가 승인해야 모델을 낼 수 있는 FDA식 사전승인 구조는 감독은 강하지만 산업을 과도하게 조이고 신규 진입자에게 규제 부담을 지워 혁신을 꺾을 위험이 있다고 본다. 대안으로 보험사가 연구소 내부에서 프런티어 AI 에이전트에 대한 통제 상실 위험을 독립 평가에 근거해 가격(보험료)으로 매기는 방식, 즉 '가격의 규율'을 제안하고 그 한계도 함께 짚는다. ※FDA식 승인: 미국 식약처처럼 출시 전 당국 허가를 받아야 하는 구조.",
+        "summary_ko": "구글이 에이전트 플랫폼 Google Antigravity 안에서 Gemini 4 를 쓴 과학 연구 사례를 공개했다. 양자물리 증명의 형식 검증, 단백질 구조 예측 정확도 개선, 효소 설계 실험, 오픈소스 과학 시뮬레이터 가속 등이 사례로 제시됐고, 몇 주 걸리던 대규모 전산 시뮬레이션을 며칠로 줄였다고 밝혔다. 복잡한 기술적 단계를 에이전트가 처리해 연구자가 신약·작물 수확량 같은 본 문제에 집중하게 한다는 설명이다. 과학자 대상 무료 접근 파일럿 대기자 명단을 받고 있다.",
         "lang": "en",
-        "published_at": "2026-12-15T03:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-16T02:53:30+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "9c6dcac455d4dd972decd9fff81aae64ddf37de6",
-        "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-        "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-        "source": "openai",
+        "id": "ba2aeecae33d96a721b36a98e20bd36c1f3a907b",
+        "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+        "source": "hf_blog",
         "category": "ai_labs",
-        "summary_ko": "코드 리뷰 서비스 CodeRabbit의 사례로, 제품 디자이너 Isabella Wang이 Codex로 디자인을 직접 프로덕션까지 내보내는 과정을 소개한다. 전에는 Figma·Photoshop에서 디자인을 만들고 엔지니어의 구현을 기다렸고 작은 수정에도 다시 인계가 필요했는데, 지금은 Figma 시안을 Codex로 가져와 상호작용 가능한 라이브 프리뷰를 만들고 주석·수정을 거쳐 본인이 PR을 열어 배포한다. 입사 첫날 \"PR은 어떻게 만드나요?\"로 시작해 그날 안에 첫 PR을 머지했고, 고객 반응이 좋았던 ASCII 애니메이션은 Codex로 20분 만에 완성했다. ※PR(Pull Request): 코드 변경을 올려 리뷰·병합을 요청하는 단위.",
+        "summary_ko": "Multiverse Computing 의 로봇 모델 Ash-Droid 가 8GB Jetson Orin Nano Super 보드 하나로 저가 오픈소스 로봇팔 SO-101 을 직접 구동한 영상을 공개했다. 실물 팔로는 시연을 한 번도 녹화하지 않았고, MuJoCo 시뮬레이션과 스크립트 전문가, NVIDIA Cosmos 포토리얼 재렌더링(약 60% 는 실제 책상 모습, 40% 는 조명·질감 무작위)만으로 태스크당 시뮬 160 에피소드 + 렌더 240 에피소드를 학습시켰다. 원본 π0.5 는 파라미터 3.62B 라 8GB 보드에 올라가지 않지만 Ash-Droid 는 1.51B 로 58% 줄여 TensorRT 기준 결정당 230ms, 보드 전체 소비 전력 약 21W(결정당 약 5J)로 돈다. 클라우드도 GPU 서버도 사람의 조작도 없이 펜을 집어 컵에 넣고, 움직이는 사람 손을 찾아 간식 바를 건넨 뒤 물러난다.",
         "lang": "en",
-        "published_at": "2026-12-14T09:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-16T00:47:52+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "6687f7be62c34e4af8b14ad1fa0bb36ceef40b28",
-        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-        "source": "openai",
+        "id": "7b1a45eb0a6a905caa8a82d4c71390602156f15f",
+        "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+        "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+        "source": "hf_blog",
         "category": "ai_labs",
-        "summary_ko": "OpenAI가 ChatGPT의 성능 저하를 자동으로 찾아 고치는 'Performance Factory'를 소개했다. 엔지니어가 반복 작업용 워크플로를 정의하고 이를 수행할 Codex 에이전트의 지침을 적어두면, 성능 알림이 울릴 때 Regression Workflow가 자동으로 태스크를 열고 에이전트가 원인을 조사해 기록하고 수정안을 제안하며, 배포 후에는 다른 에이전트가 같은 태스크를 이어받아 성능이 기준선으로 돌아왔는지 검증한다. 시스템은 태스크 서비스, 작업 배분 디스패치 루프, 클라우드 Codex, 변경 발생 시 에이전트를 깨우는 구독 네 부분으로 구성된다. 3개월 남짓 동안 1,700건 넘는 조사를 추적하고 600건 이상의 근본 원인을 규명했으며, 이는 하루 17건의 자동 조사에 해당한다.",
+        "summary_ko": "IBM Research 가 표 파운데이션 모델(TFM)의 사각지대를 찾아내 그 약점을 겨냥한 합성 데이터를 만들어 학습시키는 RAD-TFM 프레임워크를 NeurIPS 2026 에서 발표했다. 원래 사전학습 데이터의 0.1% 미만만 쓰고도 정규화 AUC 기준으로 선두 모델 대비 최대 10.8%p 를 앞섰고, 기존에 어려워하던 예측 과제의 승률을 12% 에서 92% 로 끌어올렸다. NVIDIA 의 프런티어 TFM Kumo 에 적용해서는 '결측 데이터의 패턴 자체에 담긴 정보를 해석하는 능력' 이라는 미묘한 약점을 찾아내 범용 성능을 떨어뜨리지 않고 강점으로 바꿨다. 데이터를 더 많이 모으는 대신 학습시킬 데이터를 의도적으로 설계하는 쪽으로 파운데이션 모델 개발 패러다임을 옮기자는 주장이며, 의료와 금융 실데이터로 효과를 검증했다. ※AUC: 분류 모델의 변별력을 0~1 로 나타내는 지표.",
         "lang": "en",
-        "published_at": "2026-11-19T17:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-16T00:13:08+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "53f2a14376dda94d54be4734bb5e7ea38842035f",
-        "title": "Inside the Codex sandbox",
-        "url": "https://openai.com/index/inside-the-codex-sandbox",
-        "source": "openai",
+        "id": "547eb3e54a832c108f7de01eb7743e6369c614b7",
+        "title": "Gemini Decision 2: A frontier decision model",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+        "source": "deepmind",
         "category": "ai_labs",
-        "summary_ko": "OpenAI가 Codex 샌드박스의 내부 구조를 공개했다. Codex가 사용자 컴퓨터에서 명령을 실행하는 것이 가장 흔하면서도 위험한 동작이라, 기존 환경을 그대로 쓰되 파일시스템과 네트워크 접근을 사용자가 정한 한계 안에 가두는 방식이다. 설정은 '권한 프로파일'로 하며, 예를 들어 사진 정리 작업에는 ~/Pictures 읽기·수정만 허용하고 네트워크를 막아 업로드를 차단하거나, 코드 리뷰에는 온라인 문서 접근은 열고 소스는 읽기 전용으로 둘 수 있다. 글은 보수적 기본값을 고른 이유, 하네스가 샌드박스를 쓰는 방식, codex sandbox 명령으로 MCP 서버 같은 외부 도구를 가두는 법, 그리고 macOS·리눅스·윈도우 각각의 강제 구현(네트워크 프록시 포함)까지 다룬다.",
+        "summary_ko": "구글이 '결정 모델' 2세대 Gemini Decision 2 를 출시했다. 생성 모델처럼 토큰을 하나씩 써 내려가는 대신, 입력(텍스트·이미지·오디오·비디오·PDF)과 미리 정해 둔 질문들을 받아 선택지별 확률 점수를 한 번에 돌려준다. 그래서 같은 입력 하나에 예/아니오, 객관식, 루브릭 채점 질문 수백 개를 밀리초 단위로 던질 수 있다. Artificial Analysis Decision Index 에서 13점이 올라 프런티어에 올랐고 멀티모달·롱컨텍스트 정확도와 속도가 1세대보다 개선됐는데 가격은 그대로 입력 100만 토큰당 $0.10, 출력 토큰은 $0 다. 256K 컨텍스트를 지원하며 Google AI Studio 에서 바로 쓸 수 있고 Gemini for business 는 퍼블릭 프리뷰다.",
         "lang": "en",
-        "published_at": "2026-11-18T17:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-15T18:55:26+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "de4cf53f9db96311cdf47867a4e06ac73ec122a0",
-        "title": "Scaling Git at OpenAI",
-        "url": "https://openai.com/index/scaling-git-at-openai",
+        "id": "b998739adf02806ac2449f65d3e61013f36ff7e1",
+        "title": "How Meesho lets AI clear low-risk pull requests",
+        "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
         "source": "openai",
         "category": "ai_labs",
-        "summary_ko": "OpenAI가 자체 Git 백엔드 'Pando'를 만들어 모노레포 전체를 옮긴 과정을 공개했다. Codex 때문에 동시 작업량이 폭증하면서 기존 소스 관리가 한계에 닿자, Git 프로토콜·클라이언트 호환을 유지한 채 백엔드만 교체해 엔지니어와 에이전트 모두 작업 방식을 바꾸지 않게 했다. 목표는 두 가지로, 여러 브랜치에 동시에 들어오는 push를 수평 확장하는 쓰기 성능과, 클라이언트가 가용 대역폭을 다 쓸 만큼 빠른 읽기 처리량이다. 운영에서 push 지연 중앙값이 약 5분의 1로 줄었고 하루 1페타바이트에 가까운 Git 데이터를 전송한다. 3단계 커밋(3PC)·WAL 같은 기존 분산 Git 패턴 대신 인과적 일관성(causal consistency)을 택한 이유도 설명하며, Git 프로젝트 자체에도 기여를 이어간다고 밝혔다. ※모노레포: 회사의 모든 코드를 저장소 하나에 모아 두는 방식.",
+        "summary_ko": "인도 이커머스 Meesho 가 GPT-6.1 Sol 과 Codex SDK 로 만든 코드 리뷰 시스템 mReview 사례다. 바뀐 줄만이 아니라 그 주변 코드까지 읽는 에이전트 3종(로직 오류·보안·성능)이 확신이 없어도 일단 플래그를 올리고, 별도 검증 에이전트가 호출 경로와 연관 서비스를 추적해 근거가 되는 코드를 짚지 못하면 그 지적을 코멘트에서 빼 버린다. 이후 또 다른 에이전트가 중복을 합치고 blocker 와 warning 만 PR 에 올린다. PR 위험도도 함께 매겨, 저위험이면서 모든 코멘트가 해소된 PR 만 자동 승인하고 나머지는 사람 리뷰로 넘긴다. 모든 항목에 같은 가격을 넣어 순서가 뒤바뀌어도 통과하던 '절대 실패할 수 없는 테스트' 를 blocker 로 잡아낸 사례가 소개됐고, 신뢰 지표로는 '개발자가 코멘트를 실제로 해소한 비율' 을 본다고 한다.",
         "lang": "en",
-        "published_at": "2026-11-03T00:30:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-15T17:00:00+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "298c8de07d18f423dad39eb2358f85464fd4cd53",
-        "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-        "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "id": "6276ecf02783ca15b81a14020947d0dc3b700445",
+        "title": "AI use is accelerating. So is the gap between companies.",
+        "url": "https://openai.com/index/enterprise-ai-in-2027",
         "source": "openai",
         "category": "ai_labs",
-        "summary_ko": "ChatGPT 사용자 10억 명을 받치는 OpenAI 스토리지 플랫폼 'Habitat' 이야기의 2부로, Azure Cosmos DB를 어떻게 길들였는지 다룬다. 40개 지역, 500페타바이트 이상을 밀리초 단위로 응답해야 하는 조건에서 멀티테넌시를 3단계에 걸쳐 바꿨다. 1단계는 Cosmos DB 기본 기능에 의존했으나 논리 파티션 키 한계·시끄러운 이웃(noisy neighbor)·약한 파티션 문제가 났고, 2단계의 워크로드 격리와 단일 테넌시는 총량 성장 예측이 불안정해 용량 계획이 어려웠으며, 3단계에서 데이터 이동 기능을 갖춘 멀티테넌시를 기본값으로 삼고 핫키 스로틀링·QoS·서버리스 모드를 얹었다. 성능 면에서는 가능한 한 사용자 가까이 데이터를 두고, 가장 작고 지연에 민감한 데이터셋만 널리 복제하며, 나머지는 통합 캐시에 맡기고 프록시 오버헤드는 Rust로 줄여 읽기를 12배 빠르게 했다. ※멀티테넌시: 여러 고객·서비스가 같은 인프라를 나눠 쓰는 구조.",
+        "summary_ko": "OpenAI 가 2026년 기업 AI 사용 통계를 공개했다. 중앙값 기업의 사용량은 1년 새 2배 넘게 늘었지만 상위 10% '프런티어 기업' 과의 격차는 5월 4.9배에서 11월 8.1배로 오히려 벌어졌다. 에이전트형 제품(Codex, ChatGPT Work, Dots)이 기업 출력 토큰의 76% 를 차지해 6개월 전 38%, 1년 전 3% 에서 급증했고, 조사한 모든 산업에서 과반을 넘겼다(금융·보험 62% ~ 제조 82%). 사례로 Asana 는 낡은 테스트 시스템 교체를 기존 속도로는 5년 걸릴 일로 봤지만 Codex 에이전트 4개를 병렬로 돌려 약 2주에 마쳤고, BNY 는 연 3,000건 넘는 벤더 계약의 법무 검토 시간을 75% 줄였다.",
         "lang": "en",
-        "published_at": "2026-10-24T02:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
-        "metrics": null
-      },
-      {
-        "id": "edef63b51aedc0121d1aea11f9472c530dce47d4",
-        "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
-        "url": "https://openai.com/index/building-chatgpt-ad-stack",
-        "source": "openai",
-        "category": "ai_labs",
-        "summary_ko": "OpenAI가 ChatGPT 광고 스택을 어떻게 만들었는지 공개했다. 기존 광고는 검색어·페이지뷰 같은 개별 이벤트에 반응하지만, 대화형에서는 의도가 여러 턴에 걸쳐 형성되고 바뀌어서 별도 설계가 필요했다. 핵심은 세 가지로, 대화와 대화 사이에도 정보를 기억하는 상태 유지형 광고 세션, 검색(후보 추출)·랭킹(참여 예측)·관련성 평가·경매를 도구 호출로 수행하도록 별도 후학습한 전용 LLM, 그리고 광고 선택 과정을 ChatGPT 답변 생성과 완전히 분리해 광고가 답변 내용에 영향을 주지 않게 한 점이다. 오케스트레이터가 에이전트 루프 안에서 광고 도구들을 호출해 검색 질의 준비부터 후보 검색, 부적격 후보 필터링, 관련성·품질 평가, 경매, 최종 적격성 확인까지 처리하며, 상위 모델이 스택 전체를 평가하고 사람 피드백으로 방향을 잡는다.",
-        "lang": "en",
-        "published_at": "2026-10-21T16:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-15T15:00:00+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       }
     ],
     "community": [],
     "github_trending": [
       {
-        "id": "8898dc1fb352feb74bc1d4ed3953354a1dd7997d",
-        "title": "heygen-com/hyperframes",
-        "url": "https://github.com/heygen-com/hyperframes",
+        "id": "76608378b66475536688ea5d246bea079805f62f",
+        "title": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
         "source": "github_trending",
         "category": "github_trending",
-        "summary_ko": "HeyGen이 공개한 오픈소스 AI 비디오 에디터 HyperFrames(Apache 2.0)로, GitHub 트렌딩에 올랐다(스타 약 10.4만, 포크 9.9천). 영상을 설명으로 만들거나 자기 footage를 넣거나 기존 영상을 리메이크하면 프레임 단위까지 고칠 수 있는 실제 프로젝트가 나오고, \"제목을 키워라\", \"컷을 빠르게\", \"자막 교체\" 같은 요청에 해당 부분만 바뀐다. 내부적으로는 HTML·CSS·JavaScript·미디어와 탐색 가능한 애니메이션을 결정론적인 MP4로 렌더링하는 프레임워크이며 React가 필요 없다. CLI로 로컬에서 쓰거나, Claude Code·Codex·Cursor 같은 AI 코딩 에이전트에서 skills로 호출하거나, 호스팅형 저작 워크플로의 렌더링 코어로 쓸 수 있다.",
+        "summary_ko": "Matt Pocock 이 매일 실무에 쓰는 에이전트 스킬 모음을 자신의 .agents 디렉터리째 공개한 저장소다. GSD·BMAD·Spec-Kit 처럼 개발 프로세스를 통째로 가져가는 접근은 통제권을 뺏고 프로세스 자체의 버그를 고치기 어렵게 만든다는 문제의식에서, 작고 고쳐 쓰기 쉬우며 조합 가능한 스킬을 지향하고 모델을 가리지 않는다고 밝힌다. Claude Code, Codex, GitHub Copilot(CLI·VS Code), Gemini CLI 각각의 설치 명령을 제공하며 에이전트당 하나만 설치하라고 안내한다(플러그인은 자동 업데이트, skills.sh 는 수동). 저장소 기준 별 348k, 포크 29.6k 로 트렌딩에 올랐다.",
         "lang": "en",
         "published_at": null,
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "84bee816d481167727eba7e5ad15e61b7da9e672",
-        "title": "horizon-rust/horizon",
-        "url": "https://github.com/horizon-rust/horizon",
+        "id": "167ec1eb35a6ad1b997e492ccacd804bcc5f470f",
+        "title": "danieldaeschle/rusty-teams",
+        "url": "https://github.com/danieldaeschle/rusty-teams",
         "source": "github_trending",
         "category": "github_trending",
-        "summary_ko": "Minecraft 자바 에디션 26.3을 Rust로 처음부터 다시 구현한 Horizon이 트렌딩에 올랐다(스타 약 1.28만, 포크 2.5천). 기존 세이브 파일을 그대로 열고 바닐라·Horizon 서버와 LAN 멀티플레이를 지원하며, 생존·크리에이티브·하드코어와 모든 차원의 지형·몹·주민·레드스톤을 같게 재현한다고 밝힌다. 자체 모드 시스템(줌·미니맵 등)과 셰이더 팩을 지원하고, 바닐라를 넘어 최대 1,024청크 거리 지형 묘사 같은 확장도 제공한다. 실행하려면 본인의 Minecraft: Java Edition 사본이 필요하며, 성능 비교는 Sodium·Lithium·FerriteCore·ImmediatelyFast를 적용한 자바 에디션을 Ryzen 7 9800X3D + RTX 5080에서 측정한 수치를 기준으로 삼는다. 배포처는 playhorizon.dev와 이 저장소 Releases뿐이라고 경고한다.",
+        "summary_ko": "Rust 와 gpui 로 작성한 비공식 네이티브 Microsoft Teams 클라이언트로 Windows·Linux·macOS 에서 돈다. Teams 웹앱과 같은 웹 API 를 쓰기 때문에 따로 앱 등록을 할 필요 없이 회사 계정으로 로그인만 하면 되고, 비밀번호는 보지 않으며 MS 세션은 로그인에 쓴 브라우저 프로필에, 구글 캘린더 리프레시 토큰은 OS 키링에 보관한다고 밝힌다. 로컬 캐시로 먼저 띄운 뒤 Teams 실시간 소켓으로 동기화하고, 채팅·채널 게시물·채널 탭·읽음 확인·프레즌스에 더해 오프라인 전문 검색, Ctrl+K 전환기, 예약 발송, 재시작해도 남는 초안 등을 지원한다. 별 1.8k. ※마이크로소프트와 무관한 비공식 구현이라 웹 API 가 바뀌면 언제든 깨질 수 있다.",
         "lang": "en",
         "published_at": null,
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "4aff7db928cd1cdc3b593a1bad18e8319ad99c67",
-        "title": "openai/skills",
-        "url": "https://github.com/openai/skills",
+        "id": "1936484a24f4250d26bed4323ad4f09f85e8e204",
+        "title": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
         "source": "github_trending",
         "category": "github_trending",
-        "summary_ko": "Codex용 Agent Skills를 모아둔 openai/skills 저장소가 트렌딩에 올랐는데, README 첫머리에 이 저장소는 더 이상 유지되지 않는다(deprecated)고 적혀 있다. 최신 예제는 OpenAI Plugins 저장소를 보고, 자기 스킬을 추가하려면 Build plugins 가이드의 '스킬 전용 플러그인' 절차를 따르라고 안내한다. Agent Skills는 AI 에이전트가 찾아 쓸 수 있는 지침·스크립트·리소스를 담은 폴더로, 한 번 작성하면 여러 곳에서 재사용하는 것을 목표로 한다. .system에 있는 스킬은 최신 Codex에 자동 설치되고, 큐레이션·실험 스킬은 Codex 안에서 $skill-installer로 이름만 적어 설치할 수 있다.",
+        "summary_ko": "OpenAI 가 Codex 플러그인 예제를 모아 공개한 공식 저장소다. 플러그인은 plugins/<name>/ 아래에 .codex-plugin/plugin.json 매니페스트를 필수로 두고 skills/, .app.json, .mcp.json, agents/, commands/, hooks.json, assets/ 같은 부속 디렉터리를 선택적으로 붙이는 구조다. 기본 마켓플레이스는 .agents/plugins/marketplace.json 이고 API 키 로그인 사용자는 별도의 api_marketplace.json 을 쓴다. figma(Code to Canvas·디자인 시스템 규칙), notion, build-ios-apps, build-macos-apps, build-web-apps, expo, netlify, remotion, google-slides 등이 예시로 들어 있다. 별 9.1k.",
         "lang": "en",
         "published_at": null,
-        "collected_at": "2026-12-15T07:32:37+09:00",
-        "metrics": null
-      },
-      {
-        "id": "d1aa340a643527c9458f562f06b6497685c99bdd",
-        "title": "Alishahryar1/free-claude-code",
-        "url": "https://github.com/Alishahryar1/free-claude-code",
-        "source": "github_trending",
-        "category": "github_trending",
-        "summary_ko": "Claude Code·Codex·Antigravity·VS Code·Pi·OpenCode 등 12종 하네스를 여러 제공자의 모델에 연결해 무료 토큰(13억 개 이상이라고 주장)으로 쓰게 해준다는 개인 오픈소스 프로젝트가 트렌딩에 올랐다. 터미널·앱·IDE·휴대폰에 더해 이제 브라우저 네이티브 세션(멀티 하네스·멀티 모델, 음성 지원)까지 지원한다고 적는다. 네이티브 스트리밍·도구 호출·interleaved thinking을 보존하고, Claude Code에서는 Fable·Opus·Sonnet·Haiku 자리에 임의 모델을 라우팅할 수 있으며, Anthropic Messages(/v1/messages)와 OpenAI Chat Completions 등 네 가지 API로 접근한다. README에 Anthropic과 무관하며 승인받지 않은 독립 프로젝트라고 명시돼 있다. ※하네스: 모델을 감싸 도구 호출·파일 접근 등을 처리하는 실행 환경.",
-        "lang": "en",
-        "published_at": null,
-        "collected_at": "2026-12-15T07:32:37+09:00",
-        "metrics": null
-      },
-      {
-        "id": "b64fbbf0f33de57a4df39ea3629867cb5a443d92",
-        "title": "qbittorrent/qBittorrent",
-        "url": "https://github.com/qbittorrent/qBittorrent",
-        "source": "github_trending",
-        "category": "github_trending",
-        "summary_ko": "C++/Qt로 만든 오픈소스 BitTorrent 클라이언트 qBittorrent가 트렌딩에 올랐다. Arvid Norberg의 libtorrent(libtorrent-rasterbar)를 기반으로 하며, 다른 모든 BitTorrent 클라이언트의 좋은 대안이 되는 것을 목표로 빠르고 안정적이며 유니코드 지원 등 많은 기능을 갖췄다고 소개한다. 피어의 국가 표시는 DB-IP의 무료 IP-to-Country Lite 데이터베이스(CC BY 4.0)를 쓴다. v3.3.4부터 모든 소스 tarball과 바이너리에 PGP 서명을 하며 현재 키는 4096R/5B7CC9A2다.",
-        "lang": "en",
-        "published_at": null,
-        "collected_at": "2026-12-15T07:32:37+09:00",
-        "metrics": null
-      },
-      {
-        "id": "da8b0c8bd8ac641164c2727d36dfadaf480c0b39",
-        "title": "openai/openai-cookbook",
-        "url": "https://github.com/openai/openai-cookbook",
-        "source": "github_trending",
-        "category": "github_trending",
-        "summary_ko": "OpenAI API 사용 예제와 가이드를 모은 공식 openai-cookbook 저장소가 트렌딩에 올랐다. cookbook.openai.com에서 탐색할 수 있고, 실행하려면 OpenAI 계정과 API 키가 필요하며 OPENAI_API_KEY 환경변수로 넣거나 VS Code 등에서는 저장소 루트에 .env 파일을 두면 노트북이 자동으로 읽는다. 예제 대부분은 Python으로 쓰였지만 개념 자체는 어떤 언어에도 적용된다고 밝힌다. 라이선스는 MIT다.",
-        "lang": "en",
-        "published_at": null,
-        "collected_at": "2026-12-15T07:32:37+09:00",
-        "metrics": null
-      },
-      {
-        "id": "aff462ebaa4af88031356e99e7737c0f84b05293",
-        "title": "Genymobile/scrcpy",
-        "url": "https://github.com/Genymobile/scrcpy",
-        "source": "github_trending",
-        "category": "github_trending",
-        "summary_ko": "안드로이드 기기 화면을 PC에 미러링하고 키보드·마우스로 조작하는 오픈소스 도구 scrcpy(v5.1)가 트렌딩에 올랐다. USB 또는 TCP/IP로 연결하며 루팅이나 기기 쪽 앱 설치가 필요 없고 리눅스·윈도우·macOS에서 동작한다. 기기 성능에 따라 30~120fps, 1920×1080 이상 화질, 35~70ms의 낮은 지연, 첫 화면까지 약 1초의 빠른 시작을 내세우며, 계정·광고·인터넷 없이 쓸 수 있는 자유 소프트웨어임을 강조한다. 안드로이드 11 이상에서는 오디오 전달도 지원하고 녹화·가상 디스플레이 같은 기능이 있다. README는 이 GitHub 저장소가 유일한 공식 배포처이니 이름에 scrcpy가 들어간 다른 사이트에서 받지 말라고 경고한다.",
-        "lang": "en",
-        "published_at": null,
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       }
     ],
     "codex": [
       {
-        "id": "ae17834da470266e75c3b194807742ab99aa0834",
-        "title": "Chat and Work are now in one place",
-        "url": "https://developers.openai.com/codex/changelog#codex-2026-12-14-chat-and-work",
+        "id": "cbe3d3d1e5f348240fcd48de3c84a8d0c5cf0e76",
+        "title": "Codex CLI Release: 0.178.0",
+        "url": "https://developers.openai.com/codex/changelog#github-release-483942721",
         "source": "openai_codex",
         "category": "codex",
-        "summary_ko": "Codex 체인지로그 항목으로, Chat(대화)과 Work(작업)이 한곳으로 합쳐졌다는 2026-12-14자 업데이트다. ※본문 미확보 — 제목 기반.",
+        "summary_ko": "※본문 미확보 — 제목 기반. OpenAI Codex CLI 0.178.0 릴리스가 올라왔다. 체인지로그 본문이 수집되지 않아 이번 버전의 구체적인 변경 내역은 확인하지 못했다.",
         "lang": "en",
-        "published_at": "2026-12-14T09:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
-        "metrics": null
-      },
-      {
-        "id": "344aebe1ef824b9aa830bf899d5bdb4512ab4686",
-        "title": "Skydive in the ChatGPT desktop app for Mac",
-        "url": "https://developers.openai.com/codex/changelog#codex-2026-12-14-skydive",
-        "source": "openai_codex",
-        "category": "codex",
-        "summary_ko": "Codex 체인지로그 항목으로, 맥용 ChatGPT 데스크톱 앱에서 Skydive를 쓸 수 있게 됐다는 2026-12-14자 업데이트다. ※본문 미확보 — 제목 기반.",
-        "lang": "en",
-        "published_at": "2026-12-14T09:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-15T09:00:00+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       }
     ],
     "eng_blogs": [
       {
-        "id": "8392378e243b1f48d22c5ebc6059e843c6bc0486",
-        "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-        "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update",
-        "source": "cloudflare",
+        "id": "66e7b70f03124102dabf61c94f3fbf347df88b52",
+        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+        "source": "github_blog",
         "category": "eng_blogs",
-        "summary_ko": "Cloudflare가 개인정보처리방침과 구독 약관을 개정했다. AI 기반 공격이 몇 분 단위로 움직이는 환경에 맞춰 실시간 방어를 어떤 근거로 운영하는지를 약관에 명확히 적되, 기존 고객 프라이버시 약속은 그대로 유지한다는 설명이다.",
+        "summary_ko": "※본문 미확보(페이지 내비게이션만 수집) — 제목·발췌 기반. GitHub 가 마이크로소프트의 AI for Good Lab 과 함께 코딩 에이전트의 에너지 소비를 분석했고, Copilot Fusion 이 Terminal-Bench 4.1 에서 시도 한 번당 에너지를 2위 모델보다 약 41% 적게 썼다고 밝혔다. 그 이상의 측정 방법과 비교 대상 세부는 본문을 확보하지 못해 확인하지 못했다. ※Terminal-Bench: 에이전트가 터미널에서 실제 작업을 끝내는 능력을 재는 벤치마크.",
         "lang": "en",
-        "published_at": "2026-12-15T02:16:25+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-16T01:00:00+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       },
       {
-        "id": "05d8df10861dbb50afc5e4566d01a33073881376",
-        "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
-        "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery",
-        "source": "meta_eng",
-        "category": "eng_blogs",
-        "summary_ko": "Meta가 AI로 '프라이버시 취약점'을 찾아내는 실험적 파이프라인을 공개했다. 사내에 쌓인 방대한 프라이버시 요구사항 라이브러리를 입력받아 코드로 검증 가능할 만큼 구체화한 뒤 실제 코드베이스에 테스트한다. 프라이버시 취약점은 구현이 의도에 못 미칠 때 생기는데, 남의 비공개 사진을 허가 없이 받을 수 있는 경우처럼 보안 취약점과 겹치기도 하지만, 삭제 작업이 한 데이터 저장소만 조용히 건너뛰는 경우처럼 공격자가 악용할 거리는 없어도 문제가 되는 경우가 많다. 어려운 점은 코드의 '의도'가 코드베이스가 아니라 내부 정책 문서나 사람 머릿속에 있고 대개 테스트 가능할 만큼 구체적이지 않다는 것, 그리고 Meta 규모 코드베이스의 크기와 다양성이다. 샘플 프롬프트도 함께 공개해 다른 곳에서도 비슷한 파이프라인을 만들 수 있게 했다.",
-        "lang": "en",
-        "published_at": "2026-12-15T02:00:41+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
-        "metrics": null
-      },
-      {
-        "id": "309f5c099e05e36d42f0c24ad6fabbcda7d248b9",
-        "title": "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale",
-        "url": "https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale",
-        "source": "meta_eng",
-        "category": "eng_blogs",
-        "summary_ko": "Meta가 데이터 수집(ingestion) 시스템 이관에 썼던 방법론을 광고 랭킹 실시간 파이프라인 이관에 그대로 재사용한 경험을 공유했다. 방법론의 요지는 모든 잡에 명확한 이관 수명주기를 주고, 객관적 성공 기준을 정의하고, 신·구 잡을 나란히 돌려 비교하고, 과정을 자동화하고, 이관을 묶음 단위로 계획하는 것이다. 대상은 스트림 처리 플랫폼 XStream 위에서 도는 상태 유지형 파이프라인들로, \"이 사람이 지난주 이 유형 광고에 몇 번 반응했나\" 같은 신호를 계산하려면 상태를 기억해야 하는데 그 상태가 원격 키-값 DB인 ZippyDB에 있어 조회·갱신마다 네트워크 요청이 발생했다. 스트림 처리는 같은 키를 반복해서 읽고 쓰는 지역성이 높은데도 범용 DB는 이를 일반 패턴처럼 다루고 샤드별 피크 용량을 늘 잡아둬 오버헤드가 컸다. 새 방식은 상태를 실행 머신의 로컬 디스크에 RocksDB로 두고 주기적으로 클라우드에 백업해, 장애 시 최신 백업에서 복구한다. 난제는 가동 중단 없이 수백 개 라이브 파이프라인을 옮기는 일이었다.",
-        "lang": "en",
-        "published_at": "2026-12-15T01:59:59+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
-        "metrics": null
-      },
-      {
-        "id": "1040733c3ce59f9744038059cc49e1f3bf34b146",
-        "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
-        "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
-        "source": "aws",
-        "category": "eng_blogs",
-        "summary_ko": "AWS가 AWS Ops Agent for FinOps를 프리뷰로 내놨다. AWS Organizations 전체에 걸친 비용을 분석하고, Billing and Cost Management Data Hub의 리소스 단위 비용 데이터에 자연어로 질문할 수 있으며, 엔지니어가 AWS Ops Agent에서 바로 비용을 확인할 수 있다. ※FinOps: 클라우드 비용을 운영·최적화하는 활동. ※AWS Organizations: 여러 AWS 계정을 묶어 관리하는 단위.",
-        "lang": "en",
-        "published_at": "2026-12-15T01:30:02+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
-        "metrics": null
-      },
-      {
-        "id": "f8fa86859db5c7a1b569f180b341f73713497cc9",
-        "title": "Programmable Flow Protection is now generally available",
-        "url": "https://blog.cloudflare.com/programmable-flow-protection-ga",
-        "source": "cloudflare",
-        "category": "eng_blogs",
-        "summary_ko": "Cloudflare의 Programmable Flow Protection이 Magic Transit에서 정식 출시(GA)됐다. 직접 작성한 C 프로그램으로 커스텀 UDP 트래픽을 필터링할 수 있고, 프로그램은 pfp-verifier로 검증한다. 로직을 로컬에서 시험하고 PCAP(패킷 캡처 파일)을 재생해 확인한 뒤 규칙을 안전하게 배포할 수 있어, 게임·미디어·QUIC·VPN처럼 표준 규칙으로 걸러내기 어려운 트래픽을 겨냥한다. ※Magic Transit: 네트워크 전체 트래픽을 Cloudflare로 통과시켜 DDoS를 막는 서비스.",
-        "lang": "en",
-        "published_at": "2026-12-14T23:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
-        "metrics": null
-      },
-      {
-        "id": "7be52f4a5dd14ffd59c8a06dbbae9462a52c67d7",
-        "title": "Expanding Stripe Radar to protect AI companies from token abuse",
-        "url": "https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse",
+        "id": "529117505679d953de93c449b37ba85a14a8ad82",
+        "title": "Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027",
+        "url": "https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027",
         "source": "stripe",
         "category": "eng_blogs",
-        "summary_ko": "Stripe가 AI 기업을 겨냥한 '토큰 남용' 대응으로 사기 방지 제품 Radar를 확장했다. 결제 시점뿐 아니라 가입·로그인 흐름에도 남용 검사를 쉽게 붙일 수 있고, 더 많은 결제수단과 체크아웃 지점에서 남용을 차단한다. 또한 결제 건별 위험만 보던 기존 방식과 달리 고객 한 명의 사기·남용 종합 위험도를 처음으로 평가할 수 있게 됐다. ※토큰 남용: 무료 크레딧이나 체험 계정을 대량 생성해 AI API 토큰을 빼먹는 수법.",
+        "summary_ko": "※본문 미확보(페이지 내비게이션만 수집) — 제목·발췌 기반. 올해 기빙 튜데이에 Stripe 를 통해 350만 명이 넘는 기부자가 157,000개 단체에 기부했다. Stripe 는 비영리 단체를 위해 에이전트를 통한 기부 수납, 전 세계 송금 등 네 가지 기능을 새로 추가했다고 밝혔으며, 네 기능의 구체적 내용은 본문을 확보하지 못해 확인하지 못했다. ※기빙 튜데이: 미국 추수감사절 다음 화요일에 열리는 연례 기부 캠페인.",
         "lang": "en",
-        "published_at": "2026-12-14T09:00:00+09:00",
-        "collected_at": "2026-12-15T07:32:37+09:00",
+        "published_at": "2026-12-15T09:00:00+09:00",
+        "collected_at": "2026-12-16T07:33:04+09:00",
         "metrics": null
       }
     ]
   },
   "hot_topics": [
     {
-      "topic": "DeepSeek-v4.1-Flash-1214",
+      "topic": "Researcher releases iOS zero-day after no response from Apple",
       "trend_score": 1.0,
       "src_count": 1,
       "hn": {
-        "points": 1861,
-        "comments": 802
+        "points": 1482,
+        "comments": 717
       },
       "items": [
         {
-          "id": "cf9e7f8b7e085ae9518b627240452784ae51fc6d",
-          "title": "DeepSeek-v4.1-Flash-1214",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates",
+          "id": "f5e94a339d7a5130a6a3b7fe177bda5e3411a186",
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "url": "https://github.com/lostfnm/hotd0g",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "DeepSeek이 12월 14일자로 DeepSeek-V4.1-Flash-1214를 배포했다. 엔비디아 GPU와 어센드 950DT로 공동 학습했으며, 웹·앱·API가 모두 새 모델로 교체됐고 호출 방식과 가격은 그대로 deepseek-flash를 쓰면 된다. 벤치마크는 Terminal Bench 4.1 61.1, Terminal Bench Science 0.1 46.5, SWE-sweep 13.1, OSWorld V2.1 83.3(인터넷 검색으로 답을 찾지 못하게 한 공식 무네트워크 82문항 기준), THU-ResearchMath 65.7(칭화대 연구급 수학 65문제 비공개 셋)이며, 코딩 에이전트 점수는 Claude Code 프레임워크로 측정했다. 출력 길이는 비슷하지만 병렬 도구 호출로 도구 응답을 기다리는 횟수와 시간이 크게 줄어 전체 작업 시간이 단축됐고, 자율 컴퓨터 조작(CUA)이 중점 강화돼 DeepSeek Harness·Codex·Claude Code·OpenCode 등에서 쓸 수 있다.",
+          "summary_ko": "애플에 제보했으나 응답이 없자 연구자가 iOS 샌드박스 탈출 취약점을 패치 없는 상태로 공개했다. iOS 15.0 부터 27.3 RC 까지 영향을 받고, /private/var/mobile 아래 Containers·Media·Library 와 그 안의 mobile 소유 파일을 읽고 쓸 수 있다(키체인, TCC, 실시간 건강 데이터는 제외). 단축어 관련 데몬 siriactionsd 가 노출한 XPC 인터페이스의 resolveBookmarkData: 메서드에 조작한 북마크를 넘기면 iOS 가 대신 경로를 해석해 샌드박스 확장을 돌려주는데, 북마크 안의 FileProvider 식별자를 원하는 파일로 바꿔치기하는 것이 핵심이다. 여기에 PhotosFileProvider 의 다른 버그를 엮어 접근 범위를 크게 넓혔다. ※0-day: 수정 패치가 아직 없는 상태에서 공개된 취약점. ※샌드박스: 앱이 자기 영역 밖 파일에 손대지 못하게 막는 격리 장치.",
           "lang": "en",
-          "published_at": "2026-12-14T21:40:17+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
+          "published_at": "2026-12-16T01:03:32+09:00",
+          "collected_at": "2026-12-16T07:33:04+09:00",
           "metrics": {
-            "points": 1707,
-            "comments": 748
-          }
-        },
-        {
-          "id": "7ca84078edc630a695a17dd6c19aa78295fc135b",
-          "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-          "source": "hackernews",
-          "category": "hot_topics",
-          "summary_ko": "OpenRouter에 올라온 DeepSeek V4.1 Flash 1214 모델 페이지로, 코딩 에이전트와 컴퓨터 조작을 겨냥한 12월 14일 업데이트다. 도구를 병렬로 호출할 수 있어 독립적인 작업 결과를 더 적은 왕복으로 모을 수 있고, DeepSeek은 출력 길이가 비슷한 조건에서 다단계 코딩·터미널 작업의 완료 시간이 이전 Flash 1017보다 짧다고 보고한다. 컨텍스트는 100만 토큰이다. 가격은 제공자마다 달라 DeepSeek 본가가 100만 토큰당 입력 $0.15 / 출력 $0.60, 최저가 축은 Inferact vLLM $0.018 / $0.45, Relace Prime $0.017 / $0.50 수준이며, 지연 0.47~2.34초, 처리량 56~226 tok/s로 폭이 크다. ※OpenRouter: 여러 업체가 호스팅하는 같은 모델에 요청을 라우팅해주는 중개 서비스.",
-          "lang": "en",
-          "published_at": "2026-12-14T22:59:18+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
-          "metrics": {
-            "points": 154,
-            "comments": 54
+            "points": 1482,
+            "comments": 717
           }
         }
       ]
     },
     {
-      "topic": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "trend_score": 0.9093,
+      "topic": "Ask HN: How do I stop getting dumber",
+      "trend_score": 0.8641,
       "src_count": 1,
       "hn": {
-        "points": 1600,
-        "comments": 249
+        "points": 489,
+        "comments": 369
       },
       "items": [
         {
-          "id": "c46a3b3e481fbe3c6d531106b714d41472860c13",
-          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-          "url": "https://tadhglewis.dev/github-sponsors-not-paid",
+          "id": "9a14ba09816f8b435c27c898d455c3d7943eb3ff",
+          "title": "Ask HN: How do I stop getting dumber",
+          "url": "https://news.ycombinator.com/item?id=50906074",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "개발자 Tadhg Lewis가 GitHub Sponsors의 미지급 문제를 다시 제기한 글이다. 최근 @hyperknot의 1,000달러 후원금에서 1,000달러를 수수료로 떼간 버그는 여론이 나빠지자 GitHub이 빠르게 고쳤지만, 자신이 2025년에 신고한 다른 버그는 여전히 방치돼 오픈소스 개발자들의 돈이 묶여 있다는 주장이다. 본인은 2025년 7월 Tailscale에게 받은 A$750을 약관상 60일을 훌쩍 넘긴 131일 동안 받지 못했고, 고객지원을 계속 쪼아댄 뒤에야 받았다(이유는 '수동 지급 대상으로 분류돼 수동 검토 대기 중'이었다는 답변). 공개적으로 불평한 사람만 세어도 미지급이거나 한참 늦게 지급된 금액이 A$5,553을 넘으며 실제로는 수만 달러 규모일 것이라고 본다. GitHub COO를 포함해 직원 3명에게 직접 연락했지만 무시당했다고 적었다.",
+          "summary_ko": "한 주니어 개발자가 'AI 덕에 생산성은 폭발했지만 내가 에이전트의 인간 프록시가 되어 가는 것 같다, 로그를 흘려보기만 하고 아무것도 남지 않는다' 며 어떻게 실제로 배울 수 있는지 물은 글이다(489점, 댓글 370개). simonw 는 LiveJournal·memcached 를 만든 Brad Fitzpatrick 의 '스택의 더 아래 계층을 배우면 늘 보상이 돌아온다' 는 조언과 조엘 스폴스키의 '새는 추상화의 법칙' 을 인용하며, 생각하면서 쓰기만 하면 AI 가 오히려 학습 속도를 높여 준다고 답했다. 반론으로는 인터랙티브 설명을 가지고 노는 것은 이해일 뿐 학습이 아니며 매일 직접 손으로 연습해야 한다는 지적, 설명문은 주제의 '그림' 만 남기지만 책 한 권을 통째로 읽으면 '방' 하나가 통째로 설치된다는 비유가 이어졌다.",
           "lang": "en",
-          "published_at": "2026-12-14T20:52:31+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
+          "published_at": "2026-12-16T00:26:14+09:00",
+          "collected_at": "2026-12-16T07:33:04+09:00",
           "metrics": {
-            "points": 1600,
-            "comments": 249
+            "points": 489,
+            "comments": 369
           }
         }
       ]
     },
     {
-      "topic": "HashiCorp HCP Terraform is still down after the weekend",
-      "trend_score": 0.8141,
+      "topic": "Principles of Loop Engineering",
+      "trend_score": 0.8567,
       "src_count": 1,
       "hn": {
-        "points": 492,
-        "comments": 315
+        "points": 484,
+        "comments": 322
       },
       "items": [
         {
-          "id": "e10e49d05efc2763b23450204726084c83422986",
-          "title": "HashiCorp HCP Terraform is still down after the weekend",
-          "url": "https://status.hashicorp.com",
+          "id": "448d59bce58d57033a5f88ea272474c4e2d53a27",
+          "title": "Principles of Loop Engineering",
+          "url": "https://jonathannen.com/principles-of-loop-engineering",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "HashiCorp 상태 페이지 기준으로 HCP Terraform(옛 Terraform Cloud/SaaS)이 주말을 넘겨 5일째 장애 중이다. HashiCorp는 HCP Terraform 환경에서 무단 접근(unauthorized access)을 확인했다고 밝혔고, 서비스 복구를 준비 중이며 2026년 12월 14일 월요일 미국 동부 오후 8시(태평양 오후 5시)까지 복구를 예상한다고 공지했다. 서비스 중단 해제 후에는 고객이 테넌트별로 작업을 직접 다시 활성화해야 재개되는 기능을 도입한다. 같은 기간 HCP Infragraph는 스냅샷 신규 예약이 실패하고(기존 데이터 조회는 가능), HCP Vault Dedicated는 기존 클러스터와 DR 페일오버는 되지만 백업 복구·원복·신규 생성·확장·업그레이드가 막힌 상태로 각각 3일째 저하가 이어진다.",
+          "summary_ko": "AI 가 자율적으로 일하고 결과를 평가해 스스로 교정하는 '루프' 를 설계할 때 쓰는 9가지 원칙을 정리한 글이다. 백프레셔(그 루프의 열린 PR 이 한도 L 에 닿으면 생성 중지), 루프 간 사이클 회피(출력물마다 소유자를 하나로 두고, 코딩 루프는 머지 충돌 건수를 대리 지표로 삼아 임계치에서 정지), 피드백 닫기, 루프당 측정 가능한 목적 하나, 하네스를 저장소 안에 둬서 수정이 누적되게 하기, 코드를 지울 수 있어야 완결된 루프, 느린 피드백은 루프를 불안정하게 만든다, 루프가 자기 지시문을 고치지 못하게 하기(다른 루프는 가능), 정지 트리거와 수동 킬 스위치다. 처리량은 T = C / (1 − A) 로 두는데 C 는 사람이 기간 내 리뷰할 수 있는 양, A 는 자동 머지 비율이며, 저자가 하루 100개를 머지했을 때 23개가 자동 머지여서 77/(1−0.23)=100 이었고 200개로 올릴 때는 리뷰를 늘린 게 아니라 자동 머지 비율을 올렸다고 한다.",
           "lang": "en",
-          "published_at": "2026-12-14T21:58:59+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
+          "published_at": "2026-12-15T20:35:41+09:00",
+          "collected_at": "2026-12-16T07:33:04+09:00",
           "metrics": {
-            "points": 492,
-            "comments": 315
+            "points": 484,
+            "comments": 322
           }
         }
       ]
     },
     {
-      "topic": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "trend_score": 0.7836,
+      "topic": "OpenPilot 1.0",
+      "trend_score": 0.7961,
       "src_count": 1,
       "hn": {
-        "points": 455,
-        "comments": 186
+        "points": 384,
+        "comments": 141
       },
       "items": [
         {
-          "id": "4ce359c16313610614466c39335446782a73906f",
-          "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+          "id": "9665f5212c75249cb414a8075ccbc41e8233578c",
+          "title": "OpenPilot 1.0",
+          "url": "https://blog.comma.ai/openpilot1.0",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "Google Antigravity CLI(agy 1.5.11, 리눅스 x86_64)에서 백그라운드 작업 로그를 매초 통째로 다시 쓰는 버그가 보고됐다. 1초마다 상태 블록을 다시 그리는 테스트 러너가 백그라운드로 넘어간 뒤 끝나지 않았는데, 모델 턴이 1분 뒤 종료돼 아무도 그 작업을 취소하거나 읽지 않는 상태가 됐다. 그때부터 agy 프로세스가 task-107.log 파일 전체를 약 1초에 한 번씩 잘라내고 다시 썼다. 파일 크기를 5ms 간격으로 6초간 측정하니 0으로 떨어졌다가 1MB씩 25MB까지 차오르는 일이 6초에 7번 반복됐고, /proc/<pid>/io의 write_bytes는 10초에 252MB씩 늘어 누적 287GB에 달했다. 같은 머신의 다른 agy 프로세스는 최대 3일 동안 0~3GB를 썼을 뿐이다. 기대 동작은 새 출력을 덧붙이는 것(append)이지 파일을 통째로 다시 쓰는 것이 아니다.",
+          "summary_ko": "comma.ai 가 0.1 알파 공개 10년 만에 openpilot 1.0 을 내놓았다. 조향·가속·제동이 처음으로 하나의 엔드투엔드 주행 모델에서 나오며, 빨간불에 정지하거나 차선을 유지하거나 커브에서 감속하는 규칙을 사람이 짜 넣지 않고 사람의 실제 주행 1,000만 분을 학습해 스스로 익혔다. 토요타·현대·포드·리비안 등 26개 브랜드 335개 차종을 지원하고 누적 주행 4.2억 마일 이상, GitHub 별 64k 다. 1.0 부터는 openpilot 을 켜지 않은 상태에서도 졸음 감지가 항상 동작한다. NVIDIA 의 주행 벤치마크에서 NVIDIA Alpamayo, Qwen-Drive 같은 공개 주행 모델 대비 최고 성능이라고 주장한다.",
           "lang": "en",
-          "published_at": "2026-12-14T19:40:24+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
+          "published_at": "2026-12-16T04:14:36+09:00",
+          "collected_at": "2026-12-16T07:33:04+09:00",
           "metrics": {
-            "points": 455,
-            "comments": 186
+            "points": 384,
+            "comments": 141
           }
         }
       ]
     },
     {
-      "topic": "Permission received from Arm to keep running this site",
-      "trend_score": 0.7625,
+      "topic": "Go Contributions in the LLM Era",
+      "trend_score": 0.7286,
       "src_count": 1,
       "hn": {
-        "points": 576,
-        "comments": 72
+        "points": 258,
+        "comments": 74
       },
       "items": [
         {
-          "id": "dc160bbf81238616f2ee69d88c8054413bd83d08",
-          "title": "Permission received from Arm to keep running this site",
-          "url": "https://arm.jonpalmisc.com/?date=20261214",
+          "id": "ee80c8b267d0d138b157a2b6cd3d05defff6a52c",
+          "title": "Go Contributions in the LLM Era",
+          "url": "https://go.dev/blog/llm-era",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "Armv8-A·Armv9-A 명령어 집합 문서를 검색 가능하게 제공하던 커뮤니티 사이트 'Jon's Arm ISA Reference'가 살아남았다. 운영자 Jon은 테이크다운(게시 중단) 통보에 대한 커뮤니티의 큰 반응 덕분에 Arm의 적절한 담당자와 연락이 닿았고 사이트를 계속 운영해도 좋다는 허가를 받았다고 알렸다. 사이트는 모든 명령어(Base·SIMD·SVE·SME)와 AArch64·AArch32 레지스터 목록을 제공하며 검색창은 WebAssembly로 동작한다(애플 잠금 모드 등에서 비활성화되면 검색이 보이지 않는다). Arm과 제휴하거나 승인받은 사이트는 아니라고 명시한다.",
+          "summary_ko": "Go 팀이 LLM 이 만든 기여물에 대한 공식 기대치와 방침을 발표했다. 최근 3개월 CL(Go 에서 PR 에 해당하는 변경 목록) 총량이 작년 같은 기간의 2배를 넘겼고 증가 속도도 빨라지는데, '캐주얼' 기여는 3배로 늘면서 실제로 머지되는 비율은 절반으로 떨어져 30% 에 그쳤다. 기여 비용이 사실상 0 이 되면서 가치의 중심이 '무엇을 썼는가'(누구나 LLM 을 돌릴 수 있다)에서 '왜 이 변경이 필요한가' 로 옮겨갔고, 판단력이 그 어느 때보다 중요해졌다는 진단이다. Go 는 OS·라이브러리·컴파일러·DB 처럼 보안·금융·의료·산업제어의 토대가 되는 소프트웨어에 쓰이므로 블랙박스 테스트로는 부족하고, 단순성·가독성·장기 유지보수성을 지키기 위해 사람 리뷰를 계속 요구한다는 입장을 밝혔다.",
           "lang": "en",
-          "published_at": "2026-12-15T03:28:49+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
+          "published_at": "2026-12-15T23:53:47+09:00",
+          "collected_at": "2026-12-16T07:33:04+09:00",
           "metrics": {
-            "points": 576,
-            "comments": 72
+            "points": 258,
+            "comments": 74
           }
         }
       ]
     },
     {
-      "topic": "Gemini Agent",
-      "trend_score": 0.7492,
+      "topic": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "trend_score": 0.7232,
       "src_count": 1,
       "hn": {
-        "points": 321,
-        "comments": 173
+        "points": 164,
+        "comments": 164
       },
       "items": [
         {
-          "id": "7887a50cfe26f2fc00c730dc3c329fb9060d1072",
-          "title": "Gemini Agent",
-          "url": "https://gemini.google/overview/agent",
+          "id": "9ac42ff3e212fc792d3efc0f54501dca3db43ee9",
+          "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+          "url": "https://news.ycombinator.com/item?id=50908326",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "구글이 새 Gemini 에이전트를 공개했다. 빠른 질문, 진행 중인 계획, 백그라운드 작업을 하나의 연속된 대화 안에 담는 것이 핵심으로, 말로 상의하다가 카메라나 화면을 보여주고 작업을 백그라운드로 넘긴 뒤 통화를 끊어도 Gemini가 마저 끝낸다. 모바일에서 70개 이상 언어로 무료 제공된다. 선제적(proactive) 기능으로 일정과 Gmail·캘린더의 주요 업데이트를 모은 맞춤 모닝 브리핑을 주고, 평소엔 조용히 있다가 일정 충돌·미납 청구서·급한 메일처럼 중요한 것만 알린다. 여러 작업을 한꺼번에 맡기면 앱과 웹을 오가며 메일 내용을 캘린더에 옮기거나 Gmail 답장 초안을 쓰거나 가격을 비교하고, 진행 과정을 지켜보다 언제든 끼어들 수 있으며 무엇을 보내고 예약하고 구매할지는 최종적으로 사용자가 결정한다.",
+          "summary_ko": "'동료가 바이브코딩으로 만든 사내 도구를 실제로 쓰고 있느냐' 는 질문 글이다(164점, 댓글 166개). 작성자는 반복 작업을 자동화한 내부 도구 데모를 수없이 보지만 다들 자기 도구만 쓰고 남의 도구는 안 쓰는 것 같다고 관찰했다. 사내 툴팀 개발자는 남이 쓸 도구는 인터페이스, 다른 도구와의 조합, 문서, 오류 상황, 지원 창구까지 생각해야 해서 최소 3배 어렵고 이건 바이브코딩 이전부터 그랬다며, 자기용·소수 공유용·전체 공개용 3단계로 나눠 만든다고 답했다. 공유 여부는 결국 '조율 비용 대 중복 비용' 의 거래인데 바이브코딩은 중복 비용만 싸게 만들었다는 정리, 팀마다 같은 Jira 지표의 대시보드를 따로 만들어 쓰면서도 통합을 고민할 이유가 없을 만큼 제작이 싸졌다는 사례가 이어졌다.",
           "lang": "en",
-          "published_at": "2026-12-15T02:12:31+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
+          "published_at": "2026-12-16T03:02:09+09:00",
+          "collected_at": "2026-12-16T07:33:04+09:00",
           "metrics": {
-            "points": 321,
-            "comments": 173
+            "points": 164,
+            "comments": 164
           }
         }
       ]
     },
     {
-      "topic": "Tell Congress: No ID Checks for Open Models",
-      "trend_score": 0.7087,
+      "topic": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "trend_score": 0.6762,
       "src_count": 1,
       "hn": {
-        "points": 348,
-        "comments": 59
+        "points": 160,
+        "comments": 63
       },
       "items": [
         {
-          "id": "9015ec7dbb210b7e7d03f3c5a3d57df536a3830e",
-          "title": "Tell Congress: No ID Checks for Open Models",
-          "url": "https://osaidefense.org/campaigns/stop-the-trace-act",
+          "id": "97e2baf4b8a644041cbf0fb131fb5f824f505809",
+          "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+          "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "오픈소스 AI 옹호 단체 OSAI Defense가 미국 TRACE 법안(H.R. 11301) 반대 캠페인을 열었다. 2026년 12월 9일 Josh Gottheimer·John Moolenaar 하원의원이 발의한 이 법안은 '우려 대상 외국 기업(foreign entity of concern)'의 모델과 그로부터 파생된 모델을 호스팅하는 사이트가 다운로드 전에 이름·국가·소속과 검증된 이메일·전화번호를 수집하도록 하고, 업로드하는 개인에게는 정부 발급 신분증을 요구한다. 현재 하원 에너지·상업위원회에 계류 중이며 법으로 확정된 것은 아니다. 단체는 파인튜닝·병합·양자화로 파생된 모델까지 포함돼 미국 개발자의 모델도 걸릴 수 있고, 상무부가 적용 크기 기준을 정하고 언제든 특정 모델을 지정할 수 있으며, 사이트가 누가 무엇을 언제 어떤 IP로 받았는지 기록을 남기게 되고 소규모 호스트도 대형 업체와 같은 의무를 진다고 지적한다. 외국 AI 모델에 대한 안보 우려는 타당하나 모든 다운로드 이용자를 등록시키는 방식은 답이 아니라는 입장이다.",
+          "summary_ko": "※본문 미확보 — 제목 기반. 가장 나이 많은 야생 조류로 알려진 앨버트로스 '위즈덤' 이 하와이의 한 섬에서 다시 목격됐다는 AP 통신 기사다. 본문이 수집되지 않아 목격 시점이나 상태 등 세부 내용은 확인하지 못했다.",
           "lang": "en",
-          "published_at": "2026-12-15T01:32:17+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
+          "published_at": "2026-12-13T06:46:23+09:00",
+          "collected_at": "2026-12-16T07:33:04+09:00",
           "metrics": {
-            "points": 348,
-            "comments": 59
+            "points": 160,
+            "comments": 63
           }
         }
       ]
     },
     {
-      "topic": "Service Degradation on Microsoft 365",
-      "trend_score": 0.6969,
+      "topic": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "trend_score": 0.6694,
       "src_count": 1,
       "hn": {
-        "points": 235,
-        "comments": 100
+        "points": 124,
+        "comments": 91
       },
       "items": [
         {
-          "id": "8d930c901fd0cd11f72f6dea90e999f9592933e7",
-          "title": "Service Degradation on Microsoft 365",
-          "url": "https://status.cloud.microsoft/#2026-12-14",
+          "id": "531e4aac64f0b9c09c322fcc6a5539821e5dbd8b",
+          "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+          "url": "https://nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "Microsoft 365에서 서비스 저하가 발생했다는 마이크로소프트 서비스 상태 공지(2026-12-14)다. ※본문 미확보 — 제목 기반.",
+          "summary_ko": "※본문 미확보 — 제목 기반. 보스턴 외곽 브루클라인에서 올빼미의 사람 공격이 유력 용의 개체를 포획한 뒤에도 계속되고 있다는 뉴욕타임스 기사다. 본문이 수집되지 않아 피해 규모나 당국 대응 등 세부 내용은 확인하지 못했다.",
           "lang": "en",
-          "published_at": "2026-12-15T00:21:29+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
+          "published_at": "2026-12-13T10:53:21+09:00",
+          "collected_at": "2026-12-16T07:33:04+09:00",
           "metrics": {
-            "points": 235,
-            "comments": 100
+            "points": 124,
+            "comments": 91
           }
         }
       ]
     },
     {
-      "topic": "No home",
-      "trend_score": 0.6811,
+      "topic": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "trend_score": 0.6677,
       "src_count": 1,
       "hn": {
-        "points": 224,
-        "comments": 77
+        "points": 134,
+        "comments": 75
       },
       "items": [
         {
-          "id": "4dafd64aa6fac0b433917b384748368e0b67c854",
-          "title": "No home",
-          "url": "https://ethanmarcotte.com/wrote/no-home",
+          "id": "8929de08e238cd1ae440050dac7ac14daab8c4b5",
+          "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+          "url": "https://jo3-l.dev/posts/chonky-sdk",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "웹 디자이너 Ethan Marcotte가 2026년 12월 7일에 쓴 글로, 디자인 작업 중 갑자기 떠오른 작은 모달 창에 마이크 아이콘이 파랗게 켜져 있는 것을 발견한 경험을 다룬다. 어떻게 열렸는지조차 모른 채, 왜 작업하러 온 사람에게 작은 상자 안에 블로그를 쓰고 관련 없는 할 일 목록을 보라고 하는지 '카키 바지에 플리스를 입은 클리피' 같다며 설계를 비판한다. 그보다 큰 것은 공포였다: 오디오는 어디 저장되고 누가 접근하며 어떻게 처리되는지, 내 목소리가 모델 학습이나 분석, 복제에 쓰이는지. 노트북을 덮고 산책을 다녀온 뒤 모달을 다시 열어 확인한 결과 실제로 녹음 중은 아니었고, 마이크 아이콘을 누르자 macOS 권한 대화상자가 떠서 디자인 앱에 마이크 접근을 줄지 묻더라는 것이다. ※클리피: 예전 마이크로소프트 오피스의 성가신 길잡이 캐릭터.",
+          "summary_ko": "Go 로 만든 작은 프로젝트의 바이너리가 100MB 를 넘겨 조사해 보니 그중 75MB 가 Anthropic·OpenAI SDK 때문이었다는 글이다. 원인의 한 축은 Go 링커의 오래된 한계로, 프로젝트 어딘가에서 런타임 리플렉션(reflect.Value.MethodByName)이 쓰이면 어떤 메서드가 불릴지 정적으로 알 수 없어 링커가 안전하게 가느라 모든 공개 메서드의 데드코드 제거를 전역으로 꺼 버린다. 저자는 reflect 를 직접 쓰지 않았지만 정적 사이트용으로 넣은 html/template 가 내부적으로 리플렉션을 쓰는 탓에, 실제로는 메서드 하나만 호출하면서 SDK 서비스 메서드 약 500개가 링크됐다. html/template 를 떼자 Anthropic 은 25MB 에서 8MB, OpenAI 는 51MB 에서 25MB 로 줄었지만 남은 용량은 SDK 쪽 설계 탓이라는 지적이다. 유니온 타입의 판별자를 func init 에서 런타임에 등록하는 구조라, 쓰지 않는 타입도 실행 시점에 계속 참조되기 때문이다. ※데드코드 제거(DCE): 실제로 쓰이지 않는 코드를 빌드 결과물에서 걷어내는 최적화.",
           "lang": "en",
-          "published_at": "2026-12-15T03:15:13+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
+          "published_at": "2026-12-16T01:19:24+09:00",
+          "collected_at": "2026-12-16T07:33:04+09:00",
           "metrics": {
-            "points": 224,
-            "comments": 77
+            "points": 134,
+            "comments": 75
           }
         }
       ]
     },
     {
-      "topic": "I cut GTA Online loading times by 70% (2021)",
-      "trend_score": 0.6654,
+      "topic": "ZRuby: A Ruby Implementation in Zig",
+      "trend_score": 0.6461,
       "src_count": 1,
       "hn": {
-        "points": 197,
-        "comments": 70
+        "points": 170,
+        "comments": 29
       },
       "items": [
         {
-          "id": "38a27cda5d40aea599980817fb63a932bc50f204",
-          "title": "I cut GTA Online loading times by 70% (2021)",
-          "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70",
+          "id": "fb3a44555b3fd0a3c0ba2da15c57000b4fbc8fad",
+          "title": "ZRuby: A Ruby Implementation in Zig",
+          "url": "https://github.com/tenderlove/zruby",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "2021년 글이 다시 올라왔다. 필자 t0st는 출시 7년이 지나도록 느린 GTA Online 로딩(스토리 모드 약 1분 10초 대 온라인 약 6분)을 직접 파고들었다. 작업 관리자로 보니 공통 리소스를 1분쯤 읽은 뒤 4분 동안 코어 하나만 100%로 태우고 디스크·네트워크·GPU·메모리는 거의 쓰지 않았다. 즉 자원 부족이 아니라 단일 스레드에 묶인 코드 문제라는 뜻이다. 소스가 없으니 계측형 프로파일러 대신 스택 샘플링(실행 중 프로세스의 스택과 명령 포인터를 주기적으로 덤프해 호출 트리를 쌓는 방식)을 쓸 수밖에 없었고, 10년 넘게 업데이트가 끊긴 Luke Stackwalker로 측정해 병목이 하나가 아니라 둘임을 확인한 뒤 디스어셈블러로 바이너리를 뜯어 들어간다. 결과적으로 로딩 시간을 70% 줄였다.",
+          "summary_ko": "tenderlove(Aaron Patterson)가 Zig 로 작성한 Ruby 구현체다. Prism 파서와 MMTk 가비지 컬렉터 위에 올렸고 Ruby master(현재 4.1)를 목표로 하며, 객체 구조와 내부 설계는 CRuby 와 비슷하되 VM 은 레지스터 기반이고 컴파일러는 CRuby 의 YARV 보다 공격적으로 최적화한다. 현재 Prism AST 에서 타입 격자를 가진 SSA HIR 로 내린 뒤 상수 폴딩, 선형 스캔 레지스터 할당, LIR, 레지스터 바이트코드 인터프리터까지 돌아가고, 이동형 GC 2종, 논블로킹 IO(kqueue/epoll) 기반 그린 스레드, 진짜 CPU 병렬을 쓰는 Ractor, RBS 타입 주석 강제 등을 갖췄다. CRuby 와 100% 호환은 목표가 아니고 자주 쓰는 코드와 관용구에는 매우 호환적으로, 드물게 쓰는 기능은 포기하는 트레이드오프를 택했다. 지금은 CRuby 보다 느리지만 큰 컴파일 단위의 AOT 컴파일과 투기적 JIT 를 결합해 대형 Ruby 앱에서 속도를 내는 것이 목표다. 별 255. ※AOT: 실행 전에 미리 기계어로 컴파일하는 방식.",
           "lang": "en",
-          "published_at": "2026-12-15T03:00:33+09:00",
-          "collected_at": "2026-12-15T07:32:37+09:00",
+          "published_at": "2026-12-16T00:31:05+09:00",
+          "collected_at": "2026-12-16T07:33:04+09:00",
           "metrics": {
-            "points": 197,
-            "comments": 70
+            "points": 170,
+            "comments": 29
           }
         }
       ]
@@ -594,19 +471,19 @@
     {
       "source": "github_trending",
       "ok": true,
-      "item_count": 13,
+      "item_count": 11,
       "error_type": null
     },
     {
       "source": "anthropic",
       "ok": true,
-      "item_count": 293,
+      "item_count": 294,
       "error_type": null
     },
     {
       "source": "openai",
       "ok": true,
-      "item_count": 1488,
+      "item_count": 1495,
       "error_type": null
     },
     {
@@ -636,7 +513,7 @@
     {
       "source": "openai_codex",
       "ok": true,
-      "item_count": 199,
+      "item_count": 209,
       "error_type": null
     },
     {
@@ -678,7 +555,7 @@
     {
       "source": "hf_blog",
       "ok": true,
-      "item_count": 937,
+      "item_count": 939,
       "error_type": null
     },
     {
