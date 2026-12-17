@@ -1,514 +1,445 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:37:10+09:00",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18T08:25:45+09:00",
+  "date": "2026-12-18",
   "categories": {
     "ai_labs": [
       {
-        "id": "057414f2b5dcbfa76a9113a6cf1eb526e75fd583",
-        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-        "source": "deepmind",
-        "category": "ai_labs",
-        "summary_ko": "구글이 실시간 음성·영상 대화용 모델 Gemini Live 1 과 Gemini Live Duplex 1 을 공개했다. Duplex 1 은 보고 듣고 말하는 것을 동시에 하는 풀듀플렉스(full-duplex, 양쪽이 동시에 말할 수 있는 통신 방식) 모델로, 상대의 말이 끝나기를 기다릴 필요 없이 중간에 끼어들거나 카메라로 본 것을 보여주며 대화할 수 있다. Gemini Live 1 은 전 세계 규모 서비스를 위한 기존 프로덕션 엔진을 업그레이드한 버전이다. 둘 다 Google AI Studio 에서 바로 써볼 수 있고, Gemini Live 1 은 모바일 Gemini 앱에도 들어갔다.",
-        "lang": "en",
-        "published_at": "2026-12-17T05:03:38+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "23695ecd0b830734f6ab9a0c3f2b76ddc7fbea3a",
-        "title": "Advancing frontier cyber defense with Gemini Titanium",
-        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-        "source": "deepmind",
-        "category": "ai_labs",
-        "summary_ko": "구글이 보안 전용 프런티어 모델 Gemini Titanium 을 발표했다. 취약점 탐색, 패치 생성, 레드팀(공격자 역할로 시스템을 뚫어보는 모의 침투)을 목표로 만든 모델로, 범용 모델이 안전하게 제공하기 어려운 공격·방어 작업까지 다룬다. 배포는 누구나 쓰는 형태가 아니라, 신뢰 파트너용 Fairwind 프로그램 안에 새로 만든 Fairwind Beacon 등급을 통해서만 열린다. 추가 심사와 최고 수준의 보안 통제를 통과한 승인 파트너만 접근할 수 있다는 뜻이다. 공격자들이 에이전트로 사이버 공격을 자동화하기 시작하면서 기존 방어로는 부족해졌다는 것이 구글이 내세운 배경이다.",
-        "lang": "en",
-        "published_at": "2026-12-17T01:00:35+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "19e31c1d63ba9b9d7bce8dfe232973f5597378ab",
-        "title": "Hugging Face Memo Series",
-        "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+        "id": "59f1bf3e6f68d02625bf10eac006310d822650c9",
+        "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
         "source": "hf_blog",
         "category": "ai_labs",
-        "summary_ko": "허깅페이스가 정책 결정자를 겨냥한 짧은 정책 메모 시리즈를 시작했고, 첫 편 주제는 보안 관점에서 본 오픈 모델과 클로즈드 모델이다. 핵심 주장은 둘의 위험과 이점이 비슷한 수준이라는 것. 2026년에 벌어진 에이전트 기반 사이버 사건들은 대부분 상용(클로즈드) 시스템에서 나왔고, 반대로 방어 대응에는 오픈 모델이 결정적이었다고 짚는다. 클로즈드 시스템의 가드레일도 탈옥(jailbreak)될 수 있는데 외부에서 들여다볼 수 없어 사고 감지와 복구가 더 어렵다는 점, 발표된 보안 연구의 대다수가 오픈 가중치 모델에 의존한다는 점을 근거로 든다. 허깅페이스-OpenAI 사건 이후의 논의를 배경으로 쓰였다.",
+        "summary_ko": "NVIDIA가 코딩 에이전트의 '모델 교대' 시점을 예측하도록 Nemotron 3.5 Decision을 파인튜닝했다. 비싼 고성능 모델이 작업을 시작하고, 기술적 불확실성이 해소되면 Switchyard가 저렴한 효율 모델로 한 번만(단방향) 넘긴다. Terminal-Bench 2.1에서 해결률은 비슷하게 유지하면서 API 비용을 44.2% 줄였고, DeepSWE 1.1에서는 39.0% 절감에 해결률 2.95%p 하락이었다. DeepSWE 1.1 최고 임계값에서는 효율 모델이 요청의 72.9%를 처리하면서 비용은 15.4%만 차지했다. 학습 데이터는 코딩 궤적 1,727건으로, 더 큰 모델이 교사 역할을 해 각 궤적의 첫 교대 지점을 표시했다. ※파인튜닝: 기존 모델을 특정 용도에 맞게 추가 학습시키는 것.",
         "lang": "en",
-        "published_at": "2026-12-16T21:20:44+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
+        "published_at": "2026-12-18T07:51:03+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
         "metrics": null
       },
       {
-        "id": "73cb4416c8e9f4445363520f02f779f707cfd008",
-        "title": "Advancing the Model Hardware Standard with Arm",
-        "url": "https://anthropic.com/news/model-hardware-standard-arm",
-        "source": "anthropic",
+        "id": "826ff95d406e8277cea6c78a69b499fe85116cf3",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "source": "hf_blog",
         "category": "ai_labs",
-        "summary_ko": "Anthropic 이 Arm, HHMI Janelia 와 함께 Model Hardware Standard(MHS, AI 에이전트가 물리 장비를 안전하게 조작하도록 정의한 규격)의 적용 범위를 넓히고 있다. MHS 는 단일 인터페이스로 여러 장비를 제어하되 장비별 안전 한계를 걸어두는 방식이고, Arm 이 네트워킹 기능을 함께 만들어 장비 한 대가 아니라 네트워크상의 장비 수백 대를 에이전트가 찾아 조작하는 규모까지 확장됐다. 온도 센서 칩 안에서도 돌아갈 만큼 가볍다는 점을 강조한다. 적용 사례로 Infineon 칩 호환, NXP 검토, Universal Robots 의 협동로봇 프로그래밍, AWS 의 Strands Agents 지원 추가, Oracle 의 데이터센터·자동화 실험실 검토가 나왔다. 현재 리서치 프리뷰이고 오픈소스 공개를 준비 중이다.",
+        "summary_ko": "Ai2가 비전-언어 모델 Molmo 3를 추론 엔진 vLLM에 이식한 과정을 공개했다. Molmo 3는 좌표를 텍스트('x=64.2, y=45.2')로 뱉는 기존 방식 대신, 어텐션 기반 포인팅/세그멘테이션 헤드로 이미지 영역을 직접 지목한다. 이미지를 패치(28x28)·서브패치(14x14)·로케이션(3.5x3.5픽셀) 세 단계로 키를 만들고, 어휘에 추가한 특수 토큰(<|PATCH|>, <|MASK|> 등)이 해당 헤드를 작동시킨다. 저자는 vLLM이 이런 구조 변경을 수용하도록 설계돼 있지 않아 여러 편법을 써야 했다고 밝히며, 추론 인프라가 모델 설계를 거꾸로 제약하는 '인프라 락인' 문제를 짚는다. ※vLLM: LLM 추론 속도를 최적화하는 오픈소스 엔진. ※세그멘테이션: 이미지에서 물체 영역을 픽셀 단위로 분리하는 작업.",
         "lang": "en",
-        "published_at": "2026-12-16T09:00:00+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
+        "published_at": "2026-12-18T04:24:18+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
         "metrics": null
       },
       {
-        "id": "bab42aca1526c7ebd8098471e4cc5349a87c157e",
-        "title": "How Deutsche Telekom turns conversation into connection",
-        "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "id": "f4110be563fa6a85d35a0073c3dc7bb10cd3e9b2",
+        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "IBM이 Granite Switch 4.1.2를 내놨다. 베이스 모델을 재학습하지 않고 어댑터만 갈아끼우는 모듈식 접근으로, 이번에는 Decision 어댑터를 '정답을 1순위로 랭크하고 실제 확신도에 맞는 확률을 내놓도록' 하는 새 목적함수로 재학습했다. Jev Decision Index 점수가 30B LoRA는 53.8→67.6, 8B LoRA는 48.2→64.4로 크게 올랐다. 실전 사례로, 하루 약 2만 건의 대화를 처리하고 직원 25만 명 이상이 쓰는 사내 에이전트 AskIBM의 라우팅을 현재 Claude Sonnet 5가 맡는데 중앙값 8.5초가 걸리고 대화당 고정비용이 가장 크다. IBM 팀은 이를 GPU 1장에서 도는 Granite Switch 8B로 대체할 수 있는지 시험했다. 질의 명확화·답변가능성 검사·환각 탐지·인용 생성 어댑터를 MCP 서버로 묶어 다른 모델도 도구처럼 쓸 수 있게 했다. ※LoRA: 모델 전체가 아닌 작은 추가 가중치만 학습하는 경량 파인튜닝 기법.",
+        "lang": "en",
+        "published_at": "2026-12-18T02:52:43+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
+        "metrics": null
+      },
+      {
+        "id": "7379159793efdd5e636919084ef9743f2d8035a1",
+        "title": "Global post-election report",
+        "url": "https://openai.com/index/global-post-election-report",
         "source": "openai",
         "category": "ai_labs",
-        "summary_ko": "도이치텔레콤이 OpenAI 모델과 Codex 로 통화 중 실시간 번역을 구현한 Magenta AI Assistant 사례. 앱을 깔거나 특정 단말을 쓰지 않고 AI 를 통신망 자체에 넣어 처리하는 것이 핵심이라, 스마트폰이 아니어도 동작한다. 2026년 12월 서비스를 시작했다. 통신 상품은 보통 기획부터 출시까지 1년 이상 걸리는데, 이번에는 OpenAI 가 모델을 개선하는 동안 도이치텔레콤이 망 통합을 병행하는 방식으로 진행했다고 밝힌다. 지연시간 감소, 번역 품질 향상, 말하면서 동시에 듣는 풀듀플렉스 대화가 개발 기간 중 확보됐다. 테스트는 Codex 로 가속했다.",
+        "summary_ko": "OpenAI가 2026년 세계 각국 선거를 겪은 뒤 대응 결과를 정리한 보고서를 냈다. 세 가지 목표를 내걸었다 — 유권자 지원(정확하고 출처 추적이 가능하며 기본값으로 정치적 중립인 답변), 오남용 차단(시스템 안전장치와 정책 집행), 방어자 지원(선거 보안 담당자에게 인사이트·도구 공유). 지난 선거 주기 이후 ChatGPT 주간 활성 사용자가 약 10억 명 늘었다는 점을 배경으로 들었고, ChatGPT 검색 도입 이후 투표·유권자 등록 관련 답변 정확도가 크게 올라 외부 연구에서 경쟁 서비스보다 높게 나왔다고 밝혔다. Democracy Works, AP통신 등과 데이터 제휴를 맺었고 전담 조사팀·레드팀 운영과 AI 생성물 추적 표시를 병행했다. ※레드팀: 일부러 악용 시나리오를 시도해 취약점을 찾는 내부 공격팀.",
         "lang": "en",
-        "published_at": "2026-12-16T09:00:00+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
+        "published_at": "2026-12-18T02:00:00+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
         "metrics": null
       },
       {
-        "id": "4c652b41984807633156091d8f202908f3fa08a0",
-        "title": "How Brex is testing Daybreak to speed up security reviews",
-        "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "id": "329aa057841bfb6447c5b65e57e687355584254f",
+        "title": "Mistral 5. Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5",
+        "source": "mistral",
+        "category": "ai_labs",
+        "summary_ko": "Mistral이 오픈웨이트 모델 Mistral 5 패밀리(별칭 'NemoChonks')의 프리뷰 두 종을 공개했다. Nano는 95B 파라미터(활성 7B)로 NVIDIA Hopper GPU 한 장에서 돌아가며, 에이전트형 사이버 방어와 취약점 패치 성능이 좋고 악성 요청 거부율이 업계 최고라고 주장한다. Flash는 422B(활성 24B)로 DeepSeek·GLM·Qwen 최신 모델급 성능을 훨씬 작은 크기로 내며 AA Intelligence Index 40.4점을 받았다. 두 모델 모두 NVIDIA 및 Nemotron Coalition과 공동 개발했고(사전학습은 공동, 사후학습은 Mistral), 유연한 오픈웨이트 라이선스로 배포된다. 현재 1조 파라미터 이상인 선두 모델 대비 '효율 중심' 노선을 택해 자체 데이터센터나 VPC 호스팅을 겨냥했다. ※활성 파라미터: MoE 구조에서 요청 1건당 실제로 계산에 쓰이는 파라미터 수. ※오픈웨이트: 가중치를 공개해 직접 내려받아 돌릴 수 있는 모델.",
+        "lang": "en",
+        "published_at": "2026-12-17T21:00:06+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
+        "metrics": null
+      },
+      {
+        "id": "50a40c75ee0d86bc9c77c83b0bbe9c8d8fdb36e1",
+        "title": "Introducing Claude Conjectures",
+        "url": "https://anthropic.com/conjectures",
+        "source": "anthropic",
+        "category": "ai_labs",
+        "summary_ko": "Anthropic이 'Claude Conjectures'를 공개했다. 분자생물학 팀이 지난 두 달간 Claude 에이전트와 함께 공개 유전체 데이터를 분석해 수만 건의 후보 발견을 만들었고, 그중 수백 건을 선별해 근거를 열람할 수 있는 공개 카탈로그로 냈다. 예시로는 유전암호를 3글자가 아닌 8글자 단위로 읽는 사례, 그동안 놓쳤던 인간 뇌 활성 유전자, 의료 도구로 전환 가능한 자연 유전자 편집 효소, 바이러스 감염 후 자가면역 질환과 관련될 수 있는 RNA 스플라이싱, 상어의 후각을 설명할 새 후각 수용체 계열 등이 있다. 자체 실험실에서 네 건에 대해 예비 증거를 얻었고, 과학자들이 이 가설들을 검증하도록 최대 1억 달러 규모의 연구비를 지원한다. ※conjecture(추측): 강한 근거는 있으나 실험으로 확정되지 않은 주장. 가설보다 다듬어진 단계라는 의미로 썼다.",
+        "lang": "en",
+        "published_at": "2026-12-17T09:00:00+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
+        "metrics": null
+      },
+      {
+        "id": "3bf7f4bcfffbb28843c94a5c4b6af488d1cf3a73",
+        "title": "PerfectTed is making AI everyone’s advantage",
+        "url": "https://openai.com/business/customer-stories/perfectted",
         "source": "openai",
         "category": "ai_labs",
-        "summary_ko": "핀테크 기업 Brex 가 OpenAI 의 보안 도구 묶음 Daybreak 를 애플리케이션 보안 영역에서 시범 적용 중이다. 코드 리뷰 속도가 개발 속도를 못 따라가는 지점을 첫 대상으로 골랐고, 기존 저장소의 알려진 이슈 하나로 시작해 Daybreak 가 낸 결과를 엔지니어가 판단하고 수정 후 검증하는 방식(\"AI 가 제안하고 사람이 결정한다\")으로 돌렸다. 보안 책임자는 오탐이 줄어 숙련 엔지니어가 복잡한 조사에 시간을 더 쓸 수 있었다는 점을 성과로 꼽았다. 데이터 보존과 학습 미사용 같은 엔터프라이즈 데이터 통제가 기본 제공된 점이 도입 결정에 작용했다.",
+        "summary_ko": "OpenAI가 영국 말차 브랜드 PerfectTed의 AI 도입 사례를 소개했다. 창업 5년 만에 50개국 5만 곳 이상에 제품을 공급하고 직원 약 90명, 2026년 말 연매출 1억 달러를 바라보는 회사로, 2027년 1월 미국 전국 유통을 준비 중이다. 공동창업자가 ChatGPT로 음성 메모에서 3D 프린팅용 전시대 설계까지 나흘 만에 끝낸 일화로 시작해, 'Head of AI' 직책을 신설하고 신입에게 실제 업무 문제를 기술로 푸는 과제를 주는 식으로 조직 전체에 확산시켰다. 수치로는 이벤트 팀에서 자동화로 약 600시간을 되찾았고, 마케팅 캠페인 기획·실행 기간이 수개월에서 수주로 줄었으며, 2026년 ChatGPT 상호작용이 8만 4천 건을 넘었다. 주간 '자동화 챔피언' 세션 참여자가 전사 인원의 10%에 이른다.",
         "lang": "en",
-        "published_at": "2026-12-16T09:00:00+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
+        "published_at": "2026-12-17T09:00:00+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
         "metrics": null
       },
       {
-        "id": "f258e33b5eb5e3ada64c4f66437833726467e71f",
-        "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-        "url": "https://huggingface.co/blog/tokenizers-v1-release",
+        "id": "2521eacaea280db2affc7cc59f5aa493ca4387da",
+        "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+        "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
         "source": "hf_blog",
         "category": "ai_labs",
-        "summary_ko": "허깅페이스 tokenizers 라이브러리가 1.0.0 정식 버전으로 올라왔다. 0.23 대비 최대 50배 빠르면서 인코딩 결과(토큰 id)는 99.99% 동일하다고 밝힌다. 속도 개선은 SIMD(한 명령으로 여러 데이터를 동시 처리하는 CPU 기능) 비트스트림 도입과 Unicode 의존성 제거, 완전해시(PtrHash)로 어휘 조회 압축, 추가 토큰 매칭의 SIMD 첫 바이트 스캔, BPE 병합 앞단 캐싱, 512x512 핫 그리드와 하이브리드 엔진, 핫패스 메모리 할당 제거(재사용 스크래치 버퍼), 멀티스레딩 모델 정비 등 7가지 축에서 나왔다. Python, Rust, JavaScript 에서 쓸 수 있고 0.x 용 마이그레이션 가이드도 함께 제공된다.",
+        "summary_ko": "Hugging Face 정책팀이 AI 제3자 평가 생태계를 조사해 'Third-Party AI Evaluator Rolodex'라는 72개 기관 디렉터리를 공개했다. 조사 결과 72곳 중 31곳만이 출시 전 접근권 또는 내부 임베디드 접근권을 문서로 확인할 수 있었고, 그중 6곳이 Anthropic 또는 OpenAI와의 협약을 통한 임베디드 접근이었다. 31곳 가운데 25곳이 미국·영국에 본사를 뒀다. 접근권은 전문 분야별로도 쏠려서, 안전장치·모니터링을 다루는 기관이 소비자 안전·사회적 피해·공정성·지역 및 언어 맥락을 다루는 기관보다 접근권을 더 자주 받았다. 벤치마크와 평가 도구의 공개 여부, 평가 결과 문서화 관행도 함께 정리했다. ※제3자 평가: 모델 개발사가 아닌 외부 기관이 수행하는 안전성·성능 검증.",
         "lang": "en",
-        "published_at": "2026-12-16T09:00:00+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
+        "published_at": "2026-12-17T09:00:00+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
         "metrics": null
       },
       {
-        "id": "a8710bda1c0d201090bf9223c86ed552946985aa",
-        "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-        "url": "https://anthropic.com/news/policy-principles-embedded-evaluators",
-        "source": "anthropic",
-        "category": "ai_labs",
-        "summary_ko": "Anthropic 이 프런티어 AI 기업 안에 독립 평가자(IVO, independent verification organization)를 상주시키는 법을 만들라며 7개 원칙을 제시했다. 자사에는 이미 METR 팀을 상주시켰고, 2027년에 이런 법이 통과되기를 촉구한다. 적용 대상은 AI 매출이나 개발 지출이 일정 기준을 넘는 개발사이며, 10^25 FLOPs 이상으로 학습한 모델을 범위로 제안한다(불완전한 지표임은 인정). 평가 대상 위험은 통제 상실, AI 연구개발 자동화(재귀적 자기개선 포함), 생물무기, 공격적 사이버 작전, 모델 가중치 보안 등 회사 내부에서만 보이는 치명적 위험으로 한정하자는 입장이다. IVO 는 내부 안전 담당자 수준의 접근권을 갖되 보고서는 공개·중립·증거 기반이어야 하고, 정부가 그 결과에 근거해 개입할 권한을 가져야 한다고 본다.",
-        "lang": "en",
-        "published_at": "2026-12-15T09:00:00+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "3c1ab42e2e54b2ae65349f6938599141896fb07a",
-        "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-        "url": "https://anthropic.com/news/disrupting-deceptive-recruitment-russia",
-        "source": "anthropic",
-        "category": "ai_labs",
-        "summary_ko": "Anthropic, OpenAI, Meta 가 각자 탐지·차단한 러시아군 외국인 모병 사기 작전의 합동 보고서. 2026년 9월 사용정책 위반으로 걸린 계정 하나를 추적하니 최소 12개 계정, 모스크바에 등록된 소프트웨어 회사를 위장 간판으로 쓴 52명 이상의 조직이 드러났다. 짐바브웨, 콩고민주공화국, 에콰도르 등 저소득 국가의 구직자에게 운전기사·배관공·기술자 같은 비전투 직군을 제안하며 일시금 약 1만 5천 달러와 월급 약 2천 5백 달러를 약속했지만, 실제로는 일시금을 전액 지급할 의도가 없었고 도착 후 전선 투입이 예정돼 있었다. Claude 는 모병 추적 소프트웨어 개발, 유인용 스크립트 작성, 목적지를 감추는 우회 여행 경로 설계, 급여표·일일보고 작성 등 조직의 \"백오피스\" 업무에 쓰였다. Meta 쪽에서는 Facebook·Instagram·Threads·WhatsApp 이 구인 광고에 동원됐다.",
-        "lang": "en",
-        "published_at": "2026-12-15T09:00:00+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "1c1029e3ac6adc66ec516994c85efffd15dd1c2d",
-        "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-        "url": "https://huggingface.co/blog/diffusersjs",
+        "id": "824bc9422260b81c3ebf7bfbefffb8c364b82747",
+        "title": "SmolSwarm: learning to collaborate through self-distillation",
+        "url": "https://huggingface.co/blog/smolswarm",
         "source": "hf_blog",
         "category": "ai_labs",
-        "summary_ko": "허깅페이스가 브라우저 안에서 서버 없이 이미지·영상·음악을 생성하는 JavaScript 라이브러리 Diffusers.js 를 프리뷰로 공개했다. 프롬프트와 생성물이 기기 밖으로 나가지 않고 API 키도 필요 없다. 이미지는 Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite, Bonsai Image, Kandinsky ImageSR 2.0, 영상은 Wan 2.1, 음악은 ACE-Step 1.5 등 8개 모델군을 지원한다. 별도 변환 단계 없이 safetensors, GGUF, MLX, bitsandbytes NF4 등 Hub 에 올라온 원본 형식을 그대로 읽는 것이 특징이고, 최근 공개한 WebGPU 커널 257개 위에서 돈다. Python Diffusers 와 같은 from_pretrained 호출 방식이며 WebGPU 지원 브라우저(현재 Chrome/Edge 권장)가 필요하고 첫 실행 시 수 GB 가중치를 받아 캐시한다.",
+        "summary_ko": "Hugging Face가 작은 모델들을 '협업 잘하는 팀원'으로 훈련시키는 공개 레시피 SmolSwarm을 내놨다. 여러 에이전트가 메시지 보드를 통해 병렬로 문제를 푸는 구조인데, 에이전트 수를 늘리면 토큰 소모가 폭증하는 게 문제였다(예: 에이전트 1,000개가 PyBot을 만드는 데 거의 5천억 토큰을 썼다). 해법은 자기증류 — Qwen3.5-9B가 스스로 성공시킨 협업 사례로 자신을 파인튜닝한다. 결과: 학습된 에이전트 4개가 베이스 모델 16개 팀과 비슷한 정확도를 훨씬 적은 토큰으로 냈고, 4개 팀으로만 학습했는데도 16개로 확장해도 이득이 유지됐다(가장 어려운 AoPS 문제에서 격차 11.2%p). 같은 토큰 예산에서 4개 협업이 단일 에이전트를 앞서면서 지연시간은 2.4배 이상 빨랐다. 흥미로운 발견 하나는 '혼자 잘 푸는 모델이 반드시 좋은 팀원은 아니다'라는 점 — 개별 풀이로 파인튜닝하면 단독 정확도는 올라가지만 팀 성능은 떨어졌다. ※자기증류(self-distillation): 모델이 스스로 만든 좋은 결과를 교재 삼아 자신을 재학습시키는 방식.",
+        "lang": "en",
+        "published_at": "2026-12-17T09:00:00+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
+        "metrics": null
+      },
+      {
+        "id": "a914997cff1f97cb39f4b4609f871caffb8ca9cc",
+        "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+        "url": "https://huggingface.co/blog/phonon-small",
+        "source": "hf_blog",
+        "category": "ai_labs",
+        "summary_ko": "Gradium이 10월에 공개한 음성합성 모델 Phonon(31M 파라미터)이 마이크로컨트롤러·웨어러블·구형 폰에 쓰기엔 여전히 크다는 피드백을 받고, 훨씬 작은 영어 모델 3종을 오픈소스로 추가했다. Phonon 4.5M(내장 음성 9종), 6.8M, 13M이며 코덱 포함 다운로드 용량이 q8 기준 11.5MB·14.6MB·22.1MB로 기존보다 5배 이상 작다. 작아졌는데 품질은 오히려 올라서, 숫자·날짜·통화·이름이 섞인 어려운 문장에서 13M 모델의 단어 오류율이 1.83%로 기존 31M의 2.08%보다 낮았고, 블라인드 청취 테스트 152회 비교 중 89회에서 31M보다 선호됐다. 출력을 실제 소리로 바꾸는 코덱도 10.3M→2.7M 파라미터로 약 4배 줄인 것이 용량 감소의 큰 축이다. 6.8M과 13M은 Gradium Studio에서 텍스트 설명으로 디자인하거나 짧은 녹음으로 복제한 커스텀 음성을 쓸 수 있다. ※q8: 가중치를 8비트로 양자화해 용량을 줄인 버전.",
         "lang": "en",
         "published_at": "2026-12-15T09:00:00+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
         "metrics": null
       }
     ],
     "community": [],
-    "github_trending": [
+    "github_trending": [],
+    "codex": [
       {
-        "id": "dd219ead61639052fc55e7b8ea028f0b4e142b94",
-        "title": "shanraisshan/claude-code-best-practice",
-        "url": "https://github.com/shanraisshan/claude-code-best-practice",
-        "source": "github_trending",
-        "category": "github_trending",
-        "summary_ko": "Claude Code 사용법을 주제별로 모아 놓은 저장소로, 깃허브 트렌딩에 올랐다(스타 71.2k, 포크 7k). 서브에이전트, 커맨드, 스킬, 워크플로, 훅, MCP 서버, 플러그인과 마켓플레이스, 설정(권한·모델·출력 스타일·샌드박싱·키바인딩), 상태줄, 메모리(CLAUDE.md, rules, 자동 메모리), 체크포인팅, 세션 재개, 컨텍스트 관리(/compact, /clear, /context), CLI 플래그까지 기능별로 위치와 설명을 표로 정리해 둔다. 프롬프트 엔지니어링과 베스트 프랙티스 문서, 프롬프트 라이브러리도 포함한다. MIT 라이선스.",
+        "id": "c03abe11c12fad0d9a8cab090ae1aa936a246685",
+        "title": "Codex CLI Release: 0.179.0",
+        "url": "https://developers.openai.com/codex/changelog#github-release-487135826",
+        "source": "openai_codex",
+        "category": "codex",
+        "summary_ko": "OpenAI Codex CLI 0.179.0 릴리스. ※본문 미확보 — 제목 기반. 변경 내역은 원문 체인지로그 링크에서 확인해야 한다.",
         "lang": "en",
-        "published_at": null,
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "a760bdf224d238bce222aec7f4d202c55a806e75",
-        "title": "Zaneris/passenger",
-        "url": "https://github.com/Zaneris/passenger",
-        "source": "github_trending",
-        "category": "github_trending",
-        "summary_ko": "C#/.NET 용 오픈소스 IDE Passenger(스타 1.9k). Avalonia 로 만들어 윈도우·맥·리눅스에서 동작하고, Roslyn 기반 에디터에 디버거, 핫 리로드, CPU·메모리 프로파일러, XAML 도구, 데이터베이스 조회·편집을 모두 기본 탑재했다. 보통 유료 IDE 에나 들어가는 기능들을 MIT 라이선스로 묶었고 계정·라이선스 키·텔레메트리가 없다. 멈춘 지점에서 거꾸로 되짚는 스텝백 디버깅, 실행 중 코드 수정, compose 파일이나 Aspire 앱의 모든 서비스 디버깅을 지원한다. 코딩 에이전트가 같은 기능을 쓸 수 있도록 MCP 서버를 함께 제공한다. .NET 11 기반이고 C# 15 를 읽는다.",
-        "lang": "en",
-        "published_at": null,
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "2df8df67d9e5642c47192c2bab50bf11c9b33f93",
-        "title": "jamwithai/production-agentic-rag-course",
-        "url": "https://github.com/jamwithai/production-agentic-rag-course",
-        "source": "github_trending",
-        "category": "github_trending",
-        "summary_ko": "프로덕션 수준의 RAG(검색 증강 생성) 시스템을 처음부터 만들어 보는 7주짜리 실습 코스 저장소(스타 10.9k). arXiv 논문을 자동 수집·파싱해 질문에 답하는 연구 보조 시스템을 결과물로 만든다. 벡터 검색부터 시작하지 않고 키워드 검색 기초를 먼저 다진 뒤 벡터를 얹어 하이브리드 검색으로 넘어가는 순서가 특징이다. 1주차 Docker·FastAPI·PostgreSQL·OpenSearch·Airflow 인프라, 2주차 수집 파이프라인, 3주차 BM25 키워드 검색, 4주차 청킹과 하이브리드 검색, 5주차 로컬 LLM 과 스트리밍·Gradio UI, 6주차 Langfuse 추적과 Redis 캐싱, 7주차 LangGraph 기반 에이전틱 RAG 와 텔레그램 봇 순으로 구성된다.",
-        "lang": "en",
-        "published_at": null,
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "341b0d6fbcc3477d255469de8ef8ef02330e3341",
-        "title": "vllm-project/vllm-ascend",
-        "url": "https://github.com/vllm-project/vllm-ascend",
-        "source": "github_trending",
-        "category": "github_trending",
-        "summary_ko": "화웨이 Ascend NPU 에서 vLLM(대규모 언어모델 추론 서빙 엔진)을 돌리기 위한 커뮤니티 유지보수 하드웨어 플러그인. 2026년 12월 v0.30.0.post2 후속 릴리스가 나왔고, 10월 v0.30.0, 8월 v0.23.0 순으로 정식 버전을 이어오고 있다. 스타 3.3k 에 포크 3.1k, 커밋 8천 건 이상으로 기여가 활발하다. Ascend 310p, A3, A5, openEuler 등 칩·OS 조합별 Dockerfile 을 따로 제공한다. 엔비디아 밖에서 LLM 을 서빙하려는 쪽에서 주목할 만한 프로젝트다.",
-        "lang": "en",
-        "published_at": null,
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "369731e9ece2dde66d8704b6a9f8bb8bcf3c5e72",
-        "title": "aquasecurity/trivy",
-        "url": "https://github.com/aquasecurity/trivy",
-        "source": "github_trending",
-        "category": "github_trending",
-        "summary_ko": "Aqua Security 의 종합 보안 스캐너 Trivy(스타 40.5k). 스캔 대상은 컨테이너 이미지, 파일시스템, 원격 git 저장소, 가상머신 이미지, 쿠버네티스이고, 찾아내는 것은 OS 패키지와 의존성 목록(SBOM), 알려진 취약점(CVE), IaC 설정 오류, 민감정보와 시크릿, 소프트웨어 라이선스다. 주요 언어·OS·플랫폼을 대부분 지원하며 Apache-2.0 라이선스에 대부분의 배포 채널에서 설치할 수 있다. CI 파이프라인에 넣어 이미지와 코드를 함께 훑는 용도로 많이 쓴다.",
-        "lang": "en",
-        "published_at": null,
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "ecfcda1139607cd14ceab6e391a77492fa3408f6",
-        "title": "gofiber/fiber",
-        "url": "https://github.com/gofiber/fiber",
-        "source": "github_trending",
-        "category": "github_trending",
-        "summary_ko": "Go 로 작성된 Express 스타일 웹 프레임워크 Fiber(스타 40.6k). Go 에서 가장 빠른 HTTP 엔진인 Fasthttp 위에 올려 메모리 할당 없이(zero allocation) 빠른 개발을 목표로 한다. Express 를 쓰던 Node.js 개발자가 익숙하게 옮겨올 수 있는 API 를 지향한다. 현재 Go 1.26 이상을 요구하며 OpenAPI 지원, prefork, 바인딩, 미들웨어 등을 내장하고 있다. MIT 라이선스.",
-        "lang": "en",
-        "published_at": null,
-        "collected_at": "2026-12-17T07:32:47+09:00",
+        "published_at": "2026-12-17T09:00:00+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
         "metrics": null
       }
     ],
-    "codex": [],
     "eng_blogs": [
       {
-        "id": "43c0f01b1d2e1843ac04f73a650c7e1884463c7b",
-        "title": "How to use evals to make GitHub Copilot more effective",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-        "source": "github_blog",
+        "id": "5a24afdabc98c83ae3174d62b65a560a2cfb669c",
+        "title": "A Framework for Anonymizing Unstructured Data",
+        "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data",
+        "source": "meta_eng",
         "category": "eng_blogs",
-        "summary_ko": "GitHub Copilot 을 쓸 때 직접 만든 스킬을 eval(평가 셋을 만들어 결과를 반복 측정하는 방법)로 점검하고 개선하는 단계별 안내 글. 감으로 프롬프트를 고치는 대신 매일 쓰는 스킬에 측정 기준을 붙여 나아졌는지 확인하자는 취지다. ※본문 미확보(페이지 본문 대신 블로그 내비게이션만 수집됨) - 제목과 공식 요약 기준으로 작성.",
+        "summary_ko": "Meta가 모델 학습 전에 비정형 텍스트에서 개인정보를 제거하는 익명화 프레임워크를 공개했다. 배경은 Facebook 그룹 게시물처럼 다양한 언어·지역 방언·일상 대화가 풍부해 학습에 유용하지만 개인정보도 함께 들어 있는 데이터다. Meta는 2년 넘게 PII(개인식별정보)를 찾아 제거하는 기법을 개발해 왔고, 외부 침입자든 내부에서 역추적을 시도하든 재식별 가능성이 매우 낮아지도록 텍스트를 변환한다고 밝혔다. 글은 '익명'이라고 주장하려면 충족해야 할 기준이 무엇인지, 어떤 데이터에 어느 기법을 적용할지 판단하는 방식, 그리고 익명화 강도와 데이터 유용성 사이의 트레이드오프를 사안별로 따져야 한다는 점을 다룬다. ※비정형 데이터: 표 형태가 아닌 자유 서술 텍스트처럼 구조가 없는 데이터.",
         "lang": "en",
-        "published_at": "2026-12-17T02:31:44+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
+        "published_at": "2026-12-17T09:30:37+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
         "metrics": null
       },
       {
-        "id": "b051117816f00f274e09fd7ba70f7efa40ad2c38",
-        "title": "A year in milliseconds: 2026 Radar Year in Review",
-        "url": "https://blog.cloudflare.com/radar-2026-year-in-review",
-        "source": "cloudflare",
+        "id": "ca5b7bd8262a408cf61bbd3d7420213fa1ccd08d",
+        "title": "The 10-year Stripe Atlas census: How AI is reshaping startups",
+        "url": "https://stripe.com/blog/atlas-10-year-census",
+        "source": "stripe",
         "category": "eng_blogs",
-        "summary_ko": "Cloudflare Radar 가 관측한 2026년 인터넷 결산. 봇이 전체 HTML 요청의 과반을 차지하게 된 해였고, 월드컵 결승이 전 세계 트래픽을 움직였으며, Starlink 가 지도상 오지까지 닿았고, 인터넷 전반의 보안 수준은 올라갔다는 것이 요약된 결론이다. ※본문 미확보(페이지 본문 대신 블로그 태그 목록만 수집됨) - 공식 요약 기준으로 작성.",
+        "summary_ko": "Stripe가 창업 지원 서비스 Atlas 10주년을 맞아, 지난 10년간 회사를 세운 창업자 1,000명 이상을 설문한 인구조사 결과를 냈다. AI가 채용·투자 유치·지출 결정에 각각 어떤 영향을 줬는지를 묻고, 회사를 세우고 운영하는 일 자체가 얼마나 달라졌는지를 데이터로 보여준다. ※본문 미확보(페이지가 메뉴만 수집됨) — 요약문 기반. 구체 수치는 원문 확인 필요.",
         "lang": "en",
-        "published_at": "2026-12-16T23:01:07+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "727ba521d56f11108f4971e153c8a20c875abe88",
-        "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-        "url": "https://blog.cloudflare.com/oidc-workers-bindings",
-        "source": "cloudflare",
-        "category": "eng_blogs",
-        "summary_ko": "Cloudflare 가 Workers 용 OIDC 바인딩을 내놨다. AWS, Google Cloud, Anthropic, OpenAI 에 인증할 때 코드에 박아두는 고정 키(static key)를 아예 없애고, 더 나아가 OIDC JWT(신원 증명 토큰)나 단기 액세스 토큰조차 Worker 코드에 노출하지 않는다. 코드가 토큰을 못 보니 로그나 의존성 패키지를 통해 유출될 경로 자체가 사라진다는 것이 제목이 말하는 요지다. ※본문 미확보(페이지 본문 대신 블로그 태그 목록만 수집됨) - 공식 요약 기준으로 작성.",
-        "lang": "en",
-        "published_at": "2026-12-16T23:00:00+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
-        "metrics": null
-      },
-      {
-        "id": "ac34910a547049bfb14ed0781ec340903d2deb0a",
-        "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-        "url": "https://blog.cloudflare.com/crawler-waste-freshness",
-        "source": "cloudflare",
-        "category": "eng_blogs",
-        "summary_ko": "Cloudflare 가 크롤러 요청의 낭비를 실측했다. 크롤러 요청 3건 중 약 1건은 이미 가지고 있는 내용을 다시 받아오는 것이었다. 왜 이런 중복이 생기는지 분석하고, 내용이 실제로 바뀌었을 때만 크롤러가 다시 오게 만들 방법을 제안한다. AI 크롤링이 늘어나며 원본 사이트가 지는 트래픽 비용 문제와 직결되는 데이터다. ※본문 미확보(페이지 본문 대신 블로그 태그 목록만 수집됨) - 공식 요약 기준으로 작성.",
-        "lang": "en",
-        "published_at": "2026-12-16T23:00:00+09:00",
-        "collected_at": "2026-12-17T07:32:47+09:00",
+        "published_at": "2026-12-17T09:00:00+09:00",
+        "collected_at": "2026-12-18T08:21:30+09:00",
         "metrics": null
       }
     ]
   },
   "hot_topics": [
     {
-      "topic": "The end of Anna's Archive",
+      "topic": "Internet Friends",
       "trend_score": 1.0,
       "src_count": 1,
       "hn": {
-        "points": 1666,
-        "comments": 372
+        "points": 1897,
+        "comments": 580
       },
       "items": [
         {
-          "id": "9d4497b24d3ec8dd29880fee90fc9b88111db4d4",
-          "title": "The end of Anna's Archive",
-          "url": "https://annas-archive.gl/",
+          "id": "4d5cb16109992423ff0cdf1b52a403d7522283eb",
+          "title": "Internet Friends",
+          "url": "https://xkcd.com/3338",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "대형 섀도 라이브러리 Anna's Archive 가 운영 종료를 알렸다. 공지에 따르면 단속으로 보이는 집행 조치로 서버 접근 권한을 잃었고, 운영진은 무사하지만 서버와 데이터에 접근할 수 없어 운영을 이어갈 수 없다고 한다. 데이터 대부분은 자원봉사자와 소수 기업이 백업해 둔 상태라 장기 보존 방안을 찾겠다고 밝혔다. 후원금 계정도 대부분 막혀 환불이 불가능하고, 남은 저축은 보존 작업에 쓰겠다고 했다. 사칭 방지를 위해 PGP 공개키와 도메인 인증 체인을 함께 공개했다.",
+          "summary_ko": "xkcd 3338화 'Internet Friends'. ※본문 미확보(만화 이미지) — 제목 기반. 다른 글(아래 'Reflections on xkcd's Internet Friends')에 따르면 평소보다 훨씬 긴 분량의 화이며 HN에서 1,800점 넘게 받아 이날 최상위 화제였다.",
           "lang": "en",
-          "published_at": "2026-12-17T03:58:40+09:00",
-          "collected_at": "2026-12-17T07:32:47+09:00",
+          "published_at": "2026-12-17T03:53:47+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
           "metrics": {
-            "points": 1666,
-            "comments": 372
+            "points": 1526,
+            "comments": 312
+          }
+        },
+        {
+          "id": "280f5ad4eff39d210bf78cef7d4f32ba055f49e1",
+          "title": "Reflections on xkcd's “Internet Friends”",
+          "url": "https://standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "xkcd의 'Internet Friends'를 읽고 쓴 개인 블로그 글. 필자는 '옛 인터넷'이 저물 무렵 태어나 포럼·IRC·토렌트 시절을 직접 겪지 않았고, 처음부터 YouTube·Twitter·Instagram 같은 중앙집중 플랫폼이 당연한 환경에서 자랐다고 말한다. 그런데도 최근 겪어보지 못한 그 시절에 향수를 느끼는데, 이유로 '뭘 하나 보려고 또 계정을 만들고 또 Discord 서버에 들어가야 하는' 피로를 든다. 옛 포럼과 IRC는 로그인 벽 없이 접근할 수 있고 주제별로 모여 있어(Blender 질문은 BlenderArtists에) 질문이 적절한 사람들에게 닿고, 검색엔진에 색인돼 10~15년 뒤 같은 문제를 겪는 사람에게도 남는다는 점을 꼽는다. 지금 자신의 Thunderbird와 IRC는 조용하고 Discord만 활발하지만 그 활발함이 왠지 다르게 느껴진다고 적는다. ※IRC: 1990년대부터 쓰인 텍스트 기반 실시간 채팅 프로토콜.",
+          "lang": "en",
+          "published_at": "2026-12-17T14:55:27+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
+          "metrics": {
+            "points": 371,
+            "comments": 268
           }
         }
       ]
     },
     {
-      "topic": "Gemini Titanium",
-      "trend_score": 0.8866,
+      "topic": "Bill C-22's passage is a generational mistake",
+      "trend_score": 0.9039,
       "src_count": 1,
       "hn": {
-        "points": 589,
-        "comments": 282
+        "points": 1163,
+        "comments": 323
       },
       "items": [
         {
-          "id": "6d1aade10c4ed9f336d872124b972ada642653d9",
-          "title": "Gemini Titanium",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "id": "45a93c46fa75e2399a19f9eb9948899e894d6af8",
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "구글의 보안 전용 프런티어 모델 Gemini Titanium 발표가 해커뉴스 상위에 올랐다. 취약점 발견, 패치, 레드팀을 겨냥한 모델이며 신뢰 파트너 프로그램 Fairwind 안의 새 등급 Fairwind Beacon 을 통해 승인된 파트너에게만 제공된다. 공격자가 에이전트로 공격을 자동화하는 상황에서 범용 모델이 안전하게 내놓기 어려운 보안 성능까지 end-to-end 로 제공하겠다는 것이 구글의 설명이다. 같은 날 DeepMind 블로그 항목과 동일한 발표다.",
+          "summary_ko": "캐나다 하원이 '합법적 접근법(Lawful Access Act)'으로 불리는 Bill C-22를 통과시켰고, 시민단체 OpenMedia가 세대를 넘기는 실책이라고 비판하는 성명을 냈다. 법안은 캐나다 내 전자서비스 사업자에게 이용자의 이동과 활동을 기록하도록 요구할 수 있는 폭넓은 권한과, 기한 없이 영구 비밀로 유지되는 명령을 발부할 권한을 정부에 준다. 공공안전부 장관은 갱신 가능한 비밀 명령으로 디지털 서비스에 감시 기능을 내장하도록 요구할 수 있고, 기업은 이용자에게 알릴 수 없으며 공개 등록부도 없다. 혐의가 없어도 모든 이용자의 메타데이터를 최대 6개월 보관하도록 강제할 수 있다. 상원이 넣었던 핵심 안전장치 중 '서비스 보안을 훼손하는 명령을 거부하기 쉽게 하는' 수정안 하나만 수용됐고, 암호화 약화 금지·필요성과 비례성 요건·연례 공개 보고 요구는 모두 거부됐다. 대법원이 R v Spencer(2014)와 R v Bykovets(2024)에서 가입자 정보와 IP 주소를 사생활 보호 대상으로 봐 온 만큼 헌장 소송 가능성이 거론된다. ※메타데이터: 통화·메시지 내용이 아니라 누가 언제 어디서 누구와 얼마나 통신했는지에 대한 기록.",
           "lang": "en",
-          "published_at": "2026-12-17T01:03:28+09:00",
-          "collected_at": "2026-12-17T07:32:47+09:00",
+          "published_at": "2026-12-17T23:24:52+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
           "metrics": {
-            "points": 589,
-            "comments": 282
+            "points": 1163,
+            "comments": 323
           }
         }
       ]
     },
     {
-      "topic": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "trend_score": 0.8585,
+      "topic": "Goodbye Electron: Native desktop and web on Rune",
+      "trend_score": 0.8766,
       "src_count": 1,
       "hn": {
-        "points": 513,
-        "comments": 207
+        "points": 751,
+        "comments": 425
       },
       "items": [
         {
-          "id": "9416cef38355a076dcc1ccef58f0f65f22284fa5",
-          "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-          "url": "https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+          "id": "883d468a91081744858f2ba3b8004522c3e7ff34",
+          "title": "Goodbye Electron: Native desktop and web on Rune",
+          "url": "https://opencode.ai/changelog/v2.6.0",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "구글이 미 연방거래위원회(FTC) 와의 합의로 10억 달러를 지불하고, 학교가 검색의 AI 모드를 거부(opt out)할 수 있게 한다는 로이터 보도. ※본문 미확보(기사 본문을 가져오지 못함) - 제목 기준으로만 작성했으며 합의 조건의 세부 내용은 확인되지 않았다.",
+          "summary_ko": "OpenCode가 v2.6.0에서 데스크톱 앱의 Electron을 걷어내고 Rust 기반 Rune으로 갈아탔다. Windows 작업 관리자 기준 메모리가 CPU 40MB / GPU 90MB까지 내려가고, 최대 100배 빠르며, 설치 파일은 최대 40% 작아졌다고 한다. 실행 시 Chromium을 전혀 띄우지 않고 v2.5.1에서 자동 마이그레이션되며 같은 앱을 브라우저에서도 쓸 수 있다. 그 외 변경으로는 빌드 과정 없이 순수 JS 파일로 쓰는 GUI 플러그인, 자동화 스크립트를 인라인으로 보고 수정하는 워크벤치(30초 코드 실행 제한 해제), 서브에이전트 기본 중첩 단계 1→2 확대, 그리고 자동 컴팩션 임계값을 공식 제공자 기준에 맞춘 것(1M 컨텍스트 Claude 모델은 850k가 아니라 Anthropic 기본값인 367k 토큰 부근에서 압축, OpenAI 직결 키는 GPT-6.1+를 Codex의 500k 창으로 제한)이 있다. ※Electron: 웹 기술로 데스크톱 앱을 만드는 프레임워크. Chromium을 통째로 안고 있어 무겁다는 비판을 받아 왔다. ※컴팩션: 대화가 길어질 때 이전 내용을 요약해 컨텍스트를 줄이는 것.",
           "lang": "en",
-          "published_at": "2026-12-17T00:54:59+09:00",
-          "collected_at": "2026-12-17T07:32:47+09:00",
+          "published_at": "2026-12-18T00:01:06+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
           "metrics": {
-            "points": 513,
-            "comments": 207
+            "points": 751,
+            "comments": 425
           }
         }
       ]
     },
     {
-      "topic": "Allstate has been attacked almost continuously by AI tools",
-      "trend_score": 0.8392,
+      "topic": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "trend_score": 0.8539,
       "src_count": 1,
       "hn": {
-        "points": 359,
-        "comments": 283
+        "points": 678,
+        "comments": 316
       },
       "items": [
         {
-          "id": "5e50b562eab361bcfece5b76d2e2dce7209858de",
-          "title": "Allstate has been attacked almost continuously by AI tools",
-          "url": "https://allstate.com/serviceupdate",
+          "id": "5305cc29dec7770cbf8b43d5fb9037f484b147fb",
+          "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+          "url": "https://news.ycombinator.com/item?id=50933107",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "미국 대형 보험사 Allstate 가 2026년 12월 15일 고객 공지를 올렸다. 지난 몇 주간 시스템 침입이나 마비를 노린 AI 도구의 공격을 거의 끊임없이 받았고, 방어 과정에서 고객 서비스를 포함한 운영 시스템을 순차적으로 내려야(rolling outage) 했다는 내용이다. 백업 운영 계획으로 보험금 청구와 고객 응대를 유지했고, 연체료를 취소하고 만료된 보험을 복원해 고객이 금전적 피해나 무보험 상태가 되지 않게 했다고 밝혔다. 추가 피해가 있으면 보상하겠다고 했고, CEO 톰 윌슨 명의로 AI 에 대한 적절한 규제를 주장하겠다는 입장도 함께 냈다.",
+          "summary_ko": "HN에 올라온 사용자 신고 글이 680점을 받으며 화제가 됐다. 작성자가 'Huawei Atlas 300i 두 장으로 192GB VRAM을 구성해 로컬 모델을 돌리고 싶은데 리눅스 드라이버와 필요 하드웨어, 기대 속도는?'이라고 물었더니 Claude Opus 5.5가 'Frontier AI' 관련 안전장치에 걸려 답변 대신 도움말 안내로 보냈다는 내용이다. 댓글은 대체로 요금제 변경 이력(API 사용량 분리, 사고 과정 토큰 비공개)과 겹쳐 불만이 누적됐다는 반응이고, 연간 구독 대신 월간 구독이나 선불 토큰으로 공급자를 자주 갈아타는 전략, DeepSeek·Gemini·Kimi 등 대안을 병행한다는 이야기가 이어졌다. ※VRAM: GPU에 붙은 메모리로, 로컬에서 큰 모델을 돌릴 수 있는지를 좌우한다.",
           "lang": "en",
-          "published_at": "2026-12-17T01:22:03+09:00",
-          "collected_at": "2026-12-17T07:32:47+09:00",
+          "published_at": "2026-12-17T18:18:12+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
           "metrics": {
-            "points": 359,
-            "comments": 283
+            "points": 678,
+            "comments": 316
           }
         }
       ]
     },
     {
-      "topic": "Micron and Apple expand partnership with American-made memory",
-      "trend_score": 0.8199,
+      "topic": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "trend_score": 0.8273,
       "src_count": 1,
       "hn": {
-        "points": 382,
-        "comments": 167
+        "points": 591,
+        "comments": 231
       },
       "items": [
         {
-          "id": "31191b433d7812e73689f781a6d7df2b265bb209",
-          "title": "Micron and Apple expand partnership with American-made memory",
-          "url": "https://apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
+          "id": "2dca75d021ad923460cb1fc15193a089b525b58e",
+          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+          "url": "https://news.ycombinator.com/item?id=50936177",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "마이크론과 애플이 미국산 메모리를 두고 파트너십을 확대했다. 애플 자체 5G 셀룰러 모뎀에 들어갈 메모리를 마이크론 버지니아주 매너서스 공장에서 만드는 것이 핵심이고, 직접 재정 약정 규모는 약 85억 달러다. 마이크론의 1알파(1a) 공정으로 만들며 LPDDR5X 를 미국에서 생산하는 첫 사례이자 미국 내에서 만들어진 가장 앞선 저전력 DRAM 이 된다. 생산은 2028년 시작해 2030년 이후까지 이어진다. 마이크론은 매너서스 증설에 10억 달러 이상을 추가 투입해 버지니아 누적 투자를 35억 달러 이상으로 올리고 직접 제조 일자리 3,100여 개를 뒷받침한다. 애플의 6천억 달러 미국 투자 공약과 American Manufacturing Program 의 일부다.",
+          "summary_ko": "HN에 올라온 'Ask HN' 글이 593점을 받았다. 한 회사의 모든 구독료 청구서가 도착하는 대표 메일 계정을 Google이 예고 없이 정지시켰는데, SMS 인증이 무한 루프에 빠져 로그인 자체가 안 되니 이의 신청도 불가능한 상태라는 호소다. 그 계정으로 OAuth 로그인해 둔 다른 서비스들에도 접근할 수 없어 비싼 구독을 해지하지 못한 채 계속 결제되고 있고, BBB(미국 소비자 민원 기관) 민원을 넣었지만 복구 도구를 쓰라는 복사-붙여넣기 답변만 받았다고 한다. 해당 계정이 Gemini(Google One) 구독 상태였다는 점을 들어 AI 제품 가입과 계정 정지의 연관을 의심한다. 댓글에서는 중요한 용도에 Gmail을 쓰는 위험, EU·캘리포니아의 데이터 반환 청구권과 그 실효성에 대한 논쟁이 이어졌다. ※OAuth: 다른 서비스 계정으로 로그인하는 방식. 원 계정이 막히면 연결된 서비스도 함께 막힌다.",
           "lang": "en",
-          "published_at": "2026-12-16T23:29:14+09:00",
-          "collected_at": "2026-12-17T07:32:47+09:00",
+          "published_at": "2026-12-17T23:24:41+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
           "metrics": {
-            "points": 382,
-            "comments": 167
+            "points": 591,
+            "comments": 231
           }
         }
       ]
     },
     {
-      "topic": "Own Your Phone Initiative",
-      "trend_score": 0.7974,
+      "topic": "Google Search now forcing login after 30 results",
+      "trend_score": 0.7505,
       "src_count": 1,
       "hn": {
-        "points": 364,
-        "comments": 115
+        "points": 297,
+        "comments": 168
       },
       "items": [
         {
-          "id": "04e5406812b3a8eaed2d813d9d11b8ff11320d3a",
-          "title": "Own Your Phone Initiative",
-          "url": "https://ownyourphone.org/",
+          "id": "7bdd0fd139a9b73c784d0dcd932a675e28505501",
+          "title": "Google Search now forcing login after 30 results",
+          "url": "https://seroundtable.com/google-search-login-30-results-42783.html",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "스마트폰 부트로더 잠금에 맞서 EU 입법을 요구하는 Own Your Phone 캠페인. 은행, 공공서비스, 신원 확인 앱이 Google Play Integrity 같은 하드웨어 증명(attestation)을 요구하면서 커스텀 OS 를 쓰는 사람이 일상 서비스에서 배제되는 상황을 문제로 본다. 요구사항은 세 가지다. 제조사 허가나 보증 상실 없이 모든 하드웨어에서 부트로더 잠금 해제와 사용자 키로의 재잠금을 보장할 것, 대체 OS 설치를 막는 폐쇄형 하드웨어 증명을 금지할 것, 원 제조사와 무관하게 기기를 유지·업데이트할 수 있는 소프트웨어 수리권을 보장할 것. 근거로는 전자폐기물 감축, EU 디지털 주권과 시장 경쟁, 소유권을 든다. 현재 유럽시민발의(ECI) 초안 작성 단계이고 EU 등록과 100만 명 서명 수집이 다음 단계다. ※ECI: 100만 명 서명으로 EU 집행위에 입법을 요구하는 제도.",
+          "summary_ko": "2026년 12월 16일부터 Google 검색이 로그아웃 상태 사용자에게 검색결과 4페이지(상위 30개 이후)부터 로그인을 요구하기 시작했다. 안내 문구는 '사람인지 확인하고 더 많은 결과를 보려면 로그인하라'는 내용이다. 1~3페이지는 그대로 열리므로, 로그아웃 상태로 긁는 SEO 순위 추적 도구들이 31~100위 데이터를 잃었다. Accuranker는 상위 30개는 매일 새로 수집하지만 31~100위는 마지막 전체 수집분을 복사해 쓰므로 날마다 오래된 데이터가 된다고 공지했고, DataforSEO는 3페이지까지는 영향이 없으니 그 이후에 의존하는 연동은 점검하라고 안내했다. Semrush는 유료 플랜에서 상위 100위 수집이 정상이지만 Organic Research와 Domain Analytics 갱신은 하루 중단된다고 밝혔다. ※SERP: 검색결과 페이지. SEO 업계가 순위를 추적하는 기본 단위다.",
           "lang": "en",
-          "published_at": "2026-12-17T04:58:25+09:00",
-          "collected_at": "2026-12-17T07:32:47+09:00",
+          "published_at": "2026-12-17T09:17:40+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
           "metrics": {
-            "points": 364,
-            "comments": 115
+            "points": 297,
+            "comments": 168
           }
         }
       ]
     },
     {
-      "topic": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "trend_score": 0.7964,
+      "topic": "Unshredding the Epstein Files",
+      "trend_score": 0.7303,
       "src_count": 1,
       "hn": {
-        "points": 421,
-        "comments": 84
+        "points": 317,
+        "comments": 94
       },
       "items": [
         {
-          "id": "33621452a81324240388b1a1c574a4aa9dd8a577",
-          "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-          "url": "https://cloud-lab-lovis.vercel.app",
+          "id": "247363c2e219ca5f90e8163e21a415303144247e",
+          "title": "Unshredding the Epstein Files",
+          "url": "https://thijs.net/posts/epstein-files-unshredded",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "WebGL 2 로 브라우저에서 실시간 렌더링하는 볼류메트릭 구름 데모 Cloud Lab. 절차적으로 생성한 구름 속을 날아다니며 바람을 조절하고 태양 위치를 옮겨 볼륨 렌더링의 동작을 직접 확인할 수 있다. 궤도 회전, 자유 비행(WASD 이동, Q/E 상하), 조명 드래그, 패스별 필드와 광원 들여다보기, 시드 변경, 12초 클립 녹화, PNG 저장 같은 조작을 키보드 단축키로 제공한다. 소스는 깃허브에 공개돼 있다.",
+          "summary_ko": "한 개발자가 Epstein 파일 공개분에서 파쇄된 종이를 스캔한 109페이지를 찾아 복원한 과정을 공개했다. 2019년 8월 FBI가 Epstein의 섬을 수색하며 확보한 파쇄 종이(증거번호 1B104)를 2021년 FBI 연구소가 Matchmaker라는 프로그램으로 복원 시도했으나, 2,735개 조각을 286개 그룹으로 묶는 데 그쳤고 자체 복원 점수는 22.11%였다. 필자는 GPT-6.3 Astra에 109페이지 PDF를 주고 조각을 모두 분리시켜 17,637개의 컷아웃을 만든 뒤, 여러 에이전트에 작업을 나눠 FBI의 기존 복원본과 공개 자료로 교차 검증했다. 같은 직함이 적힌 두 조각을 뒷면 줄 맞춤으로 가려내 22행 아래로 잘못 놓았던 것을 바로잡는 식이다. 최종적으로 추정 9,772개 조각 중 8,768개(89.7%)를 배치해 182개 패널로 공개했다. 피해자 보호를 위해 FBI 복원본에서 가려진 부분과 이메일·전화번호는 DOJ 기준에 맞춰 함께 가렸다.",
           "lang": "en",
-          "published_at": "2026-12-16T19:14:21+09:00",
-          "collected_at": "2026-12-17T07:32:47+09:00",
+          "published_at": "2026-12-17T13:44:07+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
           "metrics": {
-            "points": 421,
-            "comments": 84
+            "points": 317,
+            "comments": 94
           }
         }
       ]
     },
     {
-      "topic": "Opensky – Open-source alternative to OpenAI Skydive",
-      "trend_score": 0.7913,
+      "topic": "UK House of Lords to be replaced with elected Senate",
+      "trend_score": 0.7217,
       "src_count": 1,
       "hn": {
-        "points": 370,
-        "comments": 98
+        "points": 201,
+        "comments": 194
       },
       "items": [
         {
-          "id": "07fc61cf5d9f930477d681bd6a5f273ae2bc8619",
-          "title": "Opensky – Open-source alternative to OpenAI Skydive",
-          "url": "https://github.com/saadkamal/opensky",
+          "id": "394c5ce42ba94c74f662bd4f46f2b04b40a199b5",
+          "title": "UK House of Lords to be replaced with elected Senate",
+          "url": "https://bbc.co.uk/news/live/c6n4e8gd77yrt",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "OpenAI Skydive 의 오픈소스 대안을 표방하는 데스크톱 AI 에이전트 Opensky(스타 2.7k, Electron 기반, MIT). 맥·윈도우·리눅스에서 음성이나 텍스트로 지시하면 앱을 열고 버튼을 가리키고 클릭·스크롤·타이핑을 여러 창에 걸쳐 수행한다. 백엔드는 Codex 를 통한 ChatGPT, 화면을 스트리밍하는 Gemini Live, 또는 Ollama 와 Whisper 로 완전 오프라인 실행 중에서 고를 수 있다. 현재 0.8.0 버전이며 74개 언어를 지원하고 dmg/exe/AppImage 설치본과 SHA-256 체크섬을 함께 배포한다.",
+          "summary_ko": "영국 Andy Burnham 총리가 10년 국가계획을 발표하면서 상원(House of Lords)을 폐지하고 선출직 '국가·지역 상원(senate of nations and regions)'으로 대체하겠다고 밝혔다. 버킹엄궁은 정부와 논의 중이라는 입장을 내놨는데, BBC 왕실 담당 기자는 그 성명에서 불편한 기류가 읽힌다고 전했다. 같이 발표된 항목으로는 잉글랜드 16~17세 무료 버스 이용, 장거리 기차 요금 상한제, '부실' 수도회사 처리 방안, 공공임대주택 예산 확대, 영국 내 AI 칩 생산 확대 계획, 그리고 초등 연령 아동의 스마트폰 사용 제한 여부에 대한 공개 의견 수렴이 있다. 보수당 대표 Kemi Badenoch는 국방에 더 집중했어야 한다며 '10년치 증세'가 아니라 '오늘을 위한 진지한 계획'이 필요하다고 비판했다.",
           "lang": "en",
-          "published_at": "2026-12-17T00:19:06+09:00",
-          "collected_at": "2026-12-17T07:32:47+09:00",
+          "published_at": "2026-12-17T21:12:01+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
           "metrics": {
-            "points": 370,
-            "comments": 98
+            "points": 201,
+            "comments": 194
           }
         }
       ]
     },
     {
-      "topic": "AI undermines decades of research on effective problem solving",
-      "trend_score": 0.7792,
+      "topic": "1Password autofill leaked name, email and partial card numbers",
+      "trend_score": 0.7201,
       "src_count": 1,
       "hn": {
-        "points": 296,
-        "comments": 119
+        "points": 250,
+        "comments": 121
       },
       "items": [
         {
-          "id": "80bbb0937fe62e44b21ed3cb52c964d1b07bce15",
-          "title": "AI undermines decades of research on effective problem solving",
-          "url": "https://fast.ai/posts/2026-12-09-problem-finding",
+          "id": "8500004188df277680d685c88ef6b8c357160478",
+          "title": "1Password autofill leaked name, email and partial card numbers",
+          "url": "https://terra.security/blog/1leak-1password-autofill-leak",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "fast.ai 의 Rachel Thomas 가 NeurIPS 2026 교육 트랙 기조강연을 글로 옮긴 2부작의 1편. 50년치 문제해결 연구가 말하는 것은 어려운 부분이 문제를 푸는 일이 아니라 그 앞의 \"풀 문제를 찾아내는 일\"인데, 지금의 AI 는 잘 정의된 문제를 입력받아 답을 내놓도록 만들어져 있다는 지적이다. 1960년대 시카고 예술대 연구에서 60분 중 최대 50분을 사물 배치를 바꿔가며 탐색한 학생들의 작품이 더 독창적이라는 평가를 받았고 5년 뒤 경력도 더 성공적이었던 반면, 곧바로 스케치에 들어간 학생들은 분야를 떠날 확률이 가장 높았다. 분자생물학 실험에서도 \"어느 유전자가 활성인자인가\"로 좁혀 들어간 쪽은 막혔고, \"이 이상 현상을 무엇이 설명하는가\"로 넓게 잡은 쪽이 억제 기전이라는 통찰에 도달했다. 산업디자인 연구가 말하는 문제공간과 해결공간의 공진화도 같은 결론을 가리킨다.",
+          "summary_ko": "보안업체 Terra가 '1Leak'이라 이름 붙인 취약점을 공개했다. 1Password의 자동완성 메뉴가 뜨는 방식 때문에, 웹페이지가 저장된 항목에서 사용자 이름·이메일 주소·카드번호 일부를 추론해 낼 수 있었다는 내용이다. 이름과 카드 관련 누출은 수정됐지만 이메일 주소는 기본 설정에서 여전히 새어 나간다고 보고했다. ※본문 미확보(페이지가 메뉴만 수집됨) — 요약문 기반. 재현 조건과 수정 버전은 원문 확인 필요. ※자동완성 누출: 페이지가 입력란을 조작해 비밀번호 관리자가 채워 넣으려는 값을 엿보는 유형의 공격.",
           "lang": "en",
-          "published_at": "2026-12-17T01:23:17+09:00",
-          "collected_at": "2026-12-17T07:32:47+09:00",
+          "published_at": "2026-12-18T02:43:42+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
           "metrics": {
-            "points": 296,
-            "comments": 119
+            "points": 250,
+            "comments": 121
           }
         }
       ]
     },
     {
-      "topic": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "trend_score": 0.7665,
+      "topic": "Pixel art for an incompetent artist",
+      "trend_score": 0.6934,
       "src_count": 1,
       "hn": {
-        "points": 265,
-        "comments": 114
+        "points": 195,
+        "comments": 110
       },
       "items": [
         {
-          "id": "95fbe390efb863b0d5954ab7a7770e808e1c1313",
-          "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-          "url": "https://blog.ui.com/article/introducing-unifi-remote",
+          "id": "5abd182648d19f7d9f5681a8c682631dfacfeb48",
+          "title": "Pixel art for an incompetent artist",
+          "url": "https://jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist",
           "source": "hackernews",
           "category": "hot_topics",
-          "summary_ko": "Ubiquiti 가 UniFi Remote 와 하드웨어 KVM 을 공개했다. 화면 공유, 원격 데스크톱, 4K 하드웨어 KVM 을 UniFi Site Manager 한 곳에서 라이선스 없이 쓸 수 있게 묶은 것이 핵심이다. UniFi Endpoint 를 쓰면 사용자가 관리자에게 화면을 공유해 별도 앱 없이 원격 지원을 받고, Remote Agent 설치 링크를 배포하면 맥·윈도우 PC 에 어느 사이트에서든 접속할 수 있다. 하드웨어 KVM 은 PoE 로 전원을 받고 HDMI·USB-C 로 4K 영상을 보내며 BIOS 단계의 키보드·마우스 제어와 USB 디스크 마운트를 지원해, 운영체제가 아예 부팅되지 않는 상황에서도 복구 작업이 가능하다. 원격 전원 제어, 시리얼 콘솔, 8구 랙마운트 확장을 옵션으로 제공한다. ※KVM: 서버에 물리적으로 연결된 키보드·모니터·마우스를 원격에서 대신 쓰게 해주는 장치.",
+          "summary_ko": "그림 실력이 없어 게임 개발 꿈을 접었던 개발자가 AI로 픽셀아트 문제를 푼 과정을 적은 글이다. 필자는 원래 AI 생성 이미지에 거부감이 있었지만, 'How to Make Real Pixel Art Games with AI' 글을 보고 Claude Opus 5.5에 그 글을 감사해 보라고 시키는 것으로 시작했다. 핵심 아이디어는 이미지를 직접 생성하는 게 아니라 Emberwick처럼 건물을 코드의 기하 구조로 서술하고(층·벽·온실·물탱크를 Lua 함수로 쌓는 식) 후처리로 픽셀아트를 만들어 내는 것이다. 덕분에 이미지 생성 특유의 '멀리서 보면 좋은데 가까이 보면 이상한' 결함 없이 변형을 대량으로 뽑을 수 있었고, 화성 타이쿤 게임 프로토타입의 겉모습이 크게 달라졌다. 글 자체는 사람이 직접 썼다고 밝히고 있다.",
           "lang": "en",
-          "published_at": "2026-12-16T21:02:30+09:00",
-          "collected_at": "2026-12-17T07:32:47+09:00",
+          "published_at": "2026-12-14T23:03:28+09:00",
+          "collected_at": "2026-12-18T08:21:30+09:00",
           "metrics": {
-            "points": 265,
-            "comments": 114
+            "points": 195,
+            "comments": 110
           }
         }
       ]
@@ -524,13 +455,13 @@
     {
       "source": "anthropic",
       "ok": true,
-      "item_count": 296,
+      "item_count": 297,
       "error_type": null
     },
     {
       "source": "openai",
       "ok": true,
-      "item_count": 1497,
+      "item_count": 1499,
       "error_type": null
     },
     {
@@ -548,7 +479,7 @@
     {
       "source": "mistral",
       "ok": true,
-      "item_count": 100,
+      "item_count": 101,
       "error_type": null
     },
     {
@@ -560,7 +491,7 @@
     {
       "source": "openai_codex",
       "ok": true,
-      "item_count": 218,
+      "item_count": 210,
       "error_type": null
     },
     {
@@ -602,7 +533,7 @@
     {
       "source": "hf_blog",
       "ok": true,
-      "item_count": 941,
+      "item_count": 944,
       "error_type": null
     },
     {
