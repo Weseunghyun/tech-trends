@@ -1,0 +1,507 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-21T07:39:06+09:00",
+  "date": "2026-12-21",
+  "categories": {
+    "ai_labs": [
+      {
+        "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 ChatGPT에 '인텔리전트 UI'를 도입한 과정을 공개했다. 답변마다 그에 맞는 화면을 모델이 직접 만들어내도록, 마크다운을 넘어서는 새 응답 포맷을 설계하고 서버 측 컴파일러·클라이언트 런타임·플랫폼별 네이티브 렌더러를 응답 스택에 새로 넣었다(출시 이후 응답 시스템 최대 규모 개편이라고 밝힘). 포맷은 익숙한 문법(JSX 유사)을 써서 학습을 '판단'에 집중시키고, 기본값을 넉넉히 줘 모델이 결정할 거리를 줄였으며, 답변이 아직 완성되지 않은 중간 상태에서도 쓸모 있게 스트리밍되도록 했다. HTML은 포맷으로 표현이 안 될 때의 탈출구로 남겼다. ※JSX: 자바스크립트 안에 UI 구조를 쓰는 문법.",
+        "lang": "en",
+        "published_at": "2026-12-18T17:00:00+09:00",
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      },
+      {
+        "id": "6687f7be62c34e4af8b14ad1fa0bb36ceef40b28",
+        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 성능 저하(리그레션)를 Codex 에이전트가 스스로 찾아 고치는 'Performance Factory'를 소개했다. 성능 알림이 울리면 작업이 자동 생성되고, 에이전트가 원인을 조사해 기록하고 수정안을 올려 엔지니어 리뷰를 받은 뒤, 배포 후 다른 에이전트가 성능이 기준선으로 돌아왔는지 검증하는 폐루프다. 3개월여 만에 1,700건 넘는 조사를 수행하고 600건 이상의 근본 원인을 규명했는데, 하루 17건꼴의 자동 조사다. 구성은 설정 가능한 워크플로를 가진 태스크 서비스, 작업 배분 디스패치 루프, 클라우드 Codex, 변화가 생기면 에이전트를 깨우는 구독 4가지. 교훈으로 엔지니어의 주의력 보호, 에이전트 변경분의 평가, 반복 실패의 자가복구 전환을 꼽았다. ※리그레션: 잘 돌던 것이 느려지거나 깨지는 퇴행.",
+        "lang": "en",
+        "published_at": "2026-11-19T17:00:00+09:00",
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      },
+      {
+        "id": "53f2a14376dda94d54be4734bb5e7ea38842035f",
+        "title": "Inside the Codex sandbox",
+        "url": "https://openai.com/index/inside-the-codex-sandbox",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "Codex가 사용자 PC에서 명령을 실행할 때 쓰는 샌드박스의 내부 설계를 설명한 글. 기본 :workspace 프로필은 작업 디렉터리 쓰기는 허용하되 .git·.codex는 읽기 전용으로 묶어, 코드 수정은 매번 승인 없이 하면서도 Git 훅이나 Codex 설정 파일을 몰래 바꾸는 경로는 막는다. 파일 읽기는 컴파일러·빌드 도구가 저장소 밖 SDK를 필요로 하므로 OS 권한 범위에서 넓게 허용한다. 네트워크는 프록시로 통제하며, macOS·Linux·Windows 각 OS의 네이티브 격리 기능으로 강제한다. `codex sandbox` 명령으로 MCP 서버 같은 외부 도구를 같은 샌드박스에 넣어 돌릴 수도 있다. ※샌드박스: 프로그램이 접근할 수 있는 범위를 실행 중에 제한하는 격리 장치.",
+        "lang": "en",
+        "published_at": "2026-11-18T17:00:00+09:00",
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      },
+      {
+        "id": "de4cf53f9db96311cdf47867a4e06ac73ec122a0",
+        "title": "Scaling Git at OpenAI",
+        "url": "https://openai.com/index/scaling-git-at-openai",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI가 모노레포용 Git 백엔드 'Pando'를 새로 만들어 전체 개발을 이전했다. Codex로 병렬 작업이 폭증하면서 브랜치·푸시·머지·클론이 함께 늘었고, 한때 신뢰성이 90% 아래로 떨어질 만큼 기존 시스템이 버티지 못한 것이 출발점이다. 목표는 두 가지로 여러 브랜치 동시 푸시에 최적화된 수평 확장 쓰기, 그리고 클라이언트가 가용 대역폭을 다 쓸 만큼의 읽기 처리량이다. 3단계 커밋이나 WAL(선행 기록 로그) 같은 기존 분산 Git 패턴 대신 인과적 일관성(causal consistency)을 택해 제약을 다시 설계했다. Git 프로토콜·클라이언트 호환을 유지해 사람과 에이전트 모두 기존 워크플로 그대로 쓰며, 운영에서 푸시 지연 중앙값이 약 5배 줄고 하루 1페타바이트에 가까운 Git 데이터를 전송한다. 개선분은 Git 프로젝트에 환원 중. ※모노레포: 회사 코드를 저장소 하나에 모아두는 방식.",
+        "lang": "en",
+        "published_at": "2026-11-03T00:30:00+09:00",
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      },
+      {
+        "id": "298c8de07d18f423dad39eb2358f85464fd4cd53",
+        "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+        "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "10억 명 넘는 ChatGPT 사용자를 받치는 OpenAI 스토리지 플랫폼 'Habitat'의 2부로, 기반인 Azure Cosmos DB를 어떻게 확장했는지 다룬다. 멀티테넌시는 3단계를 거쳤는데, 1단계는 Cosmos DB 기본 기능에 기댔다가 논리 파티션 키 한도·시끄러운 이웃·취약 파티션에 부딪혔고, 2단계의 워크로드 격리·단일 테넌트 전환은 증가분이 안정적이지 않아 용량 계획이 불가능했으며, 결국 3단계에서 데이터 이동 능력을 갖춘 멀티테넌시 기본값(핫키 스로틀링·QoS·서버리스 모드)으로 정착했다. 성능은 가능한 한 사용자 가까이 데이터를 두고, 가장 작고 지연에 민감한 데이터만 넓게 복제하며, 나머지는 통합 캐시에 맡기는 식으로 잡았고 프록시 오버헤드는 Rust로 줄였다. 40개 리전·500페타바이트 규모에서 읽기 12배 개선. ※멀티테넌시: 여러 고객 데이터를 한 인프라에 함께 담는 방식.",
+        "lang": "en",
+        "published_at": "2026-10-24T02:00:00+09:00",
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      },
+      {
+        "id": "edef63b51aedc0121d1aea11f9472c530dce47d4",
+        "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+        "url": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "ChatGPT 광고 스택의 설계를 공개한 글. 기존 광고는 검색어·페이지뷰 같은 단발 이벤트에 반응하지만 대화에서는 의도가 여러 턴에 걸쳐 형성·변화한다는 점이 출발점이다. 세 가지 결정이 핵심인데, (1) 대화와 대화 사이에도 기억이 이어지는 상태 보존형 광고 세션, (2) 검색·랭킹·관련성 평가·경매를 도구 호출로 수행하는 전용 후학습 LLM 오케스트레이터, (3) 광고 선택을 ChatGPT 답변 생성과 별도 서비스로 분리해 광고가 답변 내용에 영향을 주지 못하게 한 것이다. 출시 200일이 안 되어 연환산 매출 10억 달러에 도달했고 누적 10만 곳 넘는 광고주가 집행했다. ※후학습(post-train): 기본 모델을 특정 용도에 맞게 추가 학습시키는 것.",
+        "lang": "en",
+        "published_at": "2026-10-21T16:00:00+09:00",
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      },
+      {
+        "id": "ffc748cb8d88a919ca05994bbdf2a485643ad1da",
+        "title": "Higgsfield takes AI video from 1 minute to over 10",
+        "url": "https://openai.com/index/higgsfield-longer-videos-voice",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "AI 영상 스타트업 Higgsfield 사례. GPT-6 Astra 이전에는 생성 영상 길이가 1분 안팎이 한계였는데 지금은 10분 넘는 영상을 만든다. 창작 에이전트가 같은 장면의 변주를 뽑는 반복 작업을 맡고, GPT-6 Astra가 외부 도구를 호출해 3D 모델링 같은 수작업까지 처리하면서 긴 영상에서 가장 어려운 문제인 '일관성 유지'를 풀었다는 설명이다. 구독자 약 50만 명인 자사 유튜브 채널의 10분 이상짜리 강의 영상도 이 워크플로로 제작한다. 이미지 모델 GPT-Image-2.5는 글자가 읽히는 정확한 인포그래픽이 필요한 소상공인 홍보물에 쓰이고, 다음 단계로 음성으로 영상을 만드는 GPT-Live-1을 보고 있다.",
+        "lang": "en",
+        "published_at": "2026-10-13T21:00:00+09:00",
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      },
+      {
+        "id": "90995f7dbc9c26746d9c1348259bf95f75d89e72",
+        "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
+        "url": "https://openai.com/index/asana-browser-agent",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "Asana가 인수한 StackAI의 브라우저 에이전트를 최적화해 테스트에서 모델 비용 76배 절감, 실행 속도 5배 개선을 얻은 사례. CTO가 GPT-6 Astra를 Codex에서 돌려 코드베이스를 훑게 했더니, 고정 지시문과 도구 정의는 캐싱하면서 정작 계속 불어나는 페이지 텍스트·스크린샷 기록은 캐싱하지 않아 매 요청마다 전체 기록을 제값 주고 재전송하고 있었다는 것을 찾아냈다. 게다가 단계마다 오래된 스크린샷을 버리고 텍스트를 다듬어 기록이 매번 바뀌니 캐시가 듣지 않는 구조였다. 프런티어 모델 4종을 비교한 144회 실측에서 GPT-6.1 Sol 기반 최적화 워크플로가 실행당 평균 0.47달러, 약 4분을 기록했다. 손으로 했으면 1~2개월 걸렸을 조사를 약 1주로 줄였다. ※프롬프트 캐싱: 매번 똑같이 들어가는 앞부분을 서버가 재사용해 값을 깎아주는 기능.",
+        "lang": "en",
+        "published_at": "2026-10-09T16:00:00+09:00",
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      },
+      {
+        "id": "edd58468d564448f5fe7e63ada47c987b79bf809",
+        "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
+        "url": "https://openai.com/index/sophos",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "보안기업 Sophos가 OpenAI Daybreak로 위협 조사 시간을 96% 줄였다. 62만 5천 개 이상 조직을 보호하며 500개 넘는 외부 연동에서 하루 수조 건의 이벤트가 들어오고, 이를 9개 보안관제센터(SOC)가 다룰 1,000~2,000건의 케이스로 추린다. 조사 에이전트가 고객 맥락·탐지 내역·침해지표(IoC)·위협 인텔리전스를 모으고, 계획 모델이 '계획→실행→검토' 루프를 돌린다. 결과는 AI 에이전트가 처리한 케이스 평균 응답 89초, MDR(관리형 탐지·대응) 케이스의 52%를 사람 손 없이 끝까지 처리. 판단의 중심은 사람에게 남겨두는 설계라고 강조한다. ※IoC: 침해가 있었음을 알려주는 흔적(악성 IP, 파일 해시 등).",
+        "lang": "en",
+        "published_at": "2026-10-09T16:00:00+09:00",
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      },
+      {
+        "id": "112b5f00879d4fef3be367032aa59a57159f98cd",
+        "title": "How Oracle turns days of work into minutes with ChatGPT and Codex",
+        "url": "https://openai.com/index/oracle",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "Oracle 사내 도입 사례로, ChatGPT 사용자 13만 명·Codex 사용자 9만 5천 명 이상이다. 채용팀은 ChatGPT Work로 '인재시장 인텔리전스' 도구를 만들어, 직무기술서를 넣으면 유사 직무 조사·보상 벤치마킹·지역별 인재풀 평가까지 수행하게 했다. 기존에는 2~4일 걸리던 준비가 15~20분으로 줄어 조사 시간이 98% 감소했고, 채용담당자마다 제각각이던 인테이크 절차가 일정한 품질로 표준화된 점도 성과로 꼽았다. Oracle Applications Lab은 사내 객체·관계·규칙의 온톨로지를 만들어 평문 질문을 Codex가 신뢰할 수 있는 SQL로 바꾸게 했다. ※온톨로지: 데이터가 서로 어떤 관계인지 정의해둔 지식 구조.",
+        "lang": "en",
+        "published_at": "2026-10-09T01:00:00+09:00",
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      }
+    ],
+    "community": [],
+    "github_trending": [
+      {
+        "id": "4541bab6d9308e7455cc9f4603150387f297e5b5",
+        "title": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "홍콩대 데이터과학 연구실(HKUDS)이 공개한 개인용 트레이딩 에이전트 오픈소스로, 명령 한 줄로 LLM 에이전트에 매매·백테스트 기능을 붙이는 것이 목표다. 스타 4.1만·포크 6.6천, GitHub 토픽 기준 백테스팅 1위·알고리즘 트레이딩 3위·퀀트 금융 4위. MIT 라이선스, Python 기반에 MCP와 API를 제공하고 Electron 데스크톱 앱과 한국어 포함 7개 언어 README를 갖췄다. 12월 19일 v0.1.21에서 리서치·트레이딩 엔진을 재작성했고 12월 20일에는 웹 UI를 새로 단장했으며, 실자금 없이 돌려보는 섀도 계정(페이퍼 트레이딩)과 IBKR 체결 보정을 지원한다. ※백테스트: 과거 시세로 전략을 돌려 성적을 확인하는 검증. ※MCP: 모델이 외부 도구를 호출하도록 잇는 표준 규격.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-21T07:35:12+09:00",
+        "metrics": null
+      }
+    ],
+    "codex": [],
+    "eng_blogs": []
+  },
+  "hot_topics": [
+    {
+      "topic": "Block Anthropic traffic from your websites",
+      "trend_score": 1.0,
+      "src_count": 1,
+      "hn": {
+        "points": 1308,
+        "comments": 562
+      },
+      "items": [
+        {
+          "id": "293a93e68933a7aa979236441a9487ba8c9fe180",
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "HN 1위(1,308점·562댓글). Anthropic의 알려진 출발지 네트워크 대역을 차단하는 설정 모음 저장소 'robotic'으로, AI 크롤러를 사이트에서 막으려는 운영자용이다. 커밋 1건·README만 있는 작은 저장소인데도 별 581개가 붙었고, 수집 시점에는 README 본문이 이미 내려간 상태였다. 내용 자체보다 'AI 업체 트래픽을 차단한다'는 주제가 끌어낸 반응의 크기가 뉴스인 항목이다. ※본문 대부분 미확보 — 저장소 메타데이터 기반.",
+          "lang": "en",
+          "published_at": "2026-12-20T21:37:23+09:00",
+          "collected_at": "2026-12-21T07:35:12+09:00",
+          "metrics": {
+            "points": 1308,
+            "comments": 562
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "trend_score": 0.8976,
+      "src_count": 1,
+      "hn": {
+        "points": 608,
+        "comments": 312
+      },
+      "items": [
+        {
+          "id": "fb54b814ab50558de60545f6fe8f71ae49238958",
+          "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+          "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "HN 2위(608점·312댓글). Cloudflare가 핑거프린팅(브라우저 지문 추적)을 피하려는 사용자를 오히려 차단한다는 제보성 게시물로, 링크가 이미지 파일이라 본문 텍스트를 가져오지 못했다. 지문 방지 설정을 켠 브라우저가 봇으로 분류돼 접속이 막히는, 프라이버시 보호와 봇 차단이 충돌하는 상황을 두고 토론이 붙었다. ※본문 미확보(이미지 링크) — 제목 기반. ※핑거프린팅: 쿠키 없이 브라우저 설정 조합만으로 사용자를 식별하는 기법.",
+          "lang": "en",
+          "published_at": "2026-12-20T20:13:15+09:00",
+          "collected_at": "2026-12-21T07:35:12+09:00",
+          "metrics": {
+            "points": 608,
+            "comments": 312
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Ask HN: What are your predictions for 2027?",
+      "trend_score": 0.8553,
+      "src_count": 1,
+      "hn": {
+        "points": 271,
+        "comments": 652
+      },
+      "items": [
+        {
+          "id": "ea9b65c77c6b55962c467c2a6c598b1c0fecaa71",
+          "title": "Ask HN: What are your predictions for 2027?",
+          "url": "https://news.ycombinator.com/item?id=50977627",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "HN 연말 단골 스레드인 '2027년 예측'(272점·652댓글)으로, 2010년부터 이어진 시리즈다. 가장 윗 댓글의 논점은 고용으로, 빅테크 소프트웨어 엔지니어들이 실제 제품·서비스가 아니라 사내 모델 학습용 예제 앱을 만드는 조직으로 재배치되고 있으며 이것이 RLHF(사람 피드백 기반 강화학습)의 산업화된 조립라인처럼 굴러간다는 관찰이다. 모델이 좋아질수록 그 조립라인도 덜 필요해지니, 진짜 질문은 '이 회사들이 수천 명에게 고액 연봉을 언제까지 지불하는가'라는 타이밍이라고 본다. 반론 쪽은 SWE 고용 규모 자체가 크지 않고 저축·자산 여력도 있는 편이라, 운전직처럼 더 흔한 저숙련 일자리가 사라지는 쪽이 훨씬 위험하다고 짚는다.",
+          "lang": "en",
+          "published_at": "2026-12-21T00:06:01+09:00",
+          "collected_at": "2026-12-21T07:35:12+09:00",
+          "metrics": {
+            "points": 271,
+            "comments": 652
+          }
+        }
+      ]
+    },
+    {
+      "topic": "TypeScript's new Content Mapper API is a big deal",
+      "trend_score": 0.8395,
+      "src_count": 1,
+      "hn": {
+        "points": 511,
+        "comments": 132
+      },
+      "items": [
+        {
+          "id": "6d89e8592c1df816d8869e69a5892abec32fbb43",
+          "title": "TypeScript's new Content Mapper API is a big deal",
+          "url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Zod 제작자 Colin McDonnell의 글로, TypeScript 7.1에 조용히 들어가는 Content Mappers를 '큰 사건'이라 평가한다. tsc(타입스크립트 컴파일러) 안에 내장된 진짜 1급 플러그인 시스템이라, LSP 꼼수나 별도 생성 파일 없이 .sql·.toml·.vue·.css 모듈·.graphql 같은 비(非)TS 파일을 .ts에서 바로 import하고 타입까지 받을 수 있다. .sql 파일을 고쳐 저장하면 이를 import한 .ts가 곧바로 새 타입을 집어가는데, 디스크에 .d.ts를 만들지도, 백그라운드 워처를 돌리지도 않는다. 10년 동안 컴파일러가 .ts/.js/.json만 알아서 생겨난 온갖 우회책을 정리할 수 있다는 것이 요지다. ※LSP: 에디터와 언어 도구를 잇는 프로토콜.",
+          "lang": "en",
+          "published_at": "2026-12-20T16:48:49+09:00",
+          "collected_at": "2026-12-21T07:35:12+09:00",
+          "metrics": {
+            "points": 511,
+            "comments": 132
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Show HN: A web browser for going down rabbit holes",
+      "trend_score": 0.8223,
+      "src_count": 1,
+      "hn": {
+        "points": 377,
+        "comments": 170
+      },
+      "items": [
+        {
+          "id": "d8bb5bc31996eba13ffab0666312ed2d0a83560b",
+          "title": "Show HN: A web browser for going down rabbit holes",
+          "url": "https://news.ycombinator.com/item?id=50975131",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Show HN 378점·170댓글. 1인 개발자가 만든 macOS용 'Canvas Browser'로, 탭 대신 무한 캔버스 위에 웹페이지를 펼친다. Option+클릭하면 링크가 원래 페이지 옆에 새 창처럼 열려서, 줌아웃하면 내가 파고든 경로 전체가 한눈에 보이고 SPACE를 누르면 일반 브라우징 모드로 바뀐다. 무료·초기 단계이며 현재 macOS 15+ 애플 실리콘 전용, 멀티플랫폼이 최우선 과제다. 구성은 Swift 앱 + Rust 캔버스 엔진 + Chromium 렌더링. '탭을 덜 열고 싶은 게 아니라 왜 열었는지 기억하고 싶다'는 문제의식인데, 댓글에서는 Tree Style Tabs·Sidebery·파이어폭스 세로 탭 같은 기존 대안이 많이 거론됐다.",
+          "lang": "en",
+          "published_at": "2026-12-20T18:50:06+09:00",
+          "collected_at": "2026-12-21T07:35:12+09:00",
+          "metrics": {
+            "points": 377,
+            "comments": 170
+          }
+        }
+      ]
+    },
+    {
+      "topic": "We Still Need to Memorise",
+      "trend_score": 0.7719,
+      "src_count": 1,
+      "hn": {
+        "points": 284,
+        "comments": 105
+      },
+      "items": [
+        {
+          "id": "e12789285a7ce9c04551e7ca2660932708c537ce",
+          "title": "We Still Need to Memorise",
+          "url": "https://dcaulfield.com/memorisation-chatgpt",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "ChatGPT 시대에도 암기가 필요한 이유를 인지과학으로 설명한 글. 작업기억은 문제를 만나면 항상 장기기억을 먼저 뒤지고, 거기 없을 때만 검색 같은 외부 자원으로 나간다. 그래서 장기기억에 든 지식은 사고와 문제해결 속도의 곱셈 배수로 작동한다. 더 중요한 건 지식이 낱개가 아니라 그물로 저장된다는 점인데, 아는 게 많을수록 새 정보가 기존 지식에 바로 걸리면서 학습이 빨라지고 떨어져 있던 이해의 섬들이 연결돼 '아하' 순간이 생긴다. 다만 저자는 암기를 좋은 것과 나쁜 것으로 나누는데, 지루한 반복으로 뇌가 원하지 않는 정보를 밀어 넣는 기계적 암기(rote learning)는 가장 비효율적인 방법이라고 못 박는다.",
+          "lang": "en",
+          "published_at": "2026-12-18T09:31:00+09:00",
+          "collected_at": "2026-12-21T07:35:12+09:00",
+          "metrics": {
+            "points": 284,
+            "comments": 105
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Mistral 5 Architecture Notes",
+      "trend_score": 0.7088,
+      "src_count": 1,
+      "hn": {
+        "points": 261,
+        "comments": 33
+      },
+      "items": [
+        {
+          "id": "a219fa2fe888461a1ffe36ccff39bf5d66073a12",
+          "title": "Mistral 5 Architecture Notes",
+          "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Sebastian Raschka의 Mistral 5 아키텍처 분석. DeepSeek-V4.1-Flash 공개 사흘 뒤 나온 Mistral 5 Flash(422B 중 토큰당 24B 활성)와 Nano(95B 중 7B 활성)는 NVIDIA Nemotron 팀과 공동 사전학습하고 Mistral이 후학습한 모델이라 Nemotron 3.5와 많이 닮았다. 하이브리드 구조로, Nano는 40개 디코더 블록 중 8개만 소프트맥스 어텐션이고 나머지 32개는 선형 어텐션을 쓴다. 소프트맥스 쪽은 Nemotron의 GQA 대신 MQA(모든 쿼리 헤드가 키·값 헤드 하나를 공유)를 쓰고, 여기에 DeepSeek Sparse Attention식 희소화를 얹어 인덱서가 토큰당 최대 2,048개 위치만 고르게 했다. 100만 토큰 컨텍스트를 채우면 헤드당 약 0.2%만 보는 셈이다. 선형 어텐션 블록은 Qwen3-Next의 Gated DeltaNet을 변형한 Gated DeltaProduct로, 같은 메모리 행렬을 토큰당 3번 갱신한다. 저자는 DGX Spark에서 Nano와 Qwen4의 속도·메모리를 직접 비교했다. ※MoE: 토큰마다 전문가 일부만 켜서 연산을 아끼는 구조.",
+          "lang": "en",
+          "published_at": "2026-12-18T23:51:24+09:00",
+          "collected_at": "2026-12-21T07:35:12+09:00",
+          "metrics": {
+            "points": 261,
+            "comments": 33
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "trend_score": 0.7042,
+      "src_count": 1,
+      "hn": {
+        "points": 187,
+        "comments": 59
+      },
+      "items": [
+        {
+          "id": "41ab887a041c5667386d094b3731059fc0c2238e",
+          "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+          "url": "https://mightycamera.com/pro",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Show HN. 드론·로봇 손목용 초소형 보드 'Mighty Pro'로, 33×36mm 한 장에 1280×800 컬러 글로벌 셔터 카메라(최대 30fps), 54×42존 직접 ToF 라이다(5cm~9m, 시야각 54°×42°), 6축 IMU, Wi-Fi, USB-C를 모두 올렸다. 온보드에서 60Hz 6자유도 VIO(시각·관성 주행거리계)를 실시간으로 돌려 RGB·깊이·자세를 동기화해 USB/UART/MAVLink/Wi-Fi로 내보내고, 여러 대를 묶는 하드웨어 FSYNC도 지원한다. 조밀한 메트릭 깊이맵(최대 1280×800)은 호스트에서 후처리로 만든다. 글로벌 셔터라 빠르게 움직이는 드론에서 화면이 기울어지는 롤링셔터 왜곡이 없고, 라이다라 무늬 없는 벽이나 저조도에서도 실제 거리를 얻는다. 1차 물량 예약 199달러(이전 모델 V1은 89달러), 2027년 1분기 출하 예정. ※VIO: 카메라와 관성센서로 자기 위치를 추정하는 기술.",
+          "lang": "en",
+          "published_at": "2026-12-18T02:41:40+09:00",
+          "collected_at": "2026-12-21T07:35:12+09:00",
+          "metrics": {
+            "points": 187,
+            "comments": 59
+          }
+        }
+      ]
+    },
+    {
+      "topic": "3FS: High Performance Distributed Filesystem",
+      "trend_score": 0.7029,
+      "src_count": 1,
+      "hn": {
+        "points": 211,
+        "comments": 45
+      },
+      "items": [
+        {
+          "id": "dc955f0de454f473c20567f84c48c43ed37dbc40",
+          "title": "3FS: High Performance Distributed Filesystem",
+          "url": "https://github.com/deepseek-ai/3fs",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "DeepSeek의 분산 파일시스템 3FS(Fire-Flyer File System)에 vnext 브랜치가 올라왔다(스타 1.11만). AI 학습·추론 워크로드를 겨냥해 최신 SSD와 RDMA 네트워크를 묶어 공유 스토리지 계층을 제공하는 시스템으로, 수천 개 SSD의 처리량과 수백 개 스토리지 노드의 대역폭을 합쳐 위치를 신경 쓰지 않고 접근하게 하는 분리형(disaggregated) 구조다. 일관성은 CRAQ(Chain Replication with Apportioned Queries)로 강한 일관성을 보장하고, 메타데이터 서비스는 FoundationDB 같은 트랜잭션 KV 저장소를 뒤에 둔 무상태 설계라 익숙한 파일 인터페이스를 그대로 쓴다. vnext의 변화는 이레이저 코딩(EC) 지원과 전용 KVCache 클라이언트 추가로, 기존에는 일반 파일로 저장하던 KV 캐시를 청크 API로 스토리지 서비스에 직접 접근하게 바꿨다. ※RDMA: CPU를 거치지 않고 서버 메모리끼리 직접 주고받는 고속 네트워크. ※이레이저 코딩: 복제본 대신 패리티로 복구력을 확보해 용량을 아끼는 방식.",
+          "lang": "en",
+          "published_at": "2026-12-21T03:22:56+09:00",
+          "collected_at": "2026-12-21T07:35:12+09:00",
+          "metrics": {
+            "points": 211,
+            "comments": 45
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "trend_score": 0.6962,
+      "src_count": 1,
+      "hn": {
+        "points": 168,
+        "comments": 62
+      },
+      "items": [
+        {
+          "id": "d461bb90fb0f257401fd4a92883101e49baf2bef",
+          "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+          "url": "https://kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "캔자스대 의료센터(KUMC) 임상시험 결과로, 고령자가 매일 말린 블루베리를 먹었더니 인지기능에 중요하면서도 노화로 혈류가 잘 줄어드는 뇌 영역의 뇌혈류가 늘었다. 한 집단은 블루베리 한 컵 분량의 동결건조 분말을, 다른 집단은 위약 분말을 3개월간 매일 섭취했고, 참가자와 연구진 모두 어느 쪽인지 모르는 이중맹검으로 진행했다. 연구진은 알츠하이머 등 신경퇴행성 질환에 취약한 부위의 혈류가 나이가 들며 떨어진다는 점에 주목해 이 부위를 겨냥했다고 밝혔다. 영양·뇌영상·뇌대사 전문가가 함께한 연구다. ※이중맹검: 누가 진짜 약을 받았는지 양쪽 다 모르게 해 선입견을 배제하는 설계.",
+          "lang": "en",
+          "published_at": "2026-12-21T01:57:50+09:00",
+          "collected_at": "2026-12-21T07:35:12+09:00",
+          "metrics": {
+            "points": 168,
+            "comments": 62
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "github_trending",
+      "ok": true,
+      "item_count": 14,
+      "error_type": null
+    },
+    {
+      "source": "anthropic",
+      "ok": true,
+      "item_count": 298,
+      "error_type": null
+    },
+    {
+      "source": "openai",
+      "ok": true,
+      "item_count": 1507,
+      "error_type": null
+    },
+    {
+      "source": "deepmind",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "meta_ai",
+      "ok": true,
+      "item_count": 88,
+      "error_type": null
+    },
+    {
+      "source": "mistral",
+      "ok": true,
+      "item_count": 101,
+      "error_type": null
+    },
+    {
+      "source": "xai",
+      "ok": true,
+      "item_count": 85,
+      "error_type": null
+    },
+    {
+      "source": "openai_codex",
+      "ok": true,
+      "item_count": 218,
+      "error_type": null
+    },
+    {
+      "source": "cloudflare",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "github_blog",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "aws",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "stripe",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "meta_eng",
+      "ok": true,
+      "item_count": 9,
+      "error_type": null
+    },
+    {
+      "source": "reddit_localllama",
+      "ok": false,
+      "item_count": 0,
+      "error_type": "HTTPError"
+    },
+    {
+      "source": "hf_blog",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    }
+  ],
+  "summaries_injected": true
+}
