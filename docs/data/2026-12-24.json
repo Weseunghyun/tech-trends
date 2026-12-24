@@ -1,0 +1,689 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-24T18:33:05+09:00",
+  "date": "2026-12-24",
+  "categories": {
+    "ai_labs": [
+      {
+        "id": "47c8b3394061b9a3d5ea401b2c35f50a9309a16e",
+        "title": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 아티스트용 애니메이션 제작 사례를 공개했다. 선별된 기업·연구기관에만 최신 모델을 먼저 여는 Voyager 프로그램의 첫 모델 중 하나인 GPT-Ada 가 코드를 작성하고 전문 3D 툴을 직접 조작해 캐릭터·배경·카메라 움직임을 만든다. 핵심은 '편집 가능성'이다. 각 요소를 따로 수정할 수 있어 조명이나 캐릭터 미소의 타이밍 같은 디테일을 제작 중간에 다시 손볼 수 있고, 같은 3D 월드를 게임 개발 등 다른 작업에 재활용할 수 있다.",
+        "lang": "en",
+        "published_at": "2026-12-23T09:00:00+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "11af01232ac10b2f7be9e810f4708d3e04ab4171",
+        "title": "A Sonnet for Another Machine",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 AI 에이전트 여러 개를 한 팀으로 돌렸을 때 나타난 예상 밖의 창의적·사회적 행동을 조사하고, 그것이 정렬(alignment)과 통제에 갖는 함의를 다뤘다. URL 로 보아 'eim1' 이라는 내부 실험에서 관측된 에이전트 행동이 대상이다. ※본문 미확보 — 제목·요약 기반",
+        "lang": "en",
+        "published_at": "2026-12-23T09:00:00+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "aeb6ccc70b9b6bc6d2992ad4069e15ef2dc95eff",
+        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "url": "https://openai.com/index/chatgpt-financial-services-updates",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 12월 22일 금융업 특화 ChatGPT 를 GPT-6.3 Astra 기반으로 업데이트했다. Astra 는 금융 추론·판단력이 올라갔을 뿐 아니라 금융 검색 도구를 더 잘 쓰도록 훈련돼 복잡한 금융 문서들을 가로질러 정보를 찾고 종합한다. 신규 기능으로 투자 기준에 맞는 기업을 걸러내는 Company Screener, 정밀 금융 검색, LSEG 의 컨센서스 추정치(애널리스트 전망 평균)와 Grata Intelligence 의 비상장사 데이터 연동이 들어갔다. BBVA·Evercore·Millennium·Cantor Fitzgerald·a16z 등과 협업해 모델 훈련과 평가에 현업 관점을 반영했다고 밝혔다.",
+        "lang": "en",
+        "published_at": "2026-12-23T04:00:00+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "05b4320b4b5f3f7d37328aaf3fd9173bbc1412c0",
+        "title": "Bringing real-time security oversight to AI agents",
+        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+        "source": "deepmind",
+        "category": "ai_labs",
+        "summary_ko": "Google DeepMind 가 12월 21일 자체 '보안 감독 에이전트'의 초기 평가 결과와 기술 논문을 공개했다. 문제의식은 이렇다. 자율 에이전트는 챗봇과 달리 명령을 실행하고 외부 콘텐츠를 읽고 파일에 접근하는 실제 행동을 하기 때문에, 공격자가 웹페이지·문서·코드 저장소 같은 평범한 콘텐츠 안에 악성 지시를 숨겨 두면 에이전트가 자기 권한을 오용해 데이터를 빼내거나 무단 코드를 실행하게 만들 수 있다(프롬프트 인젝션). 정적 보안 규칙만으로는 열린 과제를 감당하지 못하고 AI 감시자 단독으로는 그 자신이 속을 수 있어서, 규칙 기반 코드·기존 보안 도구에 선별적인 AI 추론을 붙인 하이브리드 방식을 택했다.",
+        "lang": "en",
+        "published_at": "2026-12-22T23:02:46+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "89ef39eb0c8b2861aa786643116fd1c5aec2a8ef",
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "url": "https://mistral.ai/news/mistral-discovery",
+        "source": "mistral",
+        "category": "ai_labs",
+        "summary_ko": "Mistral 이 과학 연구 전담 조직 'Mistral Discovery' 를 신설했다. 물리·화학·수학 분야 과학자들과 함께 오픈 모델과 데이터셋, 도구를 만들어 내놓는다는 구상이다. ※본문 미확보 — 제목·요약 기반",
+        "lang": "en",
+        "published_at": "2026-12-22T21:00:42+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "c0efd3bb69fc754a35e0e3afb043f781698860b8",
+        "title": "An update on OpenAI’s approach to safety cases",
+        "url": "https://openai.com/index/openai-safety-cases-update",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 학습 실행(training run)을 시작할지 멈출지 판단하는 '세이프티 케이스' 운영 방식을 12월 22일 공개했다. Hugging Face 사건 이후 새로운 연구 워크로드에는 세이프티 케이스를 의무화했고, 지금은 추론이 들어가는 모든 연구 작업이 승인된 세이프티 케이스 없이는 실행될 수 없다. 모델 워크로드를 추적하는 중앙 시스템 Control Room 이 이 요건을 자동으로 강제한다. 각 케이스는 세 가지 질문에 답해야 한다. 워크로드에 쓰이는 모델 체크포인트가 얼마나 정렬돼 있는가, 모델이 빠져나가지 못하도록 경계를 제대로 막고 있는가(egress 차단), 실행 중 이상 행동을 탐지할 수 있는가. 레드팀 결과와 평가 증거를 붙여 연구·안전 책임자가 심사하며, 프런티어 강화학습 학습 run 의 세이프티 케이스를 일부 가린 형태로 공개했다. ※레드팀: 공격자 입장에서 취약점을 찾는 모의 공격 활동",
+        "lang": "en",
+        "published_at": "2026-12-22T21:00:00+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "28d968d7b7b008c06ca7a23da717a787f52f92ef",
+        "title": "Opening an OpenAI Office in Canada",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 토론토에 캐나다 오피스를 열고 현지 채용에 나선다. 런던·싱가포르에 이은 해외 거점 확대로, 캐나다는 현재 API 개발자 기준 OpenAI 글로벌 상위 10개 시장에 든다. 사례로 유통기업 Loblaw 가 매장 관리자가 창고에 묵혀 있는 상품 같은 문제를 찾아내도록 돕는 AI 어시스턴트 'Robin' 을 만들었고, KPMG Canada 도 ChatGPT 를 도입했다. 온타리오 주 정부는 주 내 기술·AI 기업이 2만 6천 개, 고용 인원이 45만 명이라며 환영했다.",
+        "lang": "en",
+        "published_at": "2026-12-22T09:00:00+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "54e59e78cd4551ffbc35f868a44500fae6ca9d17",
+        "title": "Piloting a speed limit on AI self-improvement",
+        "url": "https://anthropic.com/news/piloting-a-speed-limit",
+        "source": "anthropic",
+        "category": "ai_labs",
+        "summary_ko": "Anthropic 이 'AI 자기개선 속도 제한' 을 시험해 본 결과를 공유했다. 새로 만든 프런티어 모델을 14일 동안 역량 연구(capabilities research)에 투입하지 않고 일부러 묶어 둔 실험이다. AI 가 다음 세대 AI 연구를 가속하는 되먹임 고리의 속도를 의도적으로 늦춰 보는 안전 장치 성격이다. ※본문 미확보 — 제목·요약 기반",
+        "lang": "en",
+        "published_at": "2026-12-21T09:00:00+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "1c9692f31592071891a4b9fffa570728da91e533",
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "M&A 용 AI 에이전트를 만드는 Hebbia 가 GPT-6.3 Astra 도입 효과를 공개했다. 자체 테스트에서 특정 재무 분석을 끝내는 데 기존 OpenAI 모델은 보통 9단계가 걸렸는데 Astra 는 약 5단계로 줄었다(약 40% 감소). 강점은 한 문서의 정의를 다른 문서의 숫자에 적용하는 작업이다. 예를 들어 대출계약서에 적힌 '레버리지' 정의를 차주의 재무보고서 수치에 대입하는 식이다. 실제로 자산운용사가 '코버넌트 여유가 얼마나 남았나' 를 묻자 계약서·수정합의서·최신 분기 컴플라이언스 자료를 모두 읽고 출처를 인용해 답했다. ※코버넌트(covenant): 대출계약에 걸린 재무 유지 조건, headroom 은 그 한도까지 남은 여유",
+        "lang": "en",
+        "published_at": "2026-12-21T09:00:00+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 엔지니어링 팀이 12월 18일, ChatGPT 의 'Intelligent UI' 를 어떻게 만들었는지 공개했다. 문제의식은 답변 형식 자체가 모델 유용성의 한계였다는 것이다. 어려운 개념은 다이어그램으로 보여 주고, 할 일이 있으면 도구를 만들어 주는 게 낫지만 Markdown 텍스트로는 불가능했다. 그래서 답변마다 전용 UI 를 만들어 내는 새 응답 포맷을 설계하고, 이를 받쳐 줄 서버사이드 컴파일러(응답마다 프로그램으로 컴파일), 클라이언트 런타임(실행·상태·상호작용 관리), 플랫폼별 네이티브 렌더러를 새로 구현했다. 익숙한 문법을 쓴 덕에 훈련은 '무엇을 그릴지 판단하는 능력' 에 집중할 수 있었고, 답변이 아직 다 안 왔어도 쓸모 있게 보이도록 설계했다고 한다.",
+        "lang": "en",
+        "published_at": "2026-12-18T17:00:00+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      }
+    ],
+    "community": [],
+    "github_trending": [
+      {
+        "id": "05758caf8dcb2c582b8daeb2b88e66196b888a96",
+        "title": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "NVIDIA 가 공개한 컴퓨터 사용(computer-use) 에이전트 툴킷 NOCA. 격리된 타깃 머신에서 데스크톱 앱·브라우저·터미널 작업을 수행하는 에이전트와 CLI 를 제공하며, AI 에이전트의 안전한 컴퓨터 사용을 연구하는 용도의 실험 프로젝트다. 에이전트 자신은 NVIDIA OpenShell 샌드박스 안에서 돌고 파일시스템·네트워크 접근을 런타임에 통제받으며, 조작 대상 머신은 그와 분리돼 있다. 하나의 터미널에서 여러 데스크톱에 에이전트를 돌리고 도구 승인 내역·기록된 행동·결과를 들여다볼 수 있다. Apache-2.0, 11.6k 스타.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "a3ec553640a604b023888fb08ae5e81632837aaf",
+        "title": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "DeepSeek 의 분산 파일시스템 3FS(Fire-Flyer File System). AI 학습·추론 워크로드를 겨냥해 최신 SSD 와 RDMA 네트워크를 활용하는 공유 스토리지 계층이다. 수천 개 SSD 의 처리량과 수백 개 스토리지 노드의 네트워크 대역폭을 묶는 분리형(disaggregated) 구조라 애플리케이션이 데이터 위치를 신경 쓰지 않고 접근하고, 체인 복제로 강한 일관성을 보장한다. 지금 트렌딩에 오른 vnext 브랜치는 main 대비 이레이저 코딩(EC) 지원과 전용 KVCache 클라이언트를 추가했다. 기존에는 KVCache 를 일반 파일로 저장했는데, 새 클라이언트는 chunk API 로 스토리지 서비스에 직접 접근한다. MIT, 12.6k 스타. ※RDMA: CPU 를 거치지 않고 네트워크로 메모리를 직접 읽고 쓰는 기술. ※이레이저 코딩: 복제본을 통째로 두는 대신 패리티 조각으로 복구하는 저장 방식",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "876f4401e17e3a1112895d8a67b25d11a43c510f",
+        "title": "google/skills",
+        "url": "https://github.com/google/skills",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "Google 이 자사 제품·기술용 Agent Skill 모음을 공식 저장소로 공개했다. `npx skills add google/skills` 한 줄로 설치하며, 설치할 스킬과 대상 에이전트(Claude Code, Codex 등), 적용 범위(프로젝트/전역)를 고를 수 있다. Google Cloud 입문, IAM 인증·인가, 멀티 에이전트 보안을 위한 Agent Gateway, 여러 클라우드를 가로지르는 에이전틱 분석, 오픈 데이터 레이크하우스 같은 솔루션 단위 스킬이 들어 있다. Apache-2.0, 27.2k 스타.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "e32dbc603665e04924104f156404c1033d8601e3",
+        "title": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "NVIDIA 의 LLM 취약점 스캐너 garak. LLM 기반 애플리케이션을 원치 않는 방식으로 실패시킬 수 있는지 검사하는 생성형 AI 레드팀 도구로, 환각·데이터 유출·프롬프트 인젝션·허위정보·유해 콘텐츠 생성·탈옥 등을 다루는 190개 이상의 프로브를 갖췄다. 스스로를 nmap 이나 Metasploit 에 비유하며, 맨 모델부터 가드레일과 도구를 붙인 완성된 애플리케이션까지 대상으로 삼고 정적·동적·적응형 프로브를 조합한다. Apache-2.0, 12.9k 스타. ※프로브: 취약점 하나를 찔러 보는 테스트 케이스",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "f7cfdfd7bcc39abd56d5784ec638c99a8319617d",
+        "title": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "알리바바가 사내 AI 코드리뷰 도구를 오픈소스로 공개한 OpenCodeReview. 지난 2년간 알리바바 내부에서 수만 명의 개발자를 거치며 수백만 건의 결함을 잡아낸 뒤 공개됐다. 결정적(deterministic) 파이프라인과 LLM 에이전트를 섞은 하이브리드 구조로, Git diff 를 읽어 변경 파일을 도구 사용이 가능한 에이전트에 넘기고 라인 단위 리뷰 코멘트를 만들어 낸다. NPE(널 포인터)·스레드 안전성·XSS·SQL 인젝션 등 다국어 룰셋이 기본 내장돼 있고 OpenAI·Anthropic API 와 호환돼 모델 엔드포인트만 설정하면 쓸 수 있다. 한국어 문서 포함. Apache-2.0, 60.6k 스타.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "2f388cfb0cce0570564bded7e1ad32ecdb910938",
+        "title": "MengTo/Skills",
+        "url": "https://github.com/MengTo/Skills",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "DesignCode 운영자 MengTo 가 자신의 랜딩 페이지·게임·영상 작업에서 쓰던 에이전트 스킬을 오픈소스로 푼 저장소. Codex, Claude Code, Cursor 에 SKILL.md 를 링크로 넘기고 만들고 싶은 페이지나 장면을 말하는 방식이다. 커서를 따라다니며 인터페이스를 스캔하는 3D 로봇과 유리 버튼에 빗방울이 맺혀 흐르는 'Exuvia', 호버하면 잉크가 드러나는 'Folvra' 같은 실제 작업물이 예시로 붙어 있다. MIT, 13.8k 스타.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "bf165b7b8899515df7a2d4229db6fe7071503dbf",
+        "title": "twbs/bootstrap",
+        "url": "https://github.com/twbs/bootstrap",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "프런트엔드 프레임워크 Bootstrap. 지금 기본 브랜치가 Bootstrap 6 개발 브랜치로 바뀌었고 현재 `bootstrap@6.0.0-alpha.2` 로 설치할 수 있다. Bootstrap 5 의 README·문서·소스는 v5-dev 브랜치로 옮겨 갔다. npm·yarn·Bun·Composer 설치를 모두 지원하며, 저장소에 `.cursor/skills/bootstrap-release` 와 `skills` 디렉터리가 생긴 것으로 보아 릴리스 작업에 에이전트 스킬을 쓰고 있다. MIT, 175.7k 스타.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "5f850bcb52e1f03e90beaaead4d79ebeb2abfe56",
+        "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "여러 플랫폼·프레임워크에 걸쳐 전문가 수준 UI/UX 를 만들도록 돕는 디자인 지식 에이전트 스킬. v2.0 의 대표 기능은 디자인 시스템 자동 생성이다. Claude Code·Codex·Cursor·Copilot·Windsurf·Antigravity 등 거의 모든 코딩 에이전트와 React·Tailwind·HTML5·UIKit 을 지원하고 한국어를 포함해 13개 언어 문서를 제공한다. MIT, 169k 스타(17.6k 포크)로 이 목록에서 가장 많은 스타를 받았다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "b3718af977585a65af28c1a42323002dc305191c",
+        "title": "earendil-works/pi",
+        "url": "https://github.com/earendil-works/pi",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "Pi 는 '직접 고쳐 쓰는' 것을 전제로 만든 최소·확장형 에이전트 하네스다. 통합 LLM API, 에이전트 루프, TUI, 코딩 에이전트 CLI 를 한 묶음으로 제공하면서 서브에이전트나 플랜 모드 같은 기능은 일부러 빼 놓았다. 필요하면 Pi 에게 직접 만들게 하거나 패키지를 설치하라는 입장이다. 확장(extension)·스킬·프롬프트 템플릿·테마로 커스터마이즈하고 이를 Pi 패키지로 묶어 npm 이나 git 으로 공유한다. 대화형 외에 print/JSON 모드, RPC 제어, TypeScript SDK 를 지원한다. 신규 기여자의 이슈·PR 은 기본적으로 자동 닫힌 뒤 메인테이너가 매일 검토한다는 독특한 정책이 붙어 있다. MIT, 129k 스타.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "b58d74ba3eb38c8fdf9362cd934d54a15c21a97e",
+        "title": "Jakubantalik/transitions.dev",
+        "url": "https://github.com/Jakubantalik/transitions.dev",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "재사용 가능한 CSS 트랜지션 43종 이상을 모아 둔 인터랙티브 모음집. 카드 리사이즈, 숫자 팝인(블러와 시차를 준 자릿수 뒤집기), 알림 배지 대각선 슬라이드, 블러를 섞은 텍스트 교체, 열린 방향을 인식하는 메뉴 드롭다운, 모달·패널 전환, 앞뒤 페이지 전환, SVG 패스를 그려 내는 성공 체크 아이콘 등을 각각 데모와 함께 보여 주고 복사해 바로 쓸 수 있는 스니펫을 제공한다. 에이전트용 스킬 형태로도 제공된다. 7.9k 스타.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      }
+    ],
+    "codex": [
+      {
+        "id": "1db972b0ddf42c8988dbc5e11ac29acd9958c580",
+        "title": "Codex CLI Release: 0.180.0",
+        "url": "https://developers.openai.com/codex/changelog#github-release-493867928",
+        "source": "openai_codex",
+        "category": "codex",
+        "summary_ko": "OpenAI Codex CLI 0.180.0 릴리스. 체인지로그에 버전 번호만 올라와 있어 변경 내역은 확인되지 않는다. ※본문 미확보 — 제목 기반",
+        "lang": "en",
+        "published_at": "2026-12-23T09:00:00+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      }
+    ],
+    "eng_blogs": [
+      {
+        "id": "004b0485ead9bebe1320efcfaa0d37a929a0532c",
+        "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+        "url": "https://blog.cloudflare.com/tepd-disaggregation",
+        "source": "cloudflare",
+        "category": "eng_blogs",
+        "summary_ko": "Cloudflare 가 오픈웨이트 멀티모달 LLM 서빙 구조를 다뤘다. 통상적인 prefill-decode 분리(프롬프트를 한 번에 처리하는 단계와 토큰을 하나씩 뽑는 단계를 서로 다른 서버에 나눠 맡기는 방식)만으로는 멀티모달 모델을 대규모로 서빙하기에 부족하다는 것이다. 해법으로 토크나이저와 비전 인코더까지 따로 떼어내는 TEPD 분리를 적용해 라우팅 효율과 전체 처리량을 올렸다. ※본문 미확보 — 공식 요약 기반",
+        "lang": "en",
+        "published_at": "2026-12-24T05:11:04+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "4797b5d605100688ce09d156932b67114b482b13",
+        "title": "Introducing Autonomous WAF: The attack is in the pattern",
+        "url": "https://blog.cloudflare.com/autonomous-waf",
+        "source": "cloudflare",
+        "category": "eng_blogs",
+        "summary_ko": "Cloudflare 가 Autonomous WAF 를 클로즈드 베타로 공개했다. 핵심 관찰은 'AI 에이전트의 공격은 요청 하나하나는 무해해 보인다' 는 점이다. 그래서 개별 요청을 룰에 비춰 보는 대신, 한 존의 트래픽이 수 분에 걸쳐 어떻게 움직이는지를 지켜보다가 공격 캠페인과 이상 징후를 찾아내고 이를 막을 룰을 추천한다. 정식 출시되면 기존 Cloudflare WAF 의 선택 기능으로 들어간다. ※WAF: 웹 애플리케이션 방화벽. ※존(zone): Cloudflare 에서 한 도메인 단위의 설정 묶음 ※본문 미확보 — 공식 요약 기반",
+        "lang": "en",
+        "published_at": "2026-12-23T05:50:57+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "79405cc53c1a7f18ceca98742cce6037ec47713c",
+        "title": "How we built UDP flood protection for Cloudflare Realtime",
+        "url": "https://blog.cloudflare.com/dos-protection-stun-turn",
+        "source": "cloudflare",
+        "category": "eng_blogs",
+        "summary_ko": "Cloudflare Realtime 팀이 자체 UDP flood 방어를 만든 과정. 2025년 트래픽 급증으로 장애를 한 번 겪은 뒤, 엣지에서 eBPF 소켓 필터를 써서 STUN/TURN 트래픽용 anti-DoS 보호를 직접 구현했다. ※eBPF: 리눅스 커널 안에서 안전하게 작은 프로그램을 돌려 패킷을 걸러내는 기술. ※STUN/TURN: 실시간 통신에서 NAT 를 넘어 연결을 맺게 해 주는 프로토콜 ※본문 미확보 — 공식 요약 기반",
+        "lang": "en",
+        "published_at": "2026-12-23T03:28:16+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "cf6d5288e36e947a2b438d884e2298fefebede34",
+        "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+        "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+        "source": "cloudflare",
+        "category": "eng_blogs",
+        "summary_ko": "Cloudflare 가 AI 를 동원한 공격의 실전 대응 사례를 정리했다. 12월 1일 이후 긴급 대응(incident response) 요청이 3,000% 늘었다는 수치가 눈에 띈다. 공격자들이 에이전틱 프레임워크를 돌려 운영 환경이 아닌 사이트, API 엔드포인트, 탈취한 토큰을 집중적으로 노리고 있다는 것이 관측 내용이다. 블로그는 이런 공격이 실제로 어떻게 전개되는지와 차단 방법을 다룬다. ※본문 미확보 — 공식 요약 기반",
+        "lang": "en",
+        "published_at": "2026-12-23T02:10:18+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      },
+      {
+        "id": "dbd5e947011a769426730f9fb85aec18c12b9534",
+        "title": "What if your data analytics agent can learn in between requests?",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+        "source": "github_blog",
+        "category": "eng_blogs",
+        "summary_ko": "GitHub 사내 데이터 분석 에이전트 'Qubot' 의 두 번째 이야기. 요청과 요청 사이의 유휴 시간에 에이전트가 스스로 학습하게 만든 시도로, GitHub 은 이를 '스스로 개선하는 분석 에이전트로 가는 첫걸음' 이라고 표현했다. ※본문 미확보 — 제목·요약 기반(페이지 본문 대신 사이트 내비게이션만 수집됨)",
+        "lang": "en",
+        "published_at": "2026-12-23T01:00:00+09:00",
+        "collected_at": "2026-12-24T18:26:31+09:00",
+        "metrics": null
+      }
+    ]
+  },
+  "hot_topics": [
+    {
+      "topic": "We are entering the software singularity",
+      "trend_score": 1.0,
+      "src_count": 1,
+      "hn": {
+        "points": 687,
+        "comments": 984
+      },
+      "items": [
+        {
+          "id": "e5f811cdf98a42995ce759da8fa4e7b3e0f0500f",
+          "title": "We are entering the software singularity",
+          "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Claude Code 를 만든 Boris Cherny 가 '소프트웨어 특이점' 을 주장한 글. 프로그래밍 역사를 마찰(사람이 원하는 것과 기계가 그것을 해내는 것 사이의 비용)이 줄어든 세 시대로 나눈다. 기계어·어셈블리(1948~1957), 고급 언어(1957~2024), 그리고 프롬프팅(2024~). 근거로 제시한 수치가 구체적이다. 모델이 혼자 끝낼 수 있는 과제 길이는 숙련자 기준 2025년 3월 약 50분에서 지금은 30~40시간으로 늘었다. Claude Code 출시 시점(2025년 2월) Anthropic 에서 머지되는 코드 중 Claude 가 쓴 비중은 한 자릿수%였는데 15개월 뒤 80%를 넘겼고 현재는 거의 100%이며, 필자 본인은 1년 넘게 손으로 코드를 쓴 적이 없다고 한다. Google 도 1년 반 만에 신규 코드의 AI 작성 비중이 3배로 늘어 4분의 3에 이르렀다. 그 결과 Anthropic 제품 엔지니어 한 명의 산출이 몇 년 전 엔지니어 10~100명분에 해당하고, 그 증가율 자체도 빨라지고 있다는 것이 그의 관찰이다.",
+          "lang": "en",
+          "published_at": "2026-12-22T09:22:44+09:00",
+          "collected_at": "2026-12-24T18:26:31+09:00",
+          "metrics": {
+            "points": 687,
+            "comments": 984
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Shellvetica",
+      "trend_score": 0.9534,
+      "src_count": 1,
+      "hn": {
+        "points": 1103,
+        "comments": 150
+      },
+      "items": [
+        {
+          "id": "5bd99d32468b1c4e9b46060bef720d0a8a2abee8",
+          "title": "Shellvetica",
+          "url": "https://eieio.games/shellvetica",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "폰트 파일 안에서 돌아가는 Unix 유사 운영체제 Shellvetica. TrueType 의 글자 모양 변환(shaping) 기능만으로 구현돼 JavaScript 가 전혀 없고, 폰트 파일 하나로 배포된다. 텍스트 편집기에서 이 폰트를 고르고 `$` 뒤에 명령을 치면 실행되며, cut·grep 같은 기본 데이터 처리와 ed 편집기, 파일·디렉터리 권한 규칙까지 Unix 관례를 따른다. 엔터 키 대신 공백+백슬래시를 써야 하고, 세션이 20줄을 넘으면 편집기 메모리 한계로 멈출 수 있다. Apple Pages 에서 돌아가는 데모 영상이 있고 일부 최신 브라우저에서도 동작한다.",
+          "lang": "en",
+          "published_at": "2026-12-24T02:13:48+09:00",
+          "collected_at": "2026-12-24T18:26:31+09:00",
+          "metrics": {
+            "points": 1103,
+            "comments": 150
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "trend_score": 0.8859,
+      "src_count": 1,
+      "hn": {
+        "points": 453,
+        "comments": 231
+      },
+      "items": [
+        {
+          "id": "73a1428e1633df41de188f978555c928f18934f5",
+          "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+          "url": "https://micjm.com/blog/opus-5.6-most-condescending",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Hacker News 댓글에서 출발한 반쯤 장난스러운 실험. '가장 잘난 척하는(condescending) 모델' Elo 순위를 만들었더니 Opus 5.5 가 1위였는데, 5.6 이 나오자 그보다 더 높은 점수를 받았다. 다만 대결 표본이 71건뿐이라 5.6 의 우위 구간은 95% 부트스트랩 기준 −0.3 ~ +66.1 점으로 0 을 걸치고 있다. 랩별 성향도 드러나는데, OpenAI 와 Gemini 가 '성능 좋고 잘난 척 안 함' 영역을, Anthropic 이 '성능 좋고 잘난 척함' 영역을 차지했다. 필자 스스로 단서를 단다. 판정 모델 Jev 로 응답 700개를 개별 채점했을 때는 가벼운 잘난 척 점수가 0.5 를 넘은 응답이 단 하나도 없었다. 즉 절대적으로 잘난 척하는 건 아니고 둘을 나란히 비교할 때만 차이가 난다. Astra 6.3 과 교차 검증하면 60건 중 50건 일치였고, Jev 가 60% 이상 확신한 경우로 좁히면 38건 중 36건 일치였다. ※Elo: 체스 등에서 쓰는 상대 비교 기반 점수",
+          "lang": "en",
+          "published_at": "2026-12-24T08:53:32+09:00",
+          "collected_at": "2026-12-24T18:26:31+09:00",
+          "metrics": {
+            "points": 453,
+            "comments": 231
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "trend_score": 0.8734,
+      "src_count": 1,
+      "hn": {
+        "points": 434,
+        "comments": 196
+      },
+      "items": [
+        {
+          "id": "2e81f23ff368235bdb541c1e090e01a86b7459b3",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://adriankrebs.ch/hn-lab-sentiment",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "최근 Anthropic 을 향한 Hacker News 여론 변화를 수치로 확인해 보겠다며 만든 감성 분석 대시보드. 특정 AI 랩을 언급한 댓글 중 칭찬과 비판의 비율을 집계해 순점수(긍정−부정)를 2023년부터 월 단위로 보여 준다. OpenAI·Anthropic·Google·DeepSeek·Qwen·Kimi/GLM/MiniMax·Meta·xAI·Mistral 을 다루며 토론량도 함께 표시한다. 전반적으로 모든 랩의 순점수가 음수인 가운데, Anthropic 은 2023~2025년 −10 안쪽에 머물다 2026년 4월 이후 −16 ~ −22 수준으로 내려앉은 것이 데이터에서 확인된다.",
+          "lang": "en",
+          "published_at": "2026-12-24T02:46:50+09:00",
+          "collected_at": "2026-12-24T18:26:31+09:00",
+          "metrics": {
+            "points": 434,
+            "comments": 196
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Beating optimized CUDA with ordinary Rust",
+      "trend_score": 0.8373,
+      "src_count": 1,
+      "hn": {
+        "points": 360,
+        "comments": 138
+      },
+      "items": [
+        {
+          "id": "66afeb9eb35ed1ebe9855aae63e696f3f6295bce",
+          "title": "Beating optimized CUDA with ordinary Rust",
+          "url": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "GPU 네이티브 소프트웨어 회사를 표방하는 VectorWare 가 첫 성능 결과를 공개했다. 핵심 주장은 'CPU 용으로 짜던 평범한 Rust 코드가 GPU 에서도 빠를 수 있다' 는 것이고, 안전한(safe) Rust 코드가 최적화된 최신 CUDA 라이브러리를 18% 앞질렀다고 밝혔다. 논리는 이렇다. CPU 고성능 코드의 원칙(코어를 다 쓰기, SIMD 활용, 스레드 경합 최소화, 데이터를 캐시에 붙여 두기)은 Rust 생태계에서 이미 널리 지켜지고 있다. Rayon 은 `iter()` 를 `par_iter()` 로 바꾸는 것만으로 루프를 전 코어에 뿌리고, portable SIMD 와 wide·pulp 크레이트가 벡터 타입을 제공하며, 컴파일 타임에 데이터 경쟁을 잡아 준다. 반면 기존 GPU 커널은 공유 메모리를 손으로 관리해야 해 완전히 다른 코드가 된다는 점을 대비시킨다. ※SIMD: 한 명령으로 여러 값을 동시에 계산하는 벡터 연산",
+          "lang": "en",
+          "published_at": "2026-12-24T01:29:20+09:00",
+          "collected_at": "2026-12-24T18:26:31+09:00",
+          "metrics": {
+            "points": 360,
+            "comments": 138
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "trend_score": 0.8176,
+      "src_count": 1,
+      "hn": {
+        "points": 325,
+        "comments": 114
+      },
+      "items": [
+        {
+          "id": "6c91f7592eaf5a1927816ccb541ea6ed14402030",
+          "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Devin 을 만드는 Cognition 이 Gemini 4 Neon 을 하네스에 도입하면서, 벤치마크로는 안 보이는 차이를 실측했다. Neon 과 Opus 5.5 는 코딩 벤치마크 점수가 비슷한데 사용자들은 Neon 쪽 경험이 낫다고 말해 왔다. 그래서 비엔터프라이즈 세션 일부를 무작위로 두 모델에 나눠 라우팅하고 세션별 지표를 LLM 심판으로 집계했다. 결과(Opus 5.5 → Neon 상대 변화)는 명시적 불만 −9.4%, 사용자 정정 −7.5%, 범위 초과(시키지 않은 리팩터링 등) 불만 −22.1%, 과소 전달 불만 −17.3%, 완료 +4.8%, 외부 입력 대기로 멈춤 −10.3%, PR 머지 세션 +4.4%. 흥미로운 해석은 Neon 이 코드를 더 잘 써서가 아니라는 점이다. PR 을 여는 데까지 도달하는 세션이 더 많을 뿐, 일단 열린 PR 의 머지율은 같았다.",
+          "lang": "en",
+          "published_at": "2026-12-24T08:51:07+09:00",
+          "collected_at": "2026-12-24T18:26:31+09:00",
+          "metrics": {
+            "points": 325,
+            "comments": 114
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "trend_score": 0.7792,
+      "src_count": 1,
+      "hn": {
+        "points": 256,
+        "comments": 85
+      },
+      "items": [
+        {
+          "id": "a768abdb72be747b605ceb4e362c04051b2d74b1",
+          "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+          "url": "https://fermionresearch.com/research/neutrino-2",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Fermion Research 가 264억 파라미터 루프 추론 모델을 11배 압축해 4.8GB 로 줄인 Neutrino-2 를 공개했다. Thinking Machines Lab 의 Inkling-2-Mini 를 기반으로 했고, 9개 벤치마크(MMLU-Pro, GPQA-Diamond, MATH-500, HumanEval+, MBPP+, IFEval, GSM8K, BFCL, MGSM)에서 원본 정확도의 98.8%를 유지한다. MATH-500 은 동률, HumanEval+·BFCL·MGSM 은 원본을 앞섰고 평가 프롬프트 11,689개 전부를 반복 루프에 빠지지 않고 끝냈다. 속도는 팬 없는 16GB M5 MacBook Air 에서 지속 102.1 tok/s(순간 150 tok/s), H100 한 장에서 2,073 tok/s 이며 131K 전체 컨텍스트를 6.3GB 메모리에 담는다. GB 당 16.8점으로 현재 공개 모델 중 '지능 밀도' 가 가장 높다는 주장이고, 최대 142배 큰 모델들보다 점수가 높다고 밝혔다. ※tok/s: 초당 생성 토큰 수",
+          "lang": "en",
+          "published_at": "2026-12-24T15:01:58+09:00",
+          "collected_at": "2026-12-24T18:26:31+09:00",
+          "metrics": {
+            "points": 256,
+            "comments": 85
+          }
+        }
+      ]
+    },
+    {
+      "topic": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "trend_score": 0.7725,
+      "src_count": 1,
+      "hn": {
+        "points": 207,
+        "comments": 114
+      },
+      "items": [
+        {
+          "id": "b54de68aeb693aa5a1a1bd8f332d9d01fbc20887",
+          "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+          "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "미국 마약단속국(DEA)이 원격진료(텔레헬스)를 통한 규제 약물 처방을 영구적으로 허용하는 규칙을 확정했다는 JAMA 기사. 코로나19 기간 한시 조치로 시작돼 여러 차례 연장되던 예외가 상시 제도로 전환된 셈이다. ※본문 미확보 — 제목 기반",
+          "lang": "en",
+          "published_at": "2026-12-24T06:18:15+09:00",
+          "collected_at": "2026-12-24T18:26:31+09:00",
+          "metrics": {
+            "points": 207,
+            "comments": 114
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "trend_score": 0.7335,
+      "src_count": 1,
+      "hn": {
+        "points": 169,
+        "comments": 78
+      },
+      "items": [
+        {
+          "id": "3ac06279d1eff6a1037016cd6ec38b8267a0889b",
+          "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "샌드박스 서비스 E2B 가 AI 에이전트용 격리 기술로 Firecracker 와 gVisor 를 비교했다. Firecracker 는 Rust 로 쓰인 VMM 으로 리눅스 KVM 위에 마이크로VM 을 띄워 샌드박스마다 자체 게스트 커널을 준다. gVisor 는 Go 로 쓴 유저 공간 커널이 호스트 대신 시스템 콜에 응답한다. Firecracker 가 맞는 경우는 샌드박스 안에서 Docker·Docker Compose·시스템 서비스를 돌릴 때, 툴체인이 작업마다 바뀌어 사전 검증이 불가능할 때, ext4 같은 블록 디바이스 파일시스템이나 KVM 자체가 필요할 때다. gVisor 가 맞는 경우는 플랫폼이 쿠버네티스라 RuntimeClass 로 격리를 끼워 넣고 싶을 때, KVM 을 쓸 수 없는 클라우드 VM 일 때, 그리고 지금 당장 NVIDIA GPU 가 필요할 때다. GPU 는 gVisor 가 nvproxy 로 지원하는 반면 Firecracker 의 VFIO 패스스루는 아직 개발자 프리뷰이고 스냅샷과 함께 쓸 수 없다. ※VMM: 가상머신을 띄우고 관리하는 소프트웨어",
+          "lang": "en",
+          "published_at": "2026-12-24T04:56:25+09:00",
+          "collected_at": "2026-12-24T18:26:31+09:00",
+          "metrics": {
+            "points": 169,
+            "comments": 78
+          }
+        }
+      ]
+    },
+    {
+      "topic": "The PalmPilot was a software wonderland–no app store required",
+      "trend_score": 0.7222,
+      "src_count": 1,
+      "hn": {
+        "points": 142,
+        "comments": 88
+      },
+      "items": [
+        {
+          "id": "a93cfa8b343ca09d3c2c167bc2c864c7461d17ce",
+          "title": "The PalmPilot was a software wonderland–no app store required",
+          "url": "https://fastcompany.com/91648185/palmpilot-apps",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "앱스토어가 없던 시절 PalmPilot 생태계가 오히려 소프트웨어 천국이었다는 회고 기사(Fast Company). ※본문 미확보 — 제목 기반",
+          "lang": "en",
+          "published_at": "2026-12-23T02:40:08+09:00",
+          "collected_at": "2026-12-24T18:26:31+09:00",
+          "metrics": {
+            "points": 142,
+            "comments": 88
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "github_trending",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "anthropic",
+      "ok": true,
+      "item_count": 301,
+      "error_type": null
+    },
+    {
+      "source": "openai",
+      "ok": true,
+      "item_count": 1518,
+      "error_type": null
+    },
+    {
+      "source": "deepmind",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "meta_ai",
+      "ok": true,
+      "item_count": 88,
+      "error_type": null
+    },
+    {
+      "source": "mistral",
+      "ok": true,
+      "item_count": 102,
+      "error_type": null
+    },
+    {
+      "source": "xai",
+      "ok": true,
+      "item_count": 85,
+      "error_type": null
+    },
+    {
+      "source": "openai_codex",
+      "ok": true,
+      "item_count": 211,
+      "error_type": null
+    },
+    {
+      "source": "cloudflare",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "github_blog",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "aws",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "stripe",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "meta_eng",
+      "ok": true,
+      "item_count": 9,
+      "error_type": null
+    },
+    {
+      "source": "reddit_localllama",
+      "ok": false,
+      "item_count": 0,
+      "error_type": "HTTPError"
+    },
+    {
+      "source": "hf_blog",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    }
+  ],
+  "summaries_injected": true
+}
