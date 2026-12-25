@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-25T11:08:36+09:00",
+  "date": "2026-12-25",
+  "categories": {
+    "ai_labs": [
+      {
+        "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 12월 18일, ChatGPT 가 답변마다 그 답변에 맞는 UI 를 직접 만들어 보여주는 'Intelligent UI' 의 구현 과정을 공개했다. 마크다운 텍스트라는 응답 형식 자체가 모델 활용도의 한계가 됐다는 문제의식에서, 사용자가 무엇을 보고 어떻게 조작할 수 있는지를 함께 정하는 새 응답 포맷을 만들고 그 아래에 서버 사이드 컴파일러, 클라이언트 런타임, 플랫폼별 네이티브 렌더러를 새로 넣었다. 출시 이후 ChatGPT 응답 스택에 가해진 가장 큰 변경 중 하나라고 밝혔다. 포맷 설계 원칙은 익숙한 문법을 써서 훈련을 '판단'에 집중시키고, 기본값을 좋게 잡아 모델이 틀릴 결정을 줄이며, 토큰 효율을 지키고 응답이 미완성인 상태에서도 쓸모 있게 하는 것이다. HTML 은 포맷으로 표현이 안 될 때의 비상구로 남겼다. 예시로 노출 시간을 조절해 보는 별 궤적 설명, 원본과 수정본을 대조하는 문서 diff, 6단계로 짚어주는 리듬 연습 등이 제시됐다.",
+        "lang": "en",
+        "published_at": "2026-12-18T17:00:00+09:00",
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      },
+      {
+        "id": "6687f7be62c34e4af8b14ad1fa0bb36ceef40b28",
+        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+        "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 11월 19일, 성능 회귀를 자동으로 찾아 고치는 'Performance Factory' 를 공개했다. 성능 알림이 뜨면 태스크가 열리고 Codex 에이전트가 원인을 조사해 결과를 태스크에 기록한 뒤 수정안을 내놓으며, 엔지니어가 검토해 배포하면 또 다른 에이전트가 같은 태스크를 집어 성능이 기준선으로 돌아왔는지 확인한다. 조사부터 수정 작성, 완화 검증까지 전 과정이 자동화됐다. 가동 3개월여 만에 이 회귀 워크플로가 1,700건 넘는 조사를 추적하고 600건 넘게 근본 원인을 규명했는데, 하루 17건꼴이다. 시스템은 설정 가능한 워크플로를 가진 태스크 서비스, 일감을 배분하는 디스패치 루프, 클라우드의 Codex, 변화가 생기면 에이전트를 깨우는 구독 네 부분으로 이뤄진다. 진단은 적대적 리뷰로 한 번 더 검증한다. 교훈으로는 엔지니어의 주의력을 지킬 것, 에이전트 자체의 변경도 평가할 것, 반복되는 실패는 자가 복구로 돌릴 것을 꼽았다.",
+        "lang": "en",
+        "published_at": "2026-11-19T17:00:00+09:00",
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      },
+      {
+        "id": "53f2a14376dda94d54be4734bb5e7ea38842035f",
+        "title": "Inside the Codex sandbox",
+        "url": "https://openai.com/index/inside-the-codex-sandbox",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 11월 18일, 코딩 에이전트 Codex 가 사용자 PC 에서 명령을 실행할 때 쓰는 샌드박스의 설계를 설명했다. 기본 프로필 :workspace 는 세 가지를 택했다. 워크스페이스 안에서는 쓰기를 허용하되 .git 과 .codex 는 읽기 전용으로 묶어 Git 훅이나 설정 파일을 직접 건드리지 못하게 하고, 파일 읽기는 OS 권한 범위에서 넓게 허용하며(컴파일러·SDK·라이브러리가 저장소 밖에 있어 막으면 평범한 작업이 깨지는데, 대신 API 키가 든 설정 파일도 읽힌다는 것이 트레이드오프다), 네트워크는 기본 차단해 데이터 유출 경로를 막는다. 권한은 '퍼미션 프로필' 로 사용자와 기업이 각각 조정할 수 있고, macOS·Linux·Windows 별로 구현과 네트워크 프록시가 다르다. codex sandbox 명령으로 MCP 서버 같은 다른 도구를 같은 샌드박스에 넣어 돌릴 수도 있다. ※MCP: AI 에이전트에 외부 도구를 연결하는 표준 프로토콜.",
+        "lang": "en",
+        "published_at": "2026-11-18T17:00:00+09:00",
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      },
+      {
+        "id": "de4cf53f9db96311cdf47867a4e06ac73ec122a0",
+        "title": "Scaling Git at OpenAI",
+        "url": "https://openai.com/index/scaling-git-at-openai",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 11월 2일, Git 호환 저장소 백엔드 'Pando' 를 공개했다. Codex 로 동시 작업량이 폭증하면서 브랜치·푸시·머지·페치가 한꺼번에 늘었고, 작년 말부터 모노레포 지원 시스템이 버티지 못해 가끔 신뢰성이 90% 아래로 떨어졌다고 한다. Pando 의 목표는 두 가지로, 여러 브랜치로 동시에 밀려드는 푸시를 수평 확장해 받아내는 것과 클라이언트가 가진 네트워크 대역폭을 다 쓸 만큼 읽기 처리량을 끌어올리는 것이다. Git 프로토콜과 클라이언트 호환을 그대로 유지해 사람도 에이전트도 쓰던 방식을 바꾸지 않았다. 흔히 쓰는 3단계 커밋(3PC)이나 WAL 방식 대신 인과적 일관성(CC)을 택했고, 운영에 들어간 뒤 푸시 지연 중앙값이 약 5분의 1로 줄었으며 하루 1페타바이트에 가까운 Git 데이터를 내보내고 있다. 현재 OpenAI 모노레포의 모든 개발이 Pando 위에서 돌아가며, 작업 성과를 Git 프로젝트에 역기여하고 있다.",
+        "lang": "en",
+        "published_at": "2026-11-03T00:30:00+09:00",
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      },
+      {
+        "id": "298c8de07d18f423dad39eb2358f85464fd4cd53",
+        "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
+        "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 10월 23일, 자사 온라인 스토리지 플랫폼 Habitat 의 확장기 2부를 공개했다. Habitat 은 40개 리전, 10억 명 넘는 사용자에게 밀리초 단위로 응답하며 500페타바이트 이상을 담고 있다. 이번 글은 그 밑의 Azure Cosmos DB 를 어떻게 키웠는지를 다루는데, 멀티테넌시를 세 단계에 걸쳐 바꿨다. 1단계는 Cosmos 기본 기능에 의존했다가 논리 파티션 키 한계, 시끄러운 이웃(한 테넌트가 자원을 독식하는 문제), 약한 파티션에 부딪혔고, 2단계는 워크로드 격리와 싱글테넌시를 시도했으나 전체 증가량이 안정적이지 않아 용량 계획이 서지 않았으며, 3단계에서 기본은 멀티테넌시로 두되 데이터를 옮길 수 있게 만들고 핫키 스로틀링, QoS, 서버리스 모드를 붙여 공동 관리 컨테이너 형태로 정리했다. 성능 쪽은 가능하면 사용자 가까이 데이터를 두고, 가장 작고 지연에 민감한 데이터셋만 광역 복제하며, 나머지는 통합 캐시에 맡기고, 프록시를 Rust 로 바꿔 오버헤드를 줄였다. 그 결과 읽기가 12배 빨라졌다.",
+        "lang": "en",
+        "published_at": "2026-10-24T02:00:00+09:00",
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      },
+      {
+        "id": "edef63b51aedc0121d1aea11f9472c530dce47d4",
+        "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
+        "url": "https://openai.com/index/building-chatgpt-ad-stack",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 10월 21일, ChatGPT 광고 시스템의 구조를 공개했다. 기존 광고는 검색어나 페이지 조회 같은 '한 건의 명확한 이벤트' 에 반응하지만 대화에서는 의도가 여러 턴에 걸쳐 만들어지고 흔들리기 때문에 전용 스택을 새로 만들었다고 한다. 설계 결정은 세 가지다. 첫째, 대화 턴과 여러 대화에 걸쳐 정보를 기억하는 상태 있는(stateful) 광고 세션. 둘째, 별도로 후속 학습한 자체 프런티어 LLM 이 오케스트레이터가 되어 후보 검색, 참여도 예측 랭킹, 관련성 평가, 경매를 모두 도구 호출로 수행하는 구조. 셋째, 광고 선택 과정을 ChatGPT 답변 생성과 완전히 분리된 별도 서비스로 돌려 광고가 답변 내용에 영향을 주지 않고 중립적인 어조를 지키게 한 것. 성과로는 출시 200일이 되기 전에 연환산 매출 10억 달러를 넘겼고 지금까지 10만 곳 넘는 광고주가 집행했다고 밝혔다.",
+        "lang": "en",
+        "published_at": "2026-10-21T16:00:00+09:00",
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      },
+      {
+        "id": "ca1ec6c6a1a1314d953bafc0b010c073f56e9464",
+        "title": "Pollo AI turns creative ideas into campaigns with OpenAI",
+        "url": "https://openai.com/index/pollo-ai",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 10월 8일, 영상·이미지 생성 플랫폼 Pollo AI 사례를 소개했다. Pollo AI 는 '영상 분야의 Canva' 를 표방하며 사용자 2,600만 명 이상이 광고·영상·시각 콘텐츠를 만든다. 최신 제품 Pollo Agent 는 사용자의 거친 아이디어와 참고 이미지를 받아 스토리라인, 장면 흐름, 대본까지 만들어 준다. 모델은 작업 난이도에 따라 나눠 쓰는데, 라우팅에는 GPT-5.6 을, 서사 구성이나 장면 수정 계획 같은 어려운 작업에는 GPT-6 Astra 를, 이미지에는 GPT-Image-2.5 를 쓴다. 이 조합 덕에 사용자가 모델을 고르거나 바꾸는 데 쓰는 시간이 50% 이상 줄었다고 한다. 먼저 성공한 기능인 영상 템플릿은 지금도 창작자 세션의 30% 가 거기서 시작된다.",
+        "lang": "en",
+        "published_at": "2026-10-08T21:00:00+09:00",
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      },
+      {
+        "id": "f6d3626eb7c890d94bb50058e6f90af5d255e4a4",
+        "title": "LegalOn halves Codex costs while maintaining development speed",
+        "url": "https://openai.com/index/legalon-halves-codex-costs",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 10월 8일, 일본 리걸테크 기업 LegalOn Technologies 의 Codex 비용 절감 사례를 공개했다. 처음에는 GPT-5.5 Fast 모드를 개발자에게 무제한으로 열어 줬는데, 쓰임이 설계·구현·일상 업무로 퍼지면서 그대로 두면 연간 예산을 넘길 상황이 됐다. 그렇다고 일괄 제한을 걸면 AI 로 얻은 생산성이 날아간다. 해법은 사내 AI 개발 CoE(AID CoE)가 모델을 직접 시험·모니터링해 선택 가이드라인을 만들고 관리자들이 팀에 전파해, 엔지니어가 작업마다 적절한 모델을 스스로 고르게 한 것이다. 가벼운 모델로 시작해 복잡도가 올라가면 더 센 모델로 옮기는 식으로 GPT-6 Astra·Luna 와 GPT-6.1 Sol 을 나눠 쓰고, 사업의 성장 단계에 맞춰 예산을 배분했다. 결과는 하루 추정 비용 65% 감소, 성숙한 사업 영역은 20% 감소이며 개발 속도는 유지했다. ROI 는 기능 출시 실적으로 측정한다.",
+        "lang": "en",
+        "published_at": "2026-10-08T21:00:00+09:00",
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      },
+      {
+        "id": "077dea1e8a7adb2ecc693b38c1b71a2d4ebc694c",
+        "title": "Disrupting AI-enabled “false front” operations",
+        "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 10월 8일, 러시아발과 이란발 영향력 공작(IO) 두 건을 차단했다고 밝혔다. 두 공작 모두 '가짜 간판' 조직을 세워 지정학·분쟁 관련 메시지를 대상 청중에게 흘려 넣는 방식이었다. 이란 공작 'Bogus Bylines' 는 기자 페르소나 7개를 만들어 세계 각지의 중소 온라인 매체에 장문 기사를 기고하고, 미국과 이란의 전쟁을 주제로 소셜 미디어 댓글을 무더기로 생성했다. 러시아 공작 'Dark Clark' 는 라틴아메리카의 현지인들을 영문도 모르게 끌어들여 싱크탱크를 운영하게 하고, 가짜 '유출' 문서와 오디오 대본을 만들어 일부가 실제로 온라인에 퍼진 것이 확인됐다. 특히 두 공작 모두 AI 를 내부 보고서 작성에 가장 많이 썼고, 미심쩍거나 노골적으로 기만적인 방법으로 자기 성과를 부풀렸다. OpenAI 는 러시아 건을 IO Breakout Scale(1~6단계 파급력 척도)에서 5단계로 평가했는데, 보고서를 내기 시작한 이래 차단한 첫 5단계 사례다. 공작 자체는 AI 이전 시대의 복잡한 영향력 공작과 거의 같았고 AI 는 일부 작업 흐름을 쉽게 만드는 데 쓰였다는 것이 핵심 관찰이다.",
+        "lang": "en",
+        "published_at": "2026-10-08T09:00:00+09:00",
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      },
+      {
+        "id": "ad4e14640e358f44fa86e357a8b76569df2411cc",
+        "title": "Helping teens learn, plan, and shape the future of AI",
+        "url": "https://openai.com/index/teens-learn-and-plan",
+        "source": "openai",
+        "category": "ai_labs",
+        "summary_ko": "OpenAI 가 10월 7일, 18세 미만 계정에 자동 적용되는 'ChatGPT for Teens' 의 초기 성과와 신규 기능을 공개했다(12월 1일 업데이트 포함). 접근 권한이 먼저 열린 10대는 그렇지 않은 쪽보다 학습 관련 메시지를 평균 270만 건 더 보냈고, 한 주 동안 120만 명 가까이가 수학·과학 개념 이해를 돕는 Learning Visualizations 를, 18만 명 이상이 단계별 학습 지원인 Study Mode 를 썼다. 가장 많이 선택된 대화 시작 문구는 '내 생각을 발전시키게 질문해 줘', '초안에 피드백 줘', '근거를 점검해 줘' 였다. 사용 시간은 평균 하루 15분 미만이고 3시간 이상 연속 사용은 2% 미만인데, 공개된 10대 SNS 평균 5시간과 대비된다. 신규 기능으로는 대입 지원·마감 관리·학교 조사·학자금 이해를 돕는 College Planner 가 12월 1일 미국 내 모든 대상 사용자에게 공개됐고, 플래시카드와 퀴즈, 그리고 10대 AI 자문단이 더해졌다.",
+        "lang": "en",
+        "published_at": "2026-10-07T21:00:00+09:00",
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      }
+    ],
+    "community": [],
+    "github_trending": [
+      {
+        "id": "32800af6ef829daf1988e3d7d3bdb25c5d22627d",
+        "title": "vitejs/vite",
+        "url": "https://github.com/vitejs/vite",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩에 오른 프런트엔드 빌드 도구 Vite 다. 두 부분으로 이뤄지는데, 브라우저의 네이티브 ES 모듈을 그대로 활용해 즉시 뜨고 수정분을 매우 빠르게 갈아 끼우는 개발 서버와, Rolldown 번들러로 프로덕션용 정적 자산을 최적화해 뽑아내는 빌드 명령이다. 플러그인 API 와 완전한 타입이 붙은 JavaScript API 로 확장한다. 현재 스타 8.5만 개, 포크 9.3천 개, MIT 라이선스이며 커밋은 1만 건을 넘었다. ※HMR: 페이지를 새로고침하지 않고 바뀐 모듈만 교체해 화면 상태를 유지하는 기능.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      },
+      {
+        "id": "b33be8909763c03145e5a32c1791f93e8897e5e3",
+        "title": "hacksider/Deep-Live-Cam",
+        "url": "https://github.com/hacksider/Deep-Live-Cam",
+        "source": "github_trending",
+        "category": "github_trending",
+        "summary_ko": "GitHub 트렌딩에 오른 Deep-Live-Cam 2.2 로, 사진 한 장만으로 실시간 얼굴 교체와 원클릭 딥페이크 영상을 만드는 도구다. 스타 10.2만 개, 포크 1.48만 개, AGPL-3.0 라이선스이며 CUDA 와 DirectML 실행 스크립트를 함께 제공한다. 개발자는 이 소프트웨어가 캐릭터 애니메이션, 콘텐츠 제작, 의류 디자인용 모델 활용 같은 생산적 용도를 염두에 뒀다고 밝히면서, 비윤리적 사용 가능성을 인지하고 있어 나체·폭력물·전쟁 영상 같은 민감한 소재는 내장 검사로 처리를 막는다고 공지했다. 법과 윤리를 어기는 상황이 오면 프로젝트를 닫거나 워터마크를 넣을 수 있다고도 적었다.",
+        "lang": "en",
+        "published_at": null,
+        "collected_at": "2026-12-25T11:03:59+09:00",
+        "metrics": null
+      }
+    ],
+    "codex": [],
+    "eng_blogs": []
+  },
+  "hot_topics": [
+    {
+      "topic": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "trend_score": 1.0,
+      "src_count": 1,
+      "hn": {
+        "points": 1082,
+        "comments": 664
+      },
+      "items": [
+        {
+          "id": "d259095bd86aa2f9fe69eff4edf61f382f5af5a7",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "엔비디아 젠슨 황 CEO 가 이사회 복귀 후 첫 인터뷰(No Priors 팟캐스트, 투자자 Gavin Baker 동석)에서 엔비디아가 '프런티어 AI 모델 회사' 가 되겠다고 선언했다. 그는 오픈 모델 다섯 라인을 꼽았는데 언어의 Nemotron, 피지컬 AI 의 Cosmos, 휴머노이드 로봇의 Groot, 자율주행의 Alpamayo, 생물학의 BioNeMo 이며, 언어를 뺀 네 분야에서는 이미 엔비디아가 프런티어를 정의한다고 주장했다. 전략은 소비자 챗봇이 아니라 연합 방식으로, 엔비디아가 기반을 만들면 Perplexity·Mistral·Cognition 같은 파트너가 파인튜닝과 강화학습으로 끌어올리는 구조다. 근거로 12월 17일 공개된 Mistral 5 Nano 와 Flash 가 엔비디아 Nemotron 팀과 공동으로 엔비디아 DSX 플랫폼에서 사전학습됐다는 점을 들었다. 또 용처에 의문이 있는 지역에는 칩을 '파는 대신 빌려주겠다' 고 했고, 미국 정보기관 출신 인사를 처음으로 채용했으며 이사회에 직접 보고하는 최고준법책임자를 두겠다고 밝혔다.",
+          "lang": "en",
+          "published_at": "2026-12-24T20:33:09+09:00",
+          "collected_at": "2026-12-25T11:03:59+09:00",
+          "metrics": {
+            "points": 1082,
+            "comments": 664
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "trend_score": 0.9753,
+      "src_count": 1,
+      "hn": {
+        "points": 679,
+        "comments": 1017
+      },
+      "items": [
+        {
+          "id": "0512a3b8980f351bb12affd8f54044f7ca26cf75",
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "로이터 보도로, 네덜란드 법원이 메타에 네덜란드 내 스마트 글래스 판매를 중단하라고 명령했다. ※본문 미확보 — 제목 기반",
+          "lang": "en",
+          "published_at": "2026-12-24T20:23:22+09:00",
+          "collected_at": "2026-12-25T11:03:59+09:00",
+          "metrics": {
+            "points": 679,
+            "comments": 1017
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Open-source AI backers are organizing for a Washington fight",
+      "trend_score": 0.9642,
+      "src_count": 1,
+      "hn": {
+        "points": 1007,
+        "comments": 368
+      },
+      "items": [
+        {
+          "id": "debce992689f9edcafa30af94dc35460a7b8ca2b",
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Semafor 단독 보도로, 오픈소스 AI 를 지지하는 진영이 워싱턴에서 벌어질 긴 입법 싸움에 대비해 연합을 꾸리고 있다. AI 연구자, 비영리단체, 기술 기업이 모여 새 의회에 오픈소스 AI 를 설명하고, 잘못됐다고 보는 법안에 맞서며, 자기들 대안을 내놓는 방법을 논의 중이다. 비트코인 정책 연구소에서 이름을 바꾼 Finney Foundation 이 슬랙 채널을 만들어 각 분파를 모으고 있고, 허깅페이스 CEO Clément Delangue, DeFi Education Fund, Open Intelligence Foundation 과 대표 Matt White, 모질라가 주요 참여자로 거론된다. 이들은 Anthropic·OpenAI 같은 자금력 큰 프런티어 랩의 영향력에 대항하려 하며, 오픈소스의 최대 우군이던 엔비디아와 젠슨 황이 조사와 의회 추궁에 묶인 틈을 메우려는 성격도 있다. 가장 강하게 반대하는 것은 TRACE 법안으로, 중국·이란·북한 같은 적성국의 특정 AI 모델을 올리거나 내려받는 사람의 신원을 허깅페이스나 GitHub 같은 플랫폼이 확인하게 하는 초당적 하원 법안이다. 허깅페이스는 엔비디아 피인수에 대한 반독점 조사도 막으려 하고 있다.",
+          "lang": "en",
+          "published_at": "2026-12-24T04:17:45+09:00",
+          "collected_at": "2026-12-25T11:03:59+09:00",
+          "metrics": {
+            "points": 1007,
+            "comments": 368
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Tell HN: Merry Christmas",
+      "trend_score": 0.9315,
+      "src_count": 1,
+      "hn": {
+        "points": 833,
+        "comments": 275
+      },
+      "items": [
+        {
+          "id": "9385db998b2e64294dbe31ba893e9a6a66a7e500",
+          "title": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "해커뉴스의 크리스마스 인사 스레드로, 833점에 댓글 278개가 달렸다. 여러 언어로 인사가 오가는 가운데 기술적인 놀이가 섞였는데, 1980년대 크리스마스 멜로디 칩 UM66T 의 ROM 을 역공학해 재구성한 덤프가 올라왔다. 한 워드가 6비트로 음높이 4비트와 길이 2비트(8분음표·4분음표·2분음표)로 나뉘며, Jingle Bells, Santa Claus Is Coming to Town, We Wish You a Merry Christmas 세 곡이 차례로 들어 있고 음계 ROM 은 LFSR 시프트 횟수로 주파수를 만든다는 분석이 함께 실렸다. ※기사가 아니라 커뮤니티 스레드다.",
+          "lang": "en",
+          "published_at": "2026-12-25T00:58:26+09:00",
+          "collected_at": "2026-12-25T11:03:59+09:00",
+          "metrics": {
+            "points": 833,
+            "comments": 275
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Getting Started with Open Models",
+      "trend_score": 0.8636,
+      "src_count": 1,
+      "hn": {
+        "points": 701,
+        "comments": 96
+      },
+      "items": [
+        {
+          "id": "ec44997c4b82bf86119ed788cf45c54995ba4e7d",
+          "title": "Getting Started with Open Models",
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "오픈웨이트 LLM 을 로컬이나 외부 호스팅으로 빨리 시작해 보려는 사람을 위한 실용 입문 문서로, 깃허브 Gist 에 올라와 스타 305개를 받았다. 저자가 내세우는 관점이 핵심인데, Claude Code·Codex·Grok Build(옛 Cursor)는 '에이전트 하네스' 일 뿐이고 Opus·Fable·Sol 은 '모델' 일 뿐이며 그 사이에 추론 API 서버가 끼어 있고, 이 세 부품은 서로 바꿔 끼울 수 있으며 각각 품질 좋은 오픈소스 대안이 있다는 것이다. 감시·로깅·가드레일·프롬프트 유출은 중간의 추론 API 서버 단계에서 일어난다고 지적한다. 대안 하네스는 대부분 Claude Code 와 비슷한 슬래시 명령 기반 터미널 UI 를 제공하고, OpenCode 처럼 웹·데스크톱 앱을 주는 것도, Goose 처럼 UI 없이 미들웨어로 도는 것도 있다. 따라서 시작할 때의 결정 지점은 하네스 선택과 모델 선택이라고 정리한다. ※하네스: 에이전트 루프를 돌리며 도구 호출을 노출하고 컨텍스트를 관리·압축해 주는 프로그램.",
+          "lang": "en",
+          "published_at": "2026-12-21T23:59:51+09:00",
+          "collected_at": "2026-12-25T11:03:59+09:00",
+          "metrics": {
+            "points": 701,
+            "comments": 96
+          }
+        }
+      ]
+    },
+    {
+      "topic": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "trend_score": 0.8481,
+      "src_count": 1,
+      "hn": {
+        "points": 415,
+        "comments": 200
+      },
+      "items": [
+        {
+          "id": "536452d52a5bba98e839ac76f54b0658afd1261c",
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "url": "https://jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Jeff Geerling 이 12월 24일, 애플 실리콘이 아닌 Arm 머신에서 macOS 27 을 베어메탈로 부팅시킨 'Arm 해킨토시' 를 공개했다. 대상은 Ampere Altra Max 128코어를 쓰는 Thelio Astra 와 라즈베리파이 5 이고, AMD RDNA3 등 외장 GPU 용 Metal 드라이버와 파이 자체 VideoCore VII GPU 용 Metal 까지 올렸다. 성능 수치가 눈에 띄는데, 파이에 꽂은 AMD RX 580 이 Llama 3.2 3B 같은 작은 LLM 토큰 생성에서 기본형 M4 Mac mini 를 앞섰고, Thelio 의 RX 6700 XT 는 Metal 컴퓨트에서 M4 Pro 를 앞섰다. 애플이 수년간 박아둔 64코어 제한은 XNU 커널을 손봐 넘겼고 126코어로 FP64 1.6테라플롭스를 냈다. 다만 애플이 지원하지 않는 영역이라 SIP 를 꺼야 하고 Apple TV·메시지·애플 뮤직은 아직 못 쓰며, 사파리의 Metal 가속 버그로 UI 일부가 CPU 로 떨어지고 창 고스팅 같은 렌더링 오류도 남아 있다. 협업 프로젝트 Pectin 과 Project Malum 쪽과 함께 Xcode 와 아이폰 시뮬레이터, NVMe 20만 IOPS, 파이 GPU 듀얼 디스플레이 120Hz 까지 돌렸다. ※SIP: macOS 의 시스템 무결성 보호 기능.",
+          "lang": "en",
+          "published_at": "2026-12-25T00:42:51+09:00",
+          "collected_at": "2026-12-25T11:03:59+09:00",
+          "metrics": {
+            "points": 415,
+            "comments": 200
+          }
+        }
+      ]
+    },
+    {
+      "topic": "The hard problem of consciousness doesn't correlate with anything",
+      "trend_score": 0.7892,
+      "src_count": 1,
+      "hn": {
+        "points": 178,
+        "comments": 324
+      },
+      "items": [
+        {
+          "id": "83275fca08abcdc793d0798070500f2d327ba5e9",
+          "title": "The hard problem of consciousness doesn't correlate with anything",
+          "url": "https://astralcodexten.com/p/the-hard-problem-of-consciousness",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "Astral Codex Ten 에 올라온 '의식의 어려운 문제는 그 무엇과도 상관관계를 보이지 않는다' 는 제목의 글이다. ※본문 미확보 — 제목 기반",
+          "lang": "en",
+          "published_at": "2026-12-24T08:50:16+09:00",
+          "collected_at": "2026-12-25T11:03:59+09:00",
+          "metrics": {
+            "points": 178,
+            "comments": 324
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Backdoor in upstream anacron since Dec 2025",
+      "trend_score": 0.7709,
+      "src_count": 1,
+      "hn": {
+        "points": 310,
+        "comments": 73
+      },
+      "items": [
+        {
+          "id": "60887c54ab01606a4240050244d134c56cad2099",
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://openwall.com/lists/oss-security/2026/12/24/12",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "구글 소속 연구자들이 데비안 패키지를 감사하다가 anacron 2.3-46 부터 2.3-53 까지에 심어진 백도어를 찾아내 12월 23일 oss-security 메일링 리스트에 보고했다. 이 백도어는 특정 sha256 해시와 일치하는 4KB 페이로드를 root 권한으로 실행시킨다. 페이로드 자체는 확인되지 않았지만 추가 코드를 불러오는 스테이저로 추정된다. 수법이 교묘한데, 커밋 작성자 본인이 신고한 버그(데비안 #1120956)를 고치는 정상 커밋처럼 위장했고, anacron 파일의 해시를 검사하는 기능을 추가하는 척하면서 readtab.c 의 오류 메시지 문자열 안에 base64 로 인코딩한 해시를 숨겼다. /tmp/anacron-XXXXXXX 형식의 파일이 존재하고 크기가 정확히 4KB 이면 발동해 숨겨둔 해시를 꺼내 백도어 작업을 등록하며, main.c 의 로그 출력 루프 조건을 바꿔 그 작업이 목록과 로그에 보이지 않게 가린다. 심어진 시점은 2025년 12월이다. ※anacron: 서버가 꺼져 있어 놓친 정기 작업을 다음 부팅 때 실행해 주는 리눅스 스케줄러.",
+          "lang": "en",
+          "published_at": "2026-12-25T04:48:05+09:00",
+          "collected_at": "2026-12-25T11:03:59+09:00",
+          "metrics": {
+            "points": 310,
+            "comments": 73
+          }
+        }
+      ]
+    },
+    {
+      "topic": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "trend_score": 0.7549,
+      "src_count": 1,
+      "hn": {
+        "points": 225,
+        "comments": 100
+      },
+      "items": [
+        {
+          "id": "bc0515750efca0eecb76492b9dbc77c0a84a7755",
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "노터데임대 연구진이 혈액 한 방울로 네 가지 중증 질환을 한 시간 안에 선별하는 진단 플랫폼을 개발했다. 대상은 대장암, 교모세포종, 췌장암, 알츠하이머병이고, 혈액 10마이크로리터를 식염수로 희석해 입자와 10~60분 섞은 뒤 현미경으로 분석한다. 환자 혈장 87개를 쓴 블라인드 시험에서 질환별 유무 판정 정확도가 90~99% 로 나왔다. 원리는 연구진이 만든 '이뮤노야누스 입자' 인데, 한쪽 면에는 항체가 붙어 있고 반대쪽 면은 형광을 낸다. 항체가 엑소좀 표면의 질환 특이 단백질에 결합하면 입자의 브라운 운동이 달라지고, 전용 프로그램이 그 깜빡임 빈도를 분석해 엑소좀 하나 단위까지 잡아낸다. 다른 작은 분자는 신호를 내지 않아 간섭 문제를 피했다는 설명이다. 기존 엑소좀 검출 기술보다 정확할 뿐 아니라 빠르고 저렴하게 설계했다고 밝혔다. NIH 지원을 받아 Nature Biomedical Engineering 에 게재됐고 특허 출원 중이다. ※엑소좀: 세포가 밖으로 내보내는 아주 작은 소포로, 질병 표지가 되는 단백질을 싣고 다닌다.",
+          "lang": "en",
+          "published_at": "2026-12-24T19:20:46+09:00",
+          "collected_at": "2026-12-25T11:03:59+09:00",
+          "metrics": {
+            "points": 225,
+            "comments": 100
+          }
+        }
+      ]
+    },
+    {
+      "topic": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "trend_score": 0.7398,
+      "src_count": 1,
+      "hn": {
+        "points": 210,
+        "comments": 84
+      },
+      "items": [
+        {
+          "id": "8097098cc0a49436bba48cc69fdc43673a3d18d7",
+          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+          "url": "https://mackgrenfell.com/berlin-wall",
+          "source": "hackernews",
+          "category": "hot_topics",
+          "summary_ko": "해커뉴스 Show HN 에 올라온 개인 프로젝트로, 1984년 6월 당시 베를린 장벽 서쪽 면 5.3km 를 그래피티가 있던 자리까지 그대로 3D 로 재현해 걸어 다닐 수 있게 만들었다. 장벽에서 목숨을 잃은 사람들의 이름을 표시하고, 철거된 장벽 조각들이 어디로 갔는지도 함께 보여준다. ※소개 문구 기준으로 작성.",
+          "lang": "en",
+          "published_at": "2026-12-24T20:07:04+09:00",
+          "collected_at": "2026-12-25T11:03:59+09:00",
+          "metrics": {
+            "points": 210,
+            "comments": 84
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source": "github_trending",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "anthropic",
+      "ok": true,
+      "item_count": 301,
+      "error_type": null
+    },
+    {
+      "source": "openai",
+      "ok": true,
+      "item_count": 1518,
+      "error_type": null
+    },
+    {
+      "source": "deepmind",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "meta_ai",
+      "ok": true,
+      "item_count": 88,
+      "error_type": null
+    },
+    {
+      "source": "mistral",
+      "ok": true,
+      "item_count": 102,
+      "error_type": null
+    },
+    {
+      "source": "xai",
+      "ok": true,
+      "item_count": 85,
+      "error_type": null
+    },
+    {
+      "source": "openai_codex",
+      "ok": true,
+      "item_count": 216,
+      "error_type": null
+    },
+    {
+      "source": "cloudflare",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "github_blog",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "aws",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    },
+    {
+      "source": "stripe",
+      "ok": true,
+      "item_count": 10,
+      "error_type": null
+    },
+    {
+      "source": "meta_eng",
+      "ok": true,
+      "item_count": 9,
+      "error_type": null
+    },
+    {
+      "source": "reddit_localllama",
+      "ok": false,
+      "item_count": 0,
+      "error_type": "HTTPError"
+    },
+    {
+      "source": "hf_blog",
+      "ok": true,
+      "item_count": 100,
+      "error_type": null
+    },
+    {
+      "source": "hackernews",
+      "ok": true,
+      "item_count": 20,
+      "error_type": null
+    }
+  ],
+  "summaries_injected": true
+}
